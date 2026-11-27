@@ -2,7 +2,9 @@
 """Render a narrated, faceless horror video from a story JSON.
 
 Usage:
-  python3 tools/make_video.py story.json out.mp4
+  python3 tools/make_video.py story.json out.mp4 [youtube|facebook]
+  youtube  -> last line becomes "Subscribe..." and a 3 s Subscribe end card is added
+  facebook -> last line becomes "Follow the page..." and a Follow end card is added
 
 Story JSON:
 {
@@ -113,7 +115,48 @@ def photo_bg(tag, seed, w, h):
     return im
 
 
+CTA = {
+    "youtube": {"say": "Subscribe for a new scary story every night.", "button": "SUBSCRIBE",
+                "color": (204, 0, 0), "sub": "A new scary story every night"},
+    "facebook": {"say": "Follow the page for a new scary story every night.", "button": "FOLLOW",
+                 "color": (24, 119, 242), "sub": "A new scary story every night"},
+}
+END_SECONDS = 3.2
+
+
+def endcard(platform, w, h):
+    from PIL import ImageFont
+    c = CTA[platform]
+    im = gradient(w, h, (16, 16, 22), (3, 3, 5))
+    im = glow(im, w // 2, int(h * 0.38), int(min(w, h) * 0.45), (80, 10, 14), 0.35)
+    d = ImageDraw.Draw(im)
+    u = min(w, h)
+    cx, cy = w / 2, h * (0.36 if h > w else 0.33)
+    r = u * (0.26 if h > w else 0.2)
+    try:
+        logo = Image.open(os.path.join(ROOT, "brand", "logo.png")).convert("RGB").resize((int(r * 2), int(r * 2)), Image.LANCZOS)
+        mask = Image.new("L", logo.size, 0)
+        ImageDraw.Draw(mask).ellipse([0, 0, logo.width - 1, logo.height - 1], fill=255)
+        im.paste(logo, (int(cx - r), int(cy - r)), mask)
+        d.ellipse([cx - r - 6, cy - r - 6, cx + r + 6, cy + r + 6], outline=(200, 200, 205), width=6)
+    except Exception:
+        pass
+    big = ImageFont.truetype(os.path.join(FONTS, "Anton-Regular.ttf"), int(u * 0.085))
+    btn = ImageFont.truetype(os.path.join(FONTS, "Anton-Regular.ttf"), int(u * 0.075))
+    small = ImageFont.truetype(os.path.join(FONTS, "CrimsonText-SemiBold.ttf"), int(u * 0.045))
+    y = cy + r + u * 0.09
+    d.text((cx, y), "3:07 AM STORIES", font=big, fill=(236, 232, 226), anchor="mm")
+    bw, bh = u * 0.62, u * 0.15
+    by = y + u * 0.15
+    d.rounded_rectangle([cx - bw / 2, by - bh / 2, cx + bw / 2, by + bh / 2], radius=int(bh * 0.22), fill=c["color"])
+    d.text((cx, by), c["button"], font=btn, fill=(255, 255, 255), anchor="mm")
+    d.text((cx, by + bh / 2 + u * 0.07), c["sub"], font=small, fill=(190, 186, 180), anchor="mm")
+    return im
+
+
 def draw_bg(style, seed, w, h):
+    if style.startswith("endcard:"):
+        return endcard(style[8:], w, h)
     if style.startswith("photo:"):
         return photo_bg(style[6:], seed, w, h)
     rnd = random.Random(seed)
@@ -458,7 +501,8 @@ def caption_events(items, fmt, title):
 
 
 # ---------------------------------------------------------------- main
-def main(story_path, out_path):
+def main(story_path, out_path, platform=None):
+    """platform: None, "youtube" (Subscribe ending) or "facebook" (Follow ending)."""
     story = json.load(open(story_path))
     fmt = story.get("format", "short")
     W, H = (1080, 1920) if fmt == "short" else (1920, 1080)
@@ -470,6 +514,13 @@ def main(story_path, out_path):
             ln = {"text": ln}
         items.append({"text": ln["text"], "say": ln.get("say", ln["text"].replace("\n", " ")),
                       "red": bool(ln.get("red")) or i in red_idx, "scene": ln.get("scene")})
+    if platform:
+        say = CTA[platform]["say"]
+        last = items[-1]["text"].strip().lower()
+        if last.startswith(("follow", "subscribe")):
+            items[-1].update({"text": say, "say": say, "red": False})
+        else:
+            items.append({"text": say, "say": say, "red": False, "scene": None})
 
     work = tempfile.mkdtemp()
     # narration
@@ -485,8 +536,10 @@ def main(story_path, out_path):
             pcm += wf.readframes(wf.getnframes())
         pcm += b"\x00\x00" * int(RATE * it["gap"])
         t += it["speech"] + it["gap"]
-    total = t + 1.2
-    pcm += b"\x00\x00" * int(RATE * 1.2)
+    story_end = t
+    tail = END_SECONDS if platform else 1.2
+    total = t + tail
+    pcm += b"\x00\x00" * int(RATE * tail)
     narr = os.path.join(work, "narration.wav")
     with wave.open(narr, "w") as wf:
         wf.setnchannels(1); wf.setsampwidth(2); wf.setframerate(RATE); wf.writeframes(bytes(pcm))
@@ -508,7 +561,9 @@ def main(story_path, out_path):
                 cur = sc
     else:
         n_seg = 2 if fmt == "short" else max(2, math.ceil(total / 40))
-        plan = [(scenes[s % len(scenes)], total * s / n_seg) for s in range(n_seg)]
+        plan = [(scenes[s % len(scenes)], story_end * s / n_seg) for s in range(n_seg)]
+    if platform:
+        plan.append(("endcard:" + platform, story_end))
     listing, made = [], 0
     for s, (sc, st) in enumerate(plan):
         end = plan[s + 1][1] if s + 1 < len(plan) else total
@@ -545,4 +600,4 @@ def main(story_path, out_path):
 
 
 if __name__ == "__main__":
-    main(sys.argv[1], sys.argv[2])
+    main(sys.argv[1], sys.argv[2], sys.argv[3] if len(sys.argv) > 3 else None)
