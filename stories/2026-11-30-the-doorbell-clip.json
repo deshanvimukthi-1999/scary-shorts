@@ -1,0 +1,21 @@
+{
+  "title": "My Doorbell Camera Recorded Someone Leaving My House at 3:07 AM",
+  "format": "short",
+  "voice": "alan",
+  "scenes": ["hallway", "window"],
+  "lines": [
+    {"text": "My doorbell camera records everyone who comes to my door.", "scene": "photo:house"},
+    {"text": "Last night, it recorded someone leaving.", "red": true},
+    {"text": "I live alone.", "scene": "door"},
+    {"text": "The clip was from 3:07 AM. My front door opening... from the inside.", "say": "The clip was from three oh seven A M. My front door opening... from the inside."},
+    {"text": "A man in my coat stepped onto the porch.", "scene": "photo:road"},
+    "He stared into the camera for eleven minutes.",
+    {"text": "Then he walked back inside.", "red": true},
+    {"text": "The police searched every room. Nobody.", "scene": "photo:stairs"},
+    {"text": "The next night, I watched that door until sunrise.", "scene": "photo:room"},
+    {"text": "This morning, my neighbor waved at me through the window.", "scene": "photo:window"},
+    "\"Nice coat,\" she said. \"Saw you heading off to work at six.\"",
+    {"text": "I haven't left this house in two days.", "scene": "photo:figures", "red": true},
+    "Follow for a new scary story every night."
+  ]
+}
