@@ -1,0 +1,43 @@
+{
+ "road": [
+  "01_ghost_on_moonlit_road.jpg",
+  "18_lone_figure_in_fog.jpg",
+  "20_car_on_foggy_country_road.jpg"
+ ],
+ "house": [
+  "02_haunted_cottage.jpg",
+  "15_abandoned_village_home.jpg"
+ ],
+ "bus": [
+  "04_abandoned_green_bus.jpg"
+ ],
+ "lane": [
+  "05_rainy_village_lane.jpg",
+  "11_woman_on_dark_path.jpg"
+ ],
+ "forest": [
+  "06_woman_in_misty_forest.jpg",
+  "07_ghost_peeking_from_tree.jpg"
+ ],
+ "hospital": [
+  "08_empty_hospital_hall.jpg"
+ ],
+ "shrine": [
+  "10_old_village_shrine.jpg"
+ ],
+ "window": [
+  "12_hand_on_rainy_window.jpg"
+ ],
+ "figures": [
+  "13_figures_under_full_moon.jpg"
+ ],
+ "mirror": [
+  "14_haunted_bathroom_mirror.jpg"
+ ],
+ "room": [
+  "16_ghost_in_dark_room.jpg"
+ ],
+ "stairs": [
+  "17_abandoned_staircase.jpg"
+ ]
+}

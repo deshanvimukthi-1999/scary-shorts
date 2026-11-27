@@ -12,7 +12,9 @@ Story JSON:
   "scenes": ["window", "hallway"],   # optional fallback: 2 scenes split at the midpoint
   # Better: give lines a "scene" to switch pictures as the story moves (new scene starts at that line).
   # Scenes: fog forest hallway window road red static (moods) and
-  #         bus figures house phone mirror door (illustrated, with silhouettes).
+  #         bus figures house phone mirror door (illustrated, with silhouettes) and
+  #         photo:<tag> = a realistic photo from photos/index.json (road house bus lane forest
+  #         hospital shrine window figures mirror room stairs). Prefer photos; vary them.
   "lines": [
     "Every night at 3:07 AM,",                                   # plain line
     {"text": "He was staring at my house.", "red": true},        # red = chilling beat, longer pause
@@ -85,7 +87,35 @@ def trees(d, w, h, rnd, n, base_y, color, min_w, max_w):
             d.line([(x, by), (x + dx, by - rnd.randint(30, 160))], fill=color, width=max(3, tw // 5))
 
 
+PHOTOS = os.path.join(ROOT, "photos")
+try:
+    PHOTO_TAGS = json.load(open(os.path.join(PHOTOS, "index.json")))
+except Exception:
+    PHOTO_TAGS = {}
+
+
+def photo_bg(tag, seed, w, h):
+    """A library photo (see photos/index.json), cover-cropped to w x h and graded to match."""
+    files = PHOTO_TAGS.get(tag) or [f for fs in PHOTO_TAGS.values() for f in fs]
+    src = Image.open(os.path.join(PHOTOS, files[seed % len(files)])).convert("RGB")
+    sw, sh = src.size
+    scale = max(w / sw, h / sh)
+    big = src.resize((math.ceil(sw * scale), math.ceil(sh * scale)), Image.LANCZOS)
+    x0, y0 = (big.width - w) // 2, (big.height - h) // 2
+    im = big.crop((x0, y0, x0 + w, y0 + h))
+    # small sources get upscaled a lot: soften the pixels, then restore some edge
+    if scale > 2:
+        im = im.filter(ImageFilter.GaussianBlur(scale * 0.35)).filter(
+            ImageFilter.UnsharpMask(radius=int(scale * 1.5), percent=60, threshold=2))
+    from PIL import ImageEnhance
+    im = ImageEnhance.Color(im).enhance(0.85)
+    im = ImageEnhance.Contrast(im).enhance(1.08)
+    return im
+
+
 def draw_bg(style, seed, w, h):
+    if style.startswith("photo:"):
+        return photo_bg(style[6:], seed, w, h)
     rnd = random.Random(seed)
     fog = fog_layer(w, h, rnd)
     if style == "fog":
@@ -327,7 +357,7 @@ def sc_door(w, h, rnd, fog):
 
 ILLUSTRATED = {"bus": sc_bus, "figures": sc_figures, "house": sc_house, "phone": sc_phone,
                "mirror": sc_mirror, "door": sc_door}
-SCENES = SCENES + list(ILLUSTRATED)
+SCENES = SCENES + list(ILLUSTRATED) + ["photo:" + t for t in PHOTO_TAGS]
 
 
 def bg_segment(style, seed, W, H, frames, out, variant):

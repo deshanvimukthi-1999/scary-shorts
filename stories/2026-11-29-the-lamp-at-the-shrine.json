@@ -1,0 +1,19 @@
+{
+  "title": "Never Light the Lamp at the Old Shrine",
+  "format": "short",
+  "voice": "ryan",
+  "lines": [
+    {"text": "In my grandmother's village, there is one rule.", "scene": "photo:lane"},
+    {"text": "Never light the lamp at the old shrine after midnight.", "scene": "photo:shrine"},
+    {"text": "Last month, I went back for her funeral.", "scene": "photo:house"},
+    {"text": "That night, walking home, I saw the lamp was already burning.", "scene": "photo:shrine"},
+    {"text": "Someone had lit it.", "red": true},
+    {"text": "Behind me, on the road, I heard bare feet on wet stone.", "scene": "photo:road"},
+    "I didn't turn around. I ran.",
+    {"text": "At the house, I locked the door and looked out the window.", "scene": "photo:window"},
+    {"text": "Nobody was there.", "scene": "photo:forest"},
+    {"text": "Then my grandmother's voice said, from the room behind me...", "scene": "photo:room", "red": true},
+    {"text": "\"Thank you for lighting it.\"", "say": "Thank you... for lighting it.", "red": true},
+    {"text": "Follow for a new scary story every night.", "scene": "photo:figures"}
+  ]
+}
