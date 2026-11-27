@@ -1,0 +1,19 @@
+{
+  "title": "The Last Bus Stops Where There Is No Stop",
+  "format": "short",
+  "voice": "ryan",
+  "scenes": ["road", "fog"],
+  "lines": [
+    "The last bus home always stops once where there is no stop.",
+    "Just dark road. Trees. Nobody gets on.",
+    "Last night, I asked the driver why.",
+    {"text": "He didn't look at me. He said, \"Because they pay.\"", "say": "He didn't look at me. He said... because they pay."},
+    "I laughed and went back to my seat.",
+    "Then I counted the passengers.",
+    {"text": "When I got on, there were six of us.", "red": false},
+    {"text": "Now there were eleven.", "red": true},
+    "None of the new ones had wet umbrellas.",
+    {"text": "It had been raining for hours.", "red": true},
+    "Follow for a new scary story every night."
+  ]
+}
