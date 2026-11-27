@@ -327,7 +327,7 @@ def main(story_path, out_path):
     afc = (f"[2][3][4]amix=3:normalize=0,lowpass=f=380,tremolo=f=0.25:d=0.5,volume=0.55,"
            f"afade=t=in:d=2,afade=t=out:st={max(0, total - 3):.2f}:d=3[bed];"
            f"[1]volume=1.0[v];[v][bed]amix=2:normalize=0:duration=first,loudnorm=I=-14:TP=-1.5:LRA=11,aresample=44100[a]")
-    rate = ["-maxrate", "4M", "-bufsize", "8M"] if fmt == "short" else ["-maxrate", "1.8M", "-bufsize", "3.6M"]
+    rate = ["-maxrate", "4M", "-bufsize", "8M"] if fmt == "short" else ["-maxrate", "1.2M", "-bufsize", "2.4M"]
     tmp = out_path + ".tmp.mp4"
     run(["ffmpeg", "-y", "-loglevel", "error", "-i", bg, "-i", narr,
          "-f", "lavfi", "-i", f"sine=f=55:d={T}", "-f", "lavfi", "-i", f"sine=f=58.3:d={T}",
