@@ -1,1 +1,19 @@
-{"title": "The Light Next Door Turns On at 3:07 AM", "lines": ["Every night at 3:07 AM,", "the light in the empty house\nnext door turns on.", "Nobody has lived there\nfor eleven years.", "Last night, I finally\nlooked through the window.", "A man was standing\nin the kitchen.", "He was staring\nat my house.", "This morning, I checked\nthe photo I took.", "The kitchen was empty.", "But in the reflection...\nmy bedroom light was on.", "Follow for one\nscary story every day."], "red": [5, 8]}
+{
+  "title": "The Light Next Door Turns On at 3:07 AM",
+  "format": "short",
+  "voice": "ryan",
+  "scenes": ["window", "hallway"],
+  "lines": [
+    {"text": "The house next door has been empty for eleven years.", "say": "The house next door has been empty for eleven years."},
+    {"text": "So why does the kitchen light turn on at 3:07 every night?", "say": "So why does the kitchen light turn on... at three oh seven, every night?"},
+    "Last night, I finally looked through the window.",
+    "A man was standing in the kitchen.",
+    {"text": "He wasn't moving. He was staring at my house.", "red": true},
+    "I took a photo and ran back to bed.",
+    "This morning, I checked it.",
+    "The kitchen was empty.",
+    {"text": "But in the window's reflection... my bedroom light was on.", "red": true},
+    {"text": "I live alone.", "red": true},
+    "Follow for a new scary story every day."
+  ]
+}

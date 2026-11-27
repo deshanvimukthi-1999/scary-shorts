@@ -1,0 +1,344 @@
+#!/usr/bin/env python3
+"""Render a narrated, faceless horror video from a story JSON.
+
+Usage:
+  python3 tools/make_video.py story.json out.mp4
+
+Story JSON:
+{
+  "title": "The Light Next Door",
+  "format": "short",                 # "short" = 1080x1920 (Shorts), "long" = 1920x1080
+  "voice": "ryan",                   # "ryan" (US, deep) or "alan" (UK)
+  "scenes": ["window", "hallway"],   # optional, picked from SCENES below; matched to the story
+  "lines": [
+    "Every night at 3:07 AM,",                                   # plain line
+    {"text": "He was staring at my house.", "red": true},        # red = chilling beat, longer pause
+    {"text": "It was 3:07.", "say": "It was three oh seven."}     # "say" = what the voice reads
+  ]
+}
+Shorts: 8-14 lines, ~30-55 s total. Long: 50-90 lines, ~4-7 min.
+Needs: ffmpeg (with libass), Pillow, piper-tts, and a voice model in $VOICE_DIR
+(default /tmp/voices). tools/get_voices.sh downloads them.
+"""
+import json, math, os, random, subprocess, sys, tempfile, wave
+from PIL import Image, ImageDraw, ImageFilter
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+FONTS = os.path.join(ROOT, "fonts")
+VOICE_DIR = os.environ.get("VOICE_DIR", "/tmp/voices")
+VOICES = {"ryan": "en-us-ryan-high.onnx", "alan": "en-gb-alan-low.onnx"}
+SCENES = ["fog", "forest", "hallway", "window", "road", "red", "static"]
+FPS = 30
+RATE = 44100
+
+
+def run(cmd, **kw):
+    subprocess.run(cmd, check=True, **kw)
+
+
+# ---------------------------------------------------------------- backgrounds
+def fog_layer(w, h, rnd, scale=24, blur=40):
+    small = Image.new("L", (max(2, w // scale), max(2, h // scale)))
+    small.putdata([rnd.randint(0, 255) for _ in range(small.width * small.height)])
+    return small.resize((w, h), Image.BICUBIC).filter(ImageFilter.GaussianBlur(blur))
+
+
+def gradient(w, h, top, bottom):
+    im = Image.new("RGB", (w, h))
+    d = ImageDraw.Draw(im)
+    for y in range(h):
+        t = y / (h - 1)
+        d.line([(0, y), (w, y)], fill=tuple(int(top[i] + (bottom[i] - top[i]) * t) for i in range(3)))
+    return im
+
+
+def tint(layer, color, strength):
+    col = Image.new("RGB", layer.size, color)
+    return Image.composite(col, Image.new("RGB", layer.size, (0, 0, 0)), layer.point(lambda v: int(v * strength)))
+
+
+def add(a, b):
+    from PIL import ImageChops
+    return ImageChops.add(a, b)
+
+
+def glow(im, cx, cy, r, color, alpha):
+    g = Image.new("L", im.size, 0)
+    ImageDraw.Draw(g).ellipse([cx - r, cy - r, cx + r, cy + r], fill=255)
+    g = g.filter(ImageFilter.GaussianBlur(r * 0.6))
+    return add(im, tint(g, color, alpha))
+
+
+def trees(d, w, h, rnd, n, base_y, color, min_w, max_w):
+    for _ in range(n):
+        x = rnd.randint(-50, w + 50)
+        tw = rnd.randint(min_w, max_w)
+        top = rnd.randint(-100, int(h * 0.25))
+        d.polygon([(x - tw, base_y), (x + tw, base_y), (x + tw * 0.4, top), (x - tw * 0.4, top)], fill=color)
+        for _ in range(rnd.randint(2, 6)):
+            by = rnd.randint(top + 50, int(base_y * 0.7))
+            dx = rnd.choice([-1, 1]) * rnd.randint(60, 220)
+            d.line([(x, by), (x + dx, by - rnd.randint(30, 160))], fill=color, width=max(3, tw // 5))
+
+
+def draw_bg(style, seed, w, h):
+    rnd = random.Random(seed)
+    fog = fog_layer(w, h, rnd)
+    if style == "fog":
+        im = gradient(w, h, (8, 10, 20), (2, 3, 6))
+        im = glow(im, int(w * rnd.uniform(0.3, 0.7)), int(h * 0.18), int(w * 0.07), (180, 190, 210), 0.5)
+        im = add(im, tint(fog, (60, 70, 95), 0.55))
+    elif style == "forest":
+        im = gradient(w, h, (10, 18, 20), (2, 4, 4))
+        im = glow(im, int(w * 0.5), int(h * 0.35), int(w * 0.3), (40, 60, 60), 0.6)
+        im = add(im, tint(fog, (40, 55, 55), 0.5))
+        d = ImageDraw.Draw(im)
+        trees(d, w, h, rnd, 10, h, (6, 9, 9), 15, 35)
+        im = add(im, tint(fog_layer(w, h, rnd, 30, 50), (30, 40, 40), 0.35))
+        d = ImageDraw.Draw(im)
+        trees(d, w, h, rnd, 6, h, (0, 0, 0), 35, 80)
+    elif style == "hallway":
+        im = Image.new("RGB", (w, h), (4, 4, 5))
+        d = ImageDraw.Draw(im)
+        vx, vy = w / 2 + rnd.randint(-40, 40), h * 0.48
+        bw, bh = w * 0.14, h * 0.16
+        rect = [vx - bw, vy - bh * 0.6, vx + bw, vy + bh]
+        d.polygon([(0, 0), (rect[0], rect[1]), (rect[0], rect[3]), (0, h)], fill=(14, 13, 12))
+        d.polygon([(w, 0), (rect[2], rect[1]), (rect[2], rect[3]), (w, h)], fill=(10, 9, 9))
+        d.polygon([(0, 0), (w, 0), (rect[2], rect[1]), (rect[0], rect[1])], fill=(7, 7, 7))
+        d.polygon([(0, h), (w, h), (rect[2], rect[3]), (rect[0], rect[3])], fill=(18, 15, 13))
+        d.rectangle(rect, fill=(2, 2, 2))
+        dw, dh = bw * 0.55, bh * 1.2
+        door = [vx - dw / 2, rect[3] - dh, vx + dw / 2, rect[3]]
+        d.rectangle(door, fill=(12, 10, 9))
+        d.line([(door[0], door[3] - 2), (door[2], door[3] - 2)], fill=(170, 140, 90), width=4)
+        im = glow(im, int(vx), int(door[3]), int(dw * 0.6), (140, 110, 70), 0.35)
+        im = glow(im, int(vx), int(h * 0.08), int(w * 0.12), (90, 80, 60), 0.3)
+        im = add(im, tint(fog, (25, 22, 20), 0.35))
+    elif style == "window":
+        im = Image.new("RGB", (w, h), (5, 5, 7))
+        d = ImageDraw.Draw(im)
+        ww, wh = w * 0.62, h * 0.42
+        x0, y0 = (w - ww) / 2, h * 0.2
+        outside = gradient(int(ww), int(wh), (28, 34, 52), (10, 12, 20))
+        rain = ImageDraw.Draw(outside)
+        for _ in range(260):
+            x, y = rnd.randint(0, int(ww)), rnd.randint(0, int(wh))
+            rain.line([(x, y), (x - 6, y + 40)], fill=(70, 80, 100), width=1)
+        if rnd.random() < 0.6:  # faint figure outside
+            fx, fy = rnd.randint(int(ww * 0.25), int(ww * 0.75)), int(wh * 0.55)
+            rain.ellipse([fx - 22, fy - 70, fx + 22, fy - 20], fill=(4, 4, 6))
+            rain.polygon([(fx - 45, fy + 160), (fx + 45, fy + 160), (fx + 25, fy - 22), (fx - 25, fy - 22)], fill=(4, 4, 6))
+        im.paste(outside.filter(ImageFilter.GaussianBlur(1.5)), (int(x0), int(y0)))
+        fw = 18
+        d.rectangle([x0, y0, x0 + ww, y0 + wh], outline=(14, 12, 11), width=fw)
+        d.line([(x0 + ww / 2, y0), (x0 + ww / 2, y0 + wh)], fill=(14, 12, 11), width=fw)
+        d.line([(x0, y0 + wh / 2), (x0 + ww, y0 + wh / 2)], fill=(14, 12, 11), width=fw)
+        im = add(im, tint(fog, (20, 22, 30), 0.3))
+    elif style == "road":
+        im = gradient(w, h, (6, 8, 14), (3, 3, 4))
+        d = ImageDraw.Draw(im)
+        vx, vy = w / 2, h * 0.46
+        d.polygon([(vx - 8, vy), (vx + 8, vy), (w * 0.95, h), (w * 0.05, h)], fill=(13, 13, 14))
+        y, seg = vy + 10, 12
+        while y < h:
+            t = (y - vy) / (h - vy)
+            d.polygon([(vx - 2 - 10 * t, y), (vx + 2 + 10 * t, y), (vx + 2 + 10 * t, y + seg), (vx - 2 - 10 * t, y + seg)], fill=(90, 85, 60))
+            y += seg * 2.4
+            seg *= 1.35
+        trees(d, w, h, rnd, 5, vy + 40, (2, 2, 3), 10, 25)
+        lx = w * rnd.choice([0.22, 0.78])
+        d.line([(lx, h * 0.62), (lx, h * 0.3)], fill=(3, 3, 3), width=8)
+        im = glow(im, int(lx), int(h * 0.3), int(w * 0.12), (170, 140, 80), 0.45)
+        im = add(im, tint(fog, (35, 35, 45), 0.4))
+    elif style == "red":
+        im = gradient(w, h, (30, 2, 4), (5, 0, 1))
+        im = add(im, tint(fog, (90, 10, 14), 0.5))
+        im = glow(im, w // 2, h // 2, int(w * 0.25), (60, 0, 5), 0.5)
+    else:  # static / VHS
+        im = Image.new("RGB", (w, h), (6, 6, 6))
+        n = Image.new("L", (w // 3, h // 3))
+        n.putdata([rnd.randint(0, 40) for _ in range(n.width * n.height)])
+        im = add(im, tint(n.resize((w, h)), (120, 120, 130), 0.5))
+        d = ImageDraw.Draw(im)
+        for y in range(0, h, 6):
+            d.line([(0, y), (w, y)], fill=(0, 0, 0), width=2)
+    return im
+
+
+def bg_segment(style, seed, W, H, frames, out, variant):
+    big = draw_bg(style, seed, int(W * 1.25), int(H * 1.25))
+    png = out + ".png"
+    big.save(png)
+    zin = variant % 2 == 0
+    z = f"1+0.10*on/{frames}" if zin else f"1.10-0.10*on/{frames}"
+    px = ["iw/2-(iw/zoom/2)", f"(iw-iw/zoom)*on/{frames}", f"(iw-iw/zoom)*(1-on/{frames})"][variant % 3]
+    vf = (f"zoompan=z='{z}':x='{px}':y='ih/2-(ih/zoom/2)':d={frames}:s={W}x{H}:fps={FPS},"
+          "format=yuv420p")
+    tmp = out + ".tmp.mp4"
+    run(["ffmpeg", "-y", "-loglevel", "error", "-i", png, "-vf", vf, "-frames:v", str(frames),
+         "-c:v", "libx264", "-crf", "18", "-preset", "veryfast", "-pix_fmt", "yuv420p", "-r", str(FPS), tmp])
+    os.rename(tmp, out)
+
+
+# ---------------------------------------------------------------- narration
+def tts(text, voice, out_wav, work):
+    model = os.path.join(VOICE_DIR, VOICES[voice])
+    raw = os.path.join(work, "raw.wav")
+    subprocess.run([sys.executable, "-m", "piper", "-m", model, "-f", raw, "--length-scale", "1.12",
+                    "--sentence-silence", "0.25"], input=text.encode(), check=True,
+                   stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    sr = int(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "stream=sample_rate",
+                                      "-of", "csv=p=0", raw]).strip())
+    # lower the pitch a little, keep the speed, add a faint echo
+    af = (f"asetrate={int(sr * 0.9)},aresample={RATE},atempo={1 / 0.9:.4f},"
+          "aecho=0.8:0.5:70:0.18,highpass=f=70,volume=1.6")
+    run(["ffmpeg", "-y", "-loglevel", "error", "-i", raw, "-af", af, "-ac", "1", "-ar", str(RATE),
+         "-sample_fmt", "s16", out_wav])
+    with wave.open(out_wav) as wf:
+        return wf.getnframes() / wf.getframerate()
+
+
+# ---------------------------------------------------------------- captions
+def ass_time(t):
+    t = max(0, t)
+    return f"{int(t // 3600)}:{int(t % 3600 // 60):02d}:{t % 60:05.2f}"
+
+
+def esc(s):
+    return s.replace("\\", "").replace("{", "(").replace("}", ")").replace("\n", " ")
+
+
+def build_ass(events, fmt, W, H, path):
+    if fmt == "short":
+        styles = [
+            f"Style: Main,Anton,124,&H00F0F0F0,&H00F0F0F0,&H00000000,&H80000000,0,0,0,0,100,100,1,0,1,8,3,5,70,70,0,1",
+            f"Style: Red,Anton,134,&H002828E6,&H002828E6,&H00000000,&H80000000,0,0,0,0,100,100,1,0,1,8,3,5,70,70,0,1",
+        ]
+    else:
+        styles = [
+            f"Style: Main,Crimson Text,64,&H00E6EBF0,&H00E6EBF0,&H00000000,&H90000000,-1,0,0,0,100,100,0,0,1,3,2,2,160,160,90,1",
+            f"Style: Red,Crimson Text,68,&H003030E0,&H003030E0,&H00000000,&H90000000,-1,0,0,0,100,100,0,0,1,3,2,2,160,160,90,1",
+            f"Style: Title,Crimson Text,110,&H00E6EBF0,&H00E6EBF0,&H00000000,&H90000000,-1,0,0,0,100,100,2,0,1,4,3,5,160,160,0,1",
+        ]
+    head = ("[Script Info]\nScriptType: v4.00+\nWrapStyle: 0\n"
+            f"PlayResX: {W}\nPlayResY: {H}\n\n[V4+ Styles]\n"
+            "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, "
+            "Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, "
+            "Alignment, MarginL, MarginR, MarginV, Encoding\n" + "\n".join(styles) +
+            "\n\n[Events]\nFormat: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text\n")
+    lines = []
+    for st, en, style, text, effect in events:
+        lines.append(f"Dialogue: 0,{ass_time(st)},{ass_time(en)},{style},,0,0,0,,{effect}{esc(text)}")
+    open(path, "w").write(head + "\n".join(lines) + "\n")
+
+
+def caption_events(items, fmt, title):
+    ev = []
+    for it in items:
+        style = "Red" if it["red"] else "Main"
+        st, dur = it["start"], it["speech"]
+        if fmt == "short":
+            words = it["text"].replace("\n", " ").split()
+            chunks, cur = [], []
+            for wd in words:
+                cur.append(wd)
+                if len(cur) == 3 or wd.endswith((".", ",", "?", "!", "...")):
+                    chunks.append(cur)
+                    cur = []
+            if cur:
+                chunks.append(cur)
+            total_chars = sum(len(" ".join(c)) for c in chunks) or 1
+            t = st
+            for i, c in enumerate(chunks):
+                txt = " ".join(c).upper()
+                d = dur * len(" ".join(c)) / total_chars
+                end = t + d if i < len(chunks) - 1 else st + dur + it["gap"] * 0.8
+                ev.append((t, end, style, txt, r"{\fad(60,80)\fscx85\fscy85\t(0,120,\fscx100\fscy100)}"))
+                t += d
+        else:
+            ev.append((st, st + dur + it["gap"] * 0.7, style, it["text"], r"{\fad(250,250)}"))
+    if fmt == "long" and title:
+        ev.insert(0, (0.3, 4.2, "Title", title, r"{\fad(600,600)}"))
+    return ev
+
+
+# ---------------------------------------------------------------- main
+def main(story_path, out_path):
+    story = json.load(open(story_path))
+    fmt = story.get("format", "short")
+    W, H = (1080, 1920) if fmt == "short" else (1920, 1080)
+    voice = story.get("voice", "ryan")
+    red_idx = set(story.get("red", []))
+    items = []
+    for i, ln in enumerate(story["lines"]):
+        if isinstance(ln, str):
+            ln = {"text": ln}
+        items.append({"text": ln["text"], "say": ln.get("say", ln["text"].replace("\n", " ")),
+                      "red": bool(ln.get("red")) or i in red_idx})
+
+    work = tempfile.mkdtemp()
+    # narration
+    t = 4.5 if fmt == "long" else 0.25
+    pcm = bytearray()
+    pcm += b"\x00\x00" * int(RATE * t)
+    for i, it in enumerate(items):
+        wav = os.path.join(work, f"n{i:03d}.wav")
+        it["speech"] = tts(it["say"], voice, wav, work)
+        it["gap"] = 0.9 if it["red"] else 0.35
+        it["start"] = t
+        with wave.open(wav) as wf:
+            pcm += wf.readframes(wf.getnframes())
+        pcm += b"\x00\x00" * int(RATE * it["gap"])
+        t += it["speech"] + it["gap"]
+    total = t + 1.2
+    pcm += b"\x00\x00" * int(RATE * 1.2)
+    narr = os.path.join(work, "narration.wav")
+    with wave.open(narr, "w") as wf:
+        wf.setnchannels(1); wf.setsampwidth(2); wf.setframerate(RATE); wf.writeframes(bytes(pcm))
+
+    # backgrounds: Shorts change scene at the midpoint, long-form about every 40 s
+    scenes = [s for s in story.get("scenes", []) if s in SCENES]
+    seed = sum(map(ord, story.get("title", story_path)))
+    rnd = random.Random(seed)
+    if not scenes:
+        scenes = rnd.sample(SCENES[:5], 2)
+    n_seg = 2 if fmt == "short" else max(2, math.ceil(total / 40))
+    total_frames = math.ceil(total * FPS)
+    per = math.ceil(total_frames / n_seg)
+    listing, made = [], 0
+    for s in range(n_seg):
+        frames = min(per, total_frames - made)
+        out = os.path.join(work, f"bg{s:02d}.mp4")
+        bg_segment(scenes[s % len(scenes)], seed + s, W, H, frames, out, s + seed)
+        listing.append(f"file '{out}'")
+        made += frames
+    lst = os.path.join(work, "bg.txt")
+    open(lst, "w").write("\n".join(listing) + "\n")
+    bg = os.path.join(work, "bg.mp4")
+    run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", bg])
+
+    ass = os.path.join(work, "caps.ass")
+    build_ass(caption_events(items, fmt, story.get("title")), fmt, W, H, ass)
+
+    # final pass: captions + film grain + vignette, narration over an ambient drone
+    T = f"{total:.2f}"
+    vf = f"noise=alls=7:allf=t,vignette=PI/4.5,eq=brightness=0.025:gamma=1.08,subtitles={ass}:fontsdir={FONTS},format=yuv420p"
+    afc = (f"[2][3][4]amix=3:normalize=0,lowpass=f=380,tremolo=f=0.25:d=0.5,volume=0.55,"
+           f"afade=t=in:d=2,afade=t=out:st={max(0, total - 3):.2f}:d=3[bed];"
+           f"[1]volume=1.0[v];[v][bed]amix=2:normalize=0:duration=first,loudnorm=I=-14:TP=-1.5:LRA=11,aresample=44100[a]")
+    rate = ["-maxrate", "4M", "-bufsize", "8M"] if fmt == "short" else ["-maxrate", "1.8M", "-bufsize", "3.6M"]
+    tmp = out_path + ".tmp.mp4"
+    run(["ffmpeg", "-y", "-loglevel", "error", "-i", bg, "-i", narr,
+         "-f", "lavfi", "-i", f"sine=f=55:d={T}", "-f", "lavfi", "-i", f"sine=f=58.3:d={T}",
+         "-f", "lavfi", "-i", f"anoisesrc=c=brown:a=0.08:d={T}",
+         "-filter_complex", afc, "-map", "0:v", "-map", "[a]", "-vf", vf,
+         "-c:v", "libx264", "-crf", "21", "-preset", "veryfast", *rate, "-pix_fmt", "yuv420p",
+         "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", "-t", T, tmp])
+    os.rename(tmp, out_path)
+    size = os.path.getsize(out_path) / 1e6
+    print(f"{out_path} {total:.1f}s {size:.1f}MB")
+
+
+if __name__ == "__main__":
+    main(sys.argv[1], sys.argv[2])
