@@ -1,7 +1,7 @@
 {
   "title": "My Doorbell Camera Recorded Someone Leaving My House at 3:07 AM",
   "format": "short",
-  "voice": "alan",
+  "voice": "ryan",
   "scenes": ["hallway", "window"],
   "lines": [
     {"text": "My doorbell camera records everyone who comes to my door.", "scene": "photo:house"},
