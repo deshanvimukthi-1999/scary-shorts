@@ -9,11 +9,15 @@ Story JSON:
   "title": "The Light Next Door",
   "format": "short",                 # "short" = 1080x1920 (Shorts), "long" = 1920x1080
   "voice": "ryan",                   # "ryan" (US, deep) or "alan" (UK)
-  "scenes": ["window", "hallway"],   # optional, picked from SCENES below; matched to the story
+  "scenes": ["window", "hallway"],   # optional fallback: 2 scenes split at the midpoint
+  # Better: give lines a "scene" to switch pictures as the story moves (new scene starts at that line).
+  # Scenes: fog forest hallway window road red static (moods) and
+  #         bus figures house phone mirror door (illustrated, with silhouettes).
   "lines": [
     "Every night at 3:07 AM,",                                   # plain line
     {"text": "He was staring at my house.", "red": true},        # red = chilling beat, longer pause
-    {"text": "It was 3:07.", "say": "It was three oh seven."}     # "say" = what the voice reads
+    {"text": "It was 3:07.", "say": "It was three oh seven."},    # "say" = what the voice reads
+    {"text": "Then I saw him.", "scene": "figures"}                # switch picture here
   ]
 }
 Shorts: 8-14 lines, ~30-55 s total. Long: 50-90 lines, ~4-7 min.
@@ -155,6 +159,8 @@ def draw_bg(style, seed, w, h):
         im = gradient(w, h, (30, 2, 4), (5, 0, 1))
         im = add(im, tint(fog, (90, 10, 14), 0.5))
         im = glow(im, w // 2, h // 2, int(w * 0.25), (60, 0, 5), 0.5)
+    elif style in ILLUSTRATED:
+        im = ILLUSTRATED[style](w, h, rnd, fog)
     else:  # static / VHS
         im = Image.new("RGB", (w, h), (6, 6, 6))
         n = Image.new("L", (w // 3, h // 3))
@@ -164,6 +170,164 @@ def draw_bg(style, seed, w, h):
         for y in range(0, h, 6):
             d.line([(0, y), (w, y)], fill=(0, 0, 0), width=2)
     return im
+
+
+# ---------------------------------------------------------------- illustrated scenes
+def person(d, x, y, s, color, hat=False):
+    """Silhouette of a standing/sitting person; (x, y) = feet centre, s = height in px."""
+    hr = s * 0.09
+    d.ellipse([x - hr, y - s, x + hr, y - s + hr * 2.2], fill=color)
+    d.polygon([(x - s * 0.17, y), (x + s * 0.17, y), (x + s * 0.15, y - s * 0.55),
+               (x + s * 0.12, y - s * 0.8), (x - s * 0.12, y - s * 0.8), (x - s * 0.15, y - s * 0.55)], fill=color)
+    if hat:
+        d.rectangle([x - hr * 1.6, y - s - hr * 0.1, x + hr * 1.6, y - s + hr * 0.25], fill=color)
+
+
+def rain(d, w, h, rnd, n, color, box=None):
+    x0, y0, x1, y1 = box or (0, 0, w, h)
+    for _ in range(n):
+        x, y = rnd.randint(int(x0), int(x1)), rnd.randint(int(y0), int(y1))
+        d.line([(x, y), (x - 5, y + rnd.randint(25, 55))], fill=color, width=1)
+
+
+def sc_bus(w, h, rnd, fog):
+    im = gradient(w, h, (16, 18, 20), (6, 6, 7))
+    d = ImageDraw.Draw(im)
+    vx, vy = w / 2, h * 0.42
+    # side windows (rainy night outside)
+    for side in (-1, 1):
+        for k in range(3):
+            t0, t1 = 0.15 + k * 0.28, 0.15 + k * 0.28 + 0.22
+            xa = vx + side * (w * 0.08 + (w * 0.55) * t0)
+            xb = vx + side * (w * 0.08 + (w * 0.55) * t1)
+            ya0, yb0 = vy - h * 0.06 - h * 0.18 * t0, vy - h * 0.06 - h * 0.18 * t1
+            ya1, yb1 = vy + h * 0.02 + h * 0.05 * t0, vy + h * 0.02 + h * 0.05 * t1
+            d.polygon([(xa, ya0), (xb, yb0), (xb, yb1), (xa, ya1)], fill=(14, 20, 34))
+            rain(d, w, h, rnd, 40, (50, 62, 88), (min(xa, xb), min(ya0, yb0), max(xa, xb), max(ya1, yb1)))
+    # aisle floor and ceiling light strip
+    d.polygon([(vx - 40, vy + 40), (vx + 40, vy + 40), (w * 0.72, h), (w * 0.28, h)], fill=(22, 20, 18))
+    d.polygon([(vx - 30, vy - h * 0.12), (vx + 30, vy - h * 0.12), (w * 0.6, 0), (w * 0.4, 0)], fill=(60, 62, 50))
+    im = glow(im, int(vx), int(h * 0.05), int(w * 0.25), (120, 130, 90), 0.35)
+    d = ImageDraw.Draw(im)
+    # seats (backs) receding, with passengers
+    for k in range(6, -1, -1):
+        t = k / 6
+        sc = 1 - t * 0.8
+        yb = vy + 60 + (h - vy - 60) * (1 - t) ** 1.6 * 0.95
+        for side in (-1, 1):
+            xc = vx + side * (70 + 330 * sc)
+            sw, sh = 210 * sc, 300 * sc
+            d.rounded_rectangle([xc - sw / 2, yb - sh, xc + sw / 2, yb], radius=int(20 * sc) + 1, fill=(32, 14, 14))
+            if rnd.random() < 0.55:
+                person(d, xc, yb - sh * 0.55, sh * 1.25, (4, 4, 5))
+    # one figure standing far down the aisle
+    person(d, vx, vy + 70, 230, (2, 2, 3))
+    im = add(im, tint(fog, (25, 28, 30), 0.25))
+    return im
+
+
+def sc_figures(w, h, rnd, fog):
+    im = gradient(w, h, (12, 14, 22), (3, 3, 5))
+    im = glow(im, w // 2, int(h * 0.3), int(w * 0.35), (60, 70, 95), 0.5)
+    im = add(im, tint(fog, (45, 50, 65), 0.5))
+    d = ImageDraw.Draw(im)
+    base = h * 0.72
+    for k in range(9):
+        x = w * (0.08 + 0.84 * k / 8) + rnd.randint(-30, 30)
+        s = rnd.randint(380, 520)
+        person(d, x, base + rnd.randint(-20, 20), s, (6, 6, 9), hat=rnd.random() < 0.3)
+    d.rectangle([0, base + 10, w, h], fill=(3, 3, 4))
+    for k in range(9):  # faint eyes on a couple of them
+        if rnd.random() < 0.25:
+            x = w * (0.08 + 0.84 * k / 8)
+            d.ellipse([x - 14, base - 445, x - 6, base - 437], fill=(200, 200, 210))
+            d.ellipse([x + 6, base - 445, x + 14, base - 437], fill=(200, 200, 210))
+    im = add(im, tint(fog_layer(w, h, rnd, 30, 50), (30, 34, 44), 0.3))
+    return im
+
+
+def sc_house(w, h, rnd, fog):
+    im = gradient(w, h, (10, 14, 26), (3, 4, 8))
+    im = glow(im, int(w * 0.8), int(h * 0.12), int(w * 0.06), (210, 215, 230), 0.6)
+    d = ImageDraw.Draw(im)
+    gx = h * 0.68
+    hx0, hx1 = w * 0.18, w * 0.82
+    d.polygon([(hx0 - 40, gx - h * 0.25), (w / 2, gx - h * 0.42), (hx1 + 40, gx - h * 0.25)], fill=(8, 8, 11))
+    d.rectangle([hx0, gx - h * 0.25, hx1, gx], fill=(11, 11, 14))
+    lit = rnd.randint(0, 3)
+    for k in range(4):
+        wx = hx0 + (hx1 - hx0) * (0.12 + 0.22 * k)
+        box = [wx, gx - h * 0.2, wx + w * 0.11, gx - h * 0.12]
+        d.rectangle(box, fill=(200, 160, 90) if k == lit else (6, 7, 10))
+        if k == lit:
+            person(d, wx + w * 0.055, box[3], h * 0.075, (20, 12, 6))
+    im = glow(im, int(hx0 + (hx1 - hx0) * (0.12 + 0.22 * lit) + w * 0.055), int(gx - h * 0.16), int(w * 0.12), (200, 150, 80), 0.3)
+    d = ImageDraw.Draw(im)
+    d.rectangle([0, gx, w, h], fill=(4, 5, 6))
+    trees(d, w, h, rnd, 4, gx + 20, (2, 2, 3), 10, 25)
+    im = add(im, tint(fog, (25, 30, 45), 0.35))
+    return im
+
+
+def sc_phone(w, h, rnd, fog):
+    im = gradient(w, h, (6, 6, 9), (2, 2, 3))
+    pw, ph = w * 0.5, h * 0.5
+    x0, y0 = (w - pw) / 2, h * 0.22
+    im = glow(im, int(w / 2), int(y0 + ph / 2), int(pw * 0.9), (60, 90, 140), 0.45)
+    d = ImageDraw.Draw(im)
+    d.rounded_rectangle([x0, y0, x0 + pw, y0 + ph], radius=60, fill=(12, 12, 14), outline=(40, 40, 46), width=6)
+    sx0, sy0, sx1, sy1 = x0 + 24, y0 + 60, x0 + pw - 24, y0 + ph - 60
+    d.rounded_rectangle([sx0, sy0, sx1, sy1], radius=30, fill=(18, 24, 36))
+    for k in range(4):  # message bubbles
+        by = sy0 + 60 + k * 150
+        right = k % 2 == 1
+        bw = (sx1 - sx0) * rnd.uniform(0.45, 0.7)
+        bx = sx1 - 30 - bw if right else sx0 + 30
+        d.rounded_rectangle([bx, by, bx + bw, by + 100], radius=36, fill=(70, 110, 180) if right else (48, 52, 60))
+    d.rounded_rectangle([sx0 + 30, sy1 - 150, sx0 + 30 + (sx1 - sx0) * 0.55, sy1 - 50], radius=36, fill=(120, 20, 24))
+    im = add(im, tint(fog, (20, 22, 30), 0.25))
+    return im
+
+
+def sc_mirror(w, h, rnd, fog):
+    im = gradient(w, h, (14, 12, 12), (4, 3, 3))
+    d = ImageDraw.Draw(im)
+    mx0, my0, mx1, my1 = w * 0.2, h * 0.16, w * 0.8, h * 0.62
+    d.rounded_rectangle([mx0 - 26, my0 - 26, mx1 + 26, my1 + 26], radius=40, fill=(40, 30, 20))
+    inner = gradient(int(mx1 - mx0), int(my1 - my0), (30, 34, 40), (10, 11, 14))
+    di = ImageDraw.Draw(inner)
+    iw, ih = inner.size
+    person(di, iw * 0.42, ih * 1.05, ih * 0.95, (6, 6, 8))       # you
+    person(di, iw * 0.72, ih * 1.05, ih * 1.02, (2, 2, 3))      # someone behind you
+    di.ellipse([iw * 0.7 - 12, ih * 0.11, iw * 0.7 - 2, ih * 0.11 + 10], fill=(210, 210, 220))
+    di.ellipse([iw * 0.74 + 2, ih * 0.11, iw * 0.74 + 12, ih * 0.11 + 10], fill=(210, 210, 220))
+    im.paste(inner.filter(ImageFilter.GaussianBlur(1.2)), (int(mx0), int(my0)))
+    d = ImageDraw.Draw(im)
+    d.rectangle([w * 0.1, my1 + 70, w * 0.9, my1 + 140], fill=(30, 28, 26))
+    im = glow(im, int(w * 0.5), int(my0 - 60), int(w * 0.2), (130, 110, 80), 0.3)
+    im = add(im, tint(fog, (25, 22, 20), 0.25))
+    return im
+
+
+def sc_door(w, h, rnd, fog):
+    im = gradient(w, h, (8, 8, 10), (2, 2, 3))
+    d = ImageDraw.Draw(im)
+    dx0, dx1, dy0, dy1 = w * 0.28, w * 0.72, h * 0.22, h * 0.78
+    d.rectangle([dx0 - 30, dy0 - 30, dx1 + 30, dy1], fill=(20, 16, 12))
+    d.rectangle([dx0, dy0, dx1, dy1], fill=(14, 11, 9))
+    gap = (dx1 - dx0) * 0.14  # door open a crack
+    d.polygon([(dx1 - gap, dy0), (dx1, dy0), (dx1, dy1), (dx1 - gap, dy1)], fill=(1, 1, 1))
+    d.ellipse([dx1 - gap + 10, dy0 + (dy1 - dy0) * 0.35, dx1 - gap + 26, dy0 + (dy1 - dy0) * 0.35 + 16], fill=(220, 220, 225))
+    d.ellipse([dx0 + 30, (dy0 + dy1) / 2, dx0 + 60, (dy0 + dy1) / 2 + 30], fill=(120, 100, 60))
+    d.rectangle([0, dy1, w, h], fill=(10, 8, 7))
+    im = glow(im, int(w / 2), int(dy1 + 10), int(w * 0.3), (70, 60, 50), 0.25)
+    im = add(im, tint(fog, (20, 18, 16), 0.3))
+    return im
+
+
+ILLUSTRATED = {"bus": sc_bus, "figures": sc_figures, "house": sc_house, "phone": sc_phone,
+               "mirror": sc_mirror, "door": sc_door}
+SCENES = SCENES + list(ILLUSTRATED)
 
 
 def bg_segment(style, seed, W, H, frames, out, variant):
@@ -275,7 +439,7 @@ def main(story_path, out_path):
         if isinstance(ln, str):
             ln = {"text": ln}
         items.append({"text": ln["text"], "say": ln.get("say", ln["text"].replace("\n", " ")),
-                      "red": bool(ln.get("red")) or i in red_idx})
+                      "red": bool(ln.get("red")) or i in red_idx, "scene": ln.get("scene")})
 
     work = tempfile.mkdtemp()
     # narration
@@ -303,14 +467,24 @@ def main(story_path, out_path):
     rnd = random.Random(seed)
     if not scenes:
         scenes = rnd.sample(SCENES[:5], 2)
-    n_seg = 2 if fmt == "short" else max(2, math.ceil(total / 40))
     total_frames = math.ceil(total * FPS)
-    per = math.ceil(total_frames / n_seg)
+    plan = []  # (scene, start_seconds)
+    if any(it["scene"] in SCENES for it in items):
+        cur = None
+        for it in items:
+            sc = it["scene"] if it["scene"] in SCENES else cur
+            if sc and sc != cur:
+                plan.append((sc, 0.0 if not plan else it["start"]))
+                cur = sc
+    else:
+        n_seg = 2 if fmt == "short" else max(2, math.ceil(total / 40))
+        plan = [(scenes[s % len(scenes)], total * s / n_seg) for s in range(n_seg)]
     listing, made = [], 0
-    for s in range(n_seg):
-        frames = min(per, total_frames - made)
+    for s, (sc, st) in enumerate(plan):
+        end = plan[s + 1][1] if s + 1 < len(plan) else total
+        frames = total_frames - made if s == len(plan) - 1 else max(1, round(end * FPS) - made)
         out = os.path.join(work, f"bg{s:02d}.mp4")
-        bg_segment(scenes[s % len(scenes)], seed + s, W, H, frames, out, s + seed)
+        bg_segment(sc, seed + s, W, H, frames, out, s + seed)
         listing.append(f"file '{out}'")
         made += frames
     lst = os.path.join(work, "bg.txt")
