@@ -2,5 +2,5 @@
 
 | Date | Title | Status |
 |---|---|---|
-| 2026-11-27 | The Empty House Next Door Turns Its Light On at 3:07 AM | posted manually by the user |
-| 2026-11-28 | The Last Bus Stops Where There Is No Stop | pending upload |
+| 2026-11-27 | The Empty House Next Door Turns Its Light On at 3:07 AM | posted https://www.youtube.com/watch?v=DOMwgGCPOO4 (manually by the user) |
+| 2026-11-28 | The Last Bus Stops Where There Is No Stop | posted https://www.youtube.com/watch?v=tfSqYtaqHxw (via Zapier) |
