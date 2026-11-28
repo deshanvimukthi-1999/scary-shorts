@@ -1,0 +1,31 @@
+{
+ "title": "The Empty House Next Door - Part 2",
+ "yt_title": "I Finally Went Inside the Empty House Next Door at 3:07 AM | Part 2",
+ "hook": "The house next door has been empty for eleven years, but its kitchen light turns on at 3:07 every night. Last night, I went inside.",
+ "tags": ["empty house next door","part 2","3am horror","neighbour horror","haunted house","scary stories","horror story","creepy","ghost story","shorts"],
+ "format": "short",
+ "voice": "ryan",
+ "lines": [
+  {"text": "The house next door has been empty for eleven years.", "scene": "photo:house"},
+  {"text": "Last night, at 3:07, its kitchen light turned on again.", "say": "Last night, at three oh seven, its kitchen light turned on again.", "scene": "photo:window"},
+  {"text": "This time, I didn't hide. I went over there.", "scene": "photo:lane"},
+  {"text": "The back door wasn't locked. It was already open. Just a little.", "scene": "door", "red": true},
+  {"text": "Inside, everything was covered in dust. Except the kitchen.", "scene": "photo:room"},
+  {"text": "The kitchen was clean. A table set for two. Two cups of tea, still warm."},
+  {"text": "On the fridge were dozens of photos.", "scene": "photo:hospital"},
+  {"text": "All of them were of my house. Taken from this window. One for every night.", "red": true},
+  {"text": "Me closing my curtains. Me locking my door. Me turning off my light.", "scene": "photo:window"},
+  {"text": "The last photo was different.", "scene": "photo:room"},
+  {"text": "It was me, asleep in my bed.", "red": true},
+  {"text": "Taken from inside my bedroom.", "scene": "red", "red": true},
+  {"text": "I backed away from the fridge and looked out the kitchen window, at my own house.", "scene": "photo:house"},
+  {"text": "My bedroom light was on."},
+  {"text": "And a man was standing in my bedroom window, staring right back at me.", "scene": "photo:figures", "red": true},
+  {"text": "He was wearing my shirt. He was holding my phone."},
+  {"text": "My phone buzzed in my pocket. A new photo.", "scene": "phone"},
+  {"text": "It was me. Standing in this kitchen. Taken from behind.", "red": true},
+  {"text": "The kitchen light clicked off.", "scene": "static"},
+  {"text": "And a voice behind me whispered, \"It's my turn to live next door.\"", "say": "And a voice behind me whispered. It's my turn... to live next door.", "scene": "photo:stairs", "red": true},
+  {"text": "Follow for a new scary story every night.", "scene": "photo:house"}
+ ]
+}
