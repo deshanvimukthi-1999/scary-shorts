@@ -1,0 +1,31 @@
+{
+  "title": "If Someone Calls Your Name at Night, Don't Answer",
+  "format": "short",
+  "voice": "ryan",
+  "lines": [
+    {"text": "If someone calls your name three times at night, don't answer.", "scene": "photo:lane"},
+    {"text": "My grandmother said it every single day in our village.", "scene": "photo:house"},
+    {"text": "Last month, I went back to her old house. Alone.", "scene": "photo:road"},
+    {"text": "My mother was in a hospital in Colombo, a hundred kilometres away.", "scene": "photo:hospital"},
+    {"text": "The first night, at exactly 3:07, someone called from outside my window.", "say": "The first night, at exactly three oh seven, someone called from outside my window.", "scene": "photo:window"},
+    {"text": "\"Son...\"", "say": "Son.", "red": true},
+    {"text": "It was my mother's voice. Exactly my mother's voice."},
+    {"text": "But my mother was a hundred kilometres away.", "scene": "photo:road"},
+    {"text": "I didn't answer. I pulled the blanket over my head and waited.", "scene": "photo:room"},
+    {"text": "It called twice more. Then it stopped."},
+    {"text": "The second night, the voice came from right outside the door.", "scene": "door"},
+    {"text": "\"Son... open the door. I'm so cold.\"", "say": "Son... open the door. I'm so cold.", "red": true},
+    {"text": "I covered my ears and sat there until the sun came up."},
+    {"text": "In the morning, I called the hospital.", "scene": "phone"},
+    {"text": "The nurse said my mother was fine. She had slept through the whole night."},
+    {"text": "So who was standing outside my house?", "scene": "photo:forest"},
+    {"text": "The third night, at 3:07, I was wide awake, waiting.", "say": "The third night, at three oh seven, I was wide awake, waiting.", "scene": "photo:stairs"},
+    {"text": "But nobody called."},
+    {"text": "The window was silent. The door was silent.", "scene": "photo:window"},
+    {"text": "I finally let out a breath. I thought it was over.", "scene": "photo:room"},
+    {"text": "Then, right next to my ear, from the bed beside me, someone whispered...", "red": true},
+    {"text": "\"You don't have to answer anymore, son.\"", "say": "You don't have to answer anymore, son.", "scene": "red", "red": true},
+    {"text": "\"I'm already inside.\"", "say": "I'm already inside.", "scene": "photo:figures", "red": true},
+    {"text": "Follow for a new scary story every night.", "scene": "photo:lane"}
+  ]
+}
