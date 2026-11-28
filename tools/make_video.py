@@ -10,7 +10,8 @@ Story JSON:
 {
   "title": "The Light Next Door",
   "format": "short",                 # "short" = 1080x1920 (Shorts), "long" = 1920x1080
-  "voice": "ryan",                   # "ryan" (US, deep) or "alan" (UK)
+  "voice": "ryan",                   # "ryan" (US, deep) or "alan" (UK); "sinhala" = espeak-ng Sinhala
+  "lang": "en",                      # "si" = Sinhala captions (Noto Sans Sinhala) and Sinhala CTA
   "scenes": ["window", "hallway"],   # optional fallback: 2 scenes split at the midpoint
   # Better: give lines a "scene" to switch pictures as the story moves (new scene starts at that line).
   # Scenes: fog forest hallway window road red static (moods) and
@@ -24,8 +25,8 @@ Story JSON:
     {"text": "Then I saw him.", "scene": "figures"}                # switch picture here
   ]
 }
-Shorts: 8-14 lines, ~30-55 s total. Long: 50-90 lines, ~4-7 min.
-Needs: ffmpeg (with libass), Pillow, piper-tts, and a voice model in $VOICE_DIR
+Shorts: 18-30 lines, 60-120 s total. Long: 50-90 lines, ~4-7 min.
+Needs: ffmpeg (with libass), Pillow, piper-tts (espeak-ng for "sinhala"), and a voice model in $VOICE_DIR
 (default /tmp/voices). tools/get_voices.sh downloads them.
 """
 import json, math, os, random, subprocess, sys, tempfile, wave
@@ -34,7 +35,7 @@ from PIL import Image, ImageDraw, ImageFilter
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FONTS = os.path.join(ROOT, "fonts")
 VOICE_DIR = os.environ.get("VOICE_DIR", "/tmp/voices")
-VOICES = {"ryan": "en-us-ryan-high.onnx", "alan": "en-gb-alan-low.onnx"}
+VOICES = {"ryan": "en-us-ryan-high.onnx", "alan": "en-gb-alan-low.onnx", "sinhala": "espeak:si"}
 SCENES = ["fog", "forest", "hallway", "window", "road", "red", "static"]
 FPS = 30
 RATE = 44100
@@ -120,6 +121,12 @@ CTA = {
                 "color": (204, 0, 0), "sub": "A new scary story every night"},
     "facebook": {"say": "Follow the page for a new scary story every night.", "button": "FOLLOW",
                  "color": (24, 119, 242), "sub": "A new scary story every night"},
+}
+CTA_SI = {
+    "youtube": {"text": "හැම රෑම අලුත් බියකරු කතාවක් සඳහා Subscribe කරන්න.",
+                "say": "හැම රෑම අලුත් බියකරු කතාවක් සඳහා සබ්ස්ක්‍රයිබ් කරන්න."},
+    "facebook": {"text": "හැම රෑම අලුත් බියකරු කතාවක් සඳහා පිටුව Follow කරන්න.",
+                 "say": "හැම රෑම අලුත් බියකරු කතාවක් සඳහා පිටුව ෆොලෝ කරන්න."},
 }
 END_SECONDS = 3.2
 
@@ -420,11 +427,19 @@ def bg_segment(style, seed, W, H, frames, out, variant):
 
 # ---------------------------------------------------------------- narration
 def tts(text, voice, out_wav, work):
-    model = os.path.join(VOICE_DIR, VOICES[voice])
     raw = os.path.join(work, "raw.wav")
+    if VOICES[voice].startswith("espeak:"):
+        subprocess.run(["espeak-ng", "-v", VOICES[voice][7:] + "+m3", "-s", "138", "-p", "38", "-g", "4",
+                        "-w", raw, text], check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+        return _post(raw, out_wav)
+    model = os.path.join(VOICE_DIR, VOICES[voice])
     subprocess.run([sys.executable, "-m", "piper", "-m", model, "-f", raw, "--length-scale", "1.12",
                     "--sentence-silence", "0.25"], input=text.encode(), check=True,
                    stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    return _post(raw, out_wav)
+
+
+def _post(raw, out_wav):
     sr = int(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "stream=sample_rate",
                                       "-of", "csv=p=0", raw]).strip())
     # lower the pitch a little, keep the speed, add a faint echo
@@ -446,8 +461,13 @@ def esc(s):
     return s.replace("\\", "").replace("{", "(").replace("}", ")").replace("\n", " ")
 
 
-def build_ass(events, fmt, W, H, path):
-    if fmt == "short":
+def build_ass(events, fmt, W, H, path, lang="en"):
+    if fmt == "short" and lang == "si":
+        styles = [
+            f"Style: Main,Noto Sans Sinhala,92,&H00F0F0F0,&H00F0F0F0,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,7,3,5,80,80,0,1",
+            f"Style: Red,Noto Sans Sinhala,100,&H002828E6,&H002828E6,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,7,3,5,80,80,0,1",
+        ]
+    elif fmt == "short":
         styles = [
             f"Style: Main,Anton,124,&H00F0F0F0,&H00F0F0F0,&H00000000,&H80000000,0,0,0,0,100,100,1,0,1,8,3,5,70,70,0,1",
             f"Style: Red,Anton,134,&H002828E6,&H002828E6,&H00000000,&H80000000,0,0,0,0,100,100,1,0,1,8,3,5,70,70,0,1",
@@ -488,7 +508,7 @@ def caption_events(items, fmt, title):
             total_chars = sum(len(" ".join(c)) for c in chunks) or 1
             t = st
             for i, c in enumerate(chunks):
-                txt = " ".join(c).upper()
+                txt = " ".join(c).upper() if c[0].isascii() else " ".join(c)
                 d = dur * len(" ".join(c)) / total_chars
                 end = t + d if i < len(chunks) - 1 else st + dur + it["gap"] * 0.8
                 ev.append((t, end, style, txt, r"{\fad(60,80)\fscx85\fscy85\t(0,120,\fscx100\fscy100)}"))
@@ -514,13 +534,16 @@ def main(story_path, out_path, platform=None):
             ln = {"text": ln}
         items.append({"text": ln["text"], "say": ln.get("say", ln["text"].replace("\n", " ")),
                       "red": bool(ln.get("red")) or i in red_idx, "scene": ln.get("scene")})
+    lang = story.get("lang", "en")
     if platform:
-        say = CTA[platform]["say"]
+        say = text = CTA[platform]["say"]
+        if lang == "si":
+            text, say = CTA_SI[platform]["text"], CTA_SI[platform]["say"]
         last = items[-1]["text"].strip().lower()
-        if last.startswith(("follow", "subscribe")):
-            items[-1].update({"text": say, "say": say, "red": False})
+        if last.startswith(("follow", "subscribe")) or "follow" in last or "subscribe" in last:
+            items[-1].update({"text": text, "say": say, "red": False})
         else:
-            items.append({"text": say, "say": say, "red": False, "scene": None})
+            items.append({"text": text, "say": say, "red": False, "scene": None})
 
     work = tempfile.mkdtemp()
     # narration
@@ -578,11 +601,13 @@ def main(story_path, out_path, platform=None):
     run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", bg])
 
     ass = os.path.join(work, "caps.ass")
-    build_ass(caption_events(items, fmt, story.get("title")), fmt, W, H, ass)
+    build_ass(caption_events(items, fmt, story.get("title")), fmt, W, H, ass, lang)
 
     # final pass: captions + film grain + vignette, narration over an ambient drone
     T = f"{total:.2f}"
-    vf = f"noise=alls=7:allf=t,vignette=PI/4.5,eq=brightness=0.025:gamma=1.08,subtitles={ass}:fontsdir={FONTS},format=yuv420p"
+    # Sinhala needs HarfBuzz shaping (vowel signs), which only the "ass" filter exposes
+    subs, shaping = ("ass", ":shaping=complex") if lang != "en" else ("subtitles", "")
+    vf = f"noise=alls=7:allf=t,vignette=PI/4.5,eq=brightness=0.025:gamma=1.08,{subs}={ass}:fontsdir={FONTS}{shaping},format=yuv420p"
     afc = (f"[2][3][4]amix=3:normalize=0,lowpass=f=380,tremolo=f=0.25:d=0.5,volume=0.55,"
            f"afade=t=in:d=2,afade=t=out:st={max(0, total - 3):.2f}:d=3[bed];"
            f"[1]volume=1.0[v];[v][bed]amix=2:normalize=0:duration=first,loudnorm=I=-14:TP=-1.5:LRA=11,aresample=44100[a]")
