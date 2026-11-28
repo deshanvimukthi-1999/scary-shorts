@@ -1,5 +1,11 @@
 # Growth notes (newest first)
 
+## 2026-11-29 (Colombo, 03:10) — nightly check (no new upload: today already has a posted row; paced queue covers the next days)
+- Empty House 3:07 (33 s) keeps pulling away: 506 views / 11 likes / 4 comments (one viewer: "This sounds super creepy"; one other-channel compliment praising the simple, everyday premise). Part 2 is queued first for 18:30 tonight — the right move.
+- Last Bus 74 / 0; Lamp at the Shrine 27 / 2. The 80-105 s Shorts posted 2026-11-28 01:14-02:12 UTC: Call Your Name 34, Ward 7 13, Night Watchman 4, Text From My Own Number 1 — three went up within 30 s of each other and stalled. Last Room Pt 1 (manual, 1:44): 2 / 1 like.
+- Lesson holds: one upload per slot, hours apart. Short (~33 s) domestic "3:07 AM" premises still beat the 1:30+ ones so far; the longer ones need 24-48 h more before judging the 1-2 min wish against data.
+- No real sequel requests yet beyond the Empty House engagement.
+
 ## 2026-11-28 (afternoon) — user's standing wishes + what the data says
 - USER WANTS: every video 1-2 minutes (60-120 s incl. end card; ~18-28 lines). English. Keep growing subs and views.
 - Don't dump several uploads at once: the 3 Shorts posted within 1 min of each other got 1-2 views each, while The Empty House (posted alone) has 193 views / 6 likes. Max 1-2 uploads per day, spaced hours apart; evening (~18:00-21:00 Colombo) or the 3:07 AM slot.
