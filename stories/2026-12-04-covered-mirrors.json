@@ -1,0 +1,95 @@
+{
+ "title": "Why We Cover the Mirrors",
+ "format": "short",
+ "voice": "ryan",
+ "lines": [
+  {
+   "text": "In my grandmother's house, when someone died, every mirror was covered for seven days.",
+   "scene": "photo:house"
+  },
+  {
+   "text": "She never explained why. She just said, \"So they don't get lost.\"",
+   "say": "She never explained why. She just said, so they don't get lost."
+  },
+  {
+   "text": "When my grandfather passed, I stayed with her that week.",
+   "scene": "photo:lane"
+  },
+  {
+   "text": "Every mirror had a white cloth over it. Even the small one by the door.",
+   "scene": "mirror"
+  },
+  {
+   "text": "On the sixth night, I couldn't sleep. I went to wash my face.",
+   "scene": "photo:room"
+  },
+  {
+   "text": "Without thinking, I pulled the cloth off the bathroom mirror.",
+   "scene": "photo:mirror"
+  },
+  {
+   "text": "My reflection looked normal. Tired. Pale.",
+   "scene": "mirror"
+  },
+  {
+   "text": "Then I noticed. It blinked a moment after I did.",
+   "red": true
+  },
+  {
+   "text": "I raised my hand. It raised its hand. Slowly. Too slowly.",
+   "scene": "photo:mirror"
+  },
+  {
+   "text": "I threw the cloth back over the glass and went to bed.",
+   "scene": "photo:room"
+  },
+  {
+   "text": "In the morning, my grandmother was standing in the hallway, staring at me.",
+   "scene": "photo:stairs"
+  },
+  {
+   "text": "\"You took the cloth off,\" she said.",
+   "say": "You took the cloth off, she said."
+  },
+  {
+   "text": "I said I was sorry. That I only looked for a second.",
+   "scene": "photo:window"
+  },
+  {
+   "text": "She shook her head. \"The cloth isn't there to stop you looking in.\"",
+   "say": "She shook her head. The cloth isn't there to stop you looking in."
+  },
+  {
+   "text": "\"It's there to stop them looking out.\"",
+   "red": true,
+   "say": "It's there to stop them looking out."
+  },
+  {
+   "text": "That night, every cloth in the house was on the floor.",
+   "scene": "photo:house",
+   "red": true
+  },
+  {
+   "text": "And in every mirror, my grandfather stood behind me, smiling.",
+   "scene": "photo:mirror",
+   "red": true
+  },
+  {
+   "text": "Follow for a new scary story every night.",
+   "scene": "photo:lane"
+  }
+ ],
+ "yt_title": "My Grandmother Covered Every Mirror After a Funeral. I Uncovered One",
+ "hook": "In my grandmother's house, when someone died, every mirror was covered for seven days. I uncovered one on the sixth night.",
+ "tags": [
+  "mirror horror",
+  "haunted mirror",
+  "village horror",
+  "sri lanka horror",
+  "grandmother",
+  "scary stories",
+  "horror story",
+  "creepy",
+  "shorts"
+ ]
+}

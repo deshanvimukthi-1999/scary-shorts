@@ -1,0 +1,104 @@
+{
+ "title": "The Call Button in Ward Seven",
+ "format": "short",
+ "voice": "ryan",
+ "lines": [
+  {
+   "text": "Ward Seven has been closed for twenty years.",
+   "scene": "photo:hospital"
+  },
+  {
+   "text": "So why does its call button light up every night at 3:07?",
+   "say": "So why does its call button light up every night at three oh seven?"
+  },
+  {
+   "text": "I took the night shift at the old district hospital in March.",
+   "scene": "photo:road"
+  },
+  {
+   "text": "The senior nurse gave me one rule. Ignore the light from Ward Seven.",
+   "scene": "photo:hospital"
+  },
+  {
+   "text": "The first night, the light came on. Bed fourteen.",
+   "red": true
+  },
+  {
+   "text": "I ignored it, like she said. It stayed on until sunrise."
+  },
+  {
+   "text": "The second night, bed fourteen again. And this time, the intercom crackled.",
+   "scene": "phone"
+  },
+  {
+   "text": "A woman's voice whispered, \"Nurse... it's so dark in here.\"",
+   "red": true,
+   "say": "A woman's voice whispered. Nurse... it's so dark in here."
+  },
+  {
+   "text": "I checked the records. Ward Seven closed after a power failure. Nobody was hurt.",
+   "scene": "photo:room"
+  },
+  {
+   "text": "Everyone was moved out safely. Every bed was empty."
+  },
+  {
+   "text": "So on the third night, I took a torch and went up the stairs.",
+   "scene": "photo:stairs"
+  },
+  {
+   "text": "The door to Ward Seven was chained. Dust everywhere. No footprints.",
+   "scene": "door"
+  },
+  {
+   "text": "Through the glass, I could see bed fourteen.",
+   "scene": "photo:hospital"
+  },
+  {
+   "text": "Someone was lying in it, with the sheet pulled over their face."
+  },
+  {
+   "text": "I ran back to the nurses' station and called the senior nurse.",
+   "scene": "phone"
+  },
+  {
+   "text": "She didn't answer. Her phone was ringing on the desk beside me."
+  },
+  {
+   "text": "Then the call light came on again.",
+   "scene": "red",
+   "red": true
+  },
+  {
+   "text": "But this time, it wasn't bed fourteen.",
+   "scene": "photo:room"
+  },
+  {
+   "text": "It was bed fifteen. And the voice on the intercom was hers.",
+   "red": true
+  },
+  {
+   "text": "\"Don't come up,\" she whispered. \"There's only one empty bed left.\"",
+   "scene": "photo:figures",
+   "red": true,
+   "say": "Don't come up, she whispered. There's only one empty bed left."
+  },
+  {
+   "text": "Follow for a new scary story every night.",
+   "scene": "photo:lane"
+  }
+ ],
+ "yt_title": "Ward 7 Has Been Closed for 20 Years. Its Call Button Still Rings",
+ "hook": "Ward Seven has been closed for twenty years. So why does its call button light up every night at 3:07?",
+ "tags": [
+  "hospital horror",
+  "night shift horror",
+  "nurse horror story",
+  "closed ward",
+  "scary stories",
+  "horror story",
+  "3am horror",
+  "creepy",
+  "shorts"
+ ]
+}

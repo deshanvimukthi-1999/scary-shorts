@@ -1,0 +1,99 @@
+{
+ "title": "Rules for the Estate Watchman",
+ "format": "short",
+ "voice": "alan",
+ "lines": [
+  {
+   "text": "I took a job guarding an old tea estate bungalow up in the hills.",
+   "scene": "photo:house"
+  },
+  {
+   "text": "Taped to the wall of the guard hut was a list of rules.",
+   "scene": "door"
+  },
+  {
+   "text": "Rule one. Lock the gate at nine.",
+   "scene": "photo:road"
+  },
+  {
+   "text": "Rule two. If you hear a vehicle on the estate road after midnight, don't look."
+  },
+  {
+   "text": "Rule three. The lights in the bungalow turn off at three. Don't turn them back on.",
+   "scene": "photo:house"
+  },
+  {
+   "text": "Rule four. If someone knocks from inside the storeroom, do not open it.",
+   "red": true
+  },
+  {
+   "text": "Rule five had been crossed out with a thick black pen."
+  },
+  {
+   "text": "The first week was quiet. Mist. Crickets. Nothing else.",
+   "scene": "photo:forest"
+  },
+  {
+   "text": "Then one night, a truck came up the estate road with its lights off.",
+   "scene": "photo:road"
+  },
+  {
+   "text": "I didn't look. I heard it stop right outside the hut. Then it was gone."
+  },
+  {
+   "text": "At three, the lights went off in the bungalow, just like the rules said.",
+   "scene": "photo:window"
+  },
+  {
+   "text": "And from the storeroom behind me, someone knocked. Three slow knocks.",
+   "scene": "photo:room",
+   "red": true
+  },
+  {
+   "text": "\"Please,\" a man's voice said. \"I'm the watchman. Let me out.\"",
+   "red": true,
+   "say": "Please, a man's voice said. I'm the watchman. Let me out."
+  },
+  {
+   "text": "I didn't open it. I sat there until the sun came up."
+  },
+  {
+   "text": "In the morning, I held the list up to the light to read rule five.",
+   "scene": "photo:window"
+  },
+  {
+   "text": "Under the black ink, it said: You are the only watchman. Anyone else is not."
+  },
+  {
+   "text": "That's when I noticed the handwriting on the list.",
+   "scene": "photo:room"
+  },
+  {
+   "text": "It was mine.",
+   "scene": "red",
+   "red": true
+  },
+  {
+   "text": "And the storeroom door, behind me, was already open.",
+   "scene": "photo:figures",
+   "red": true
+  },
+  {
+   "text": "Follow for a new scary story every night.",
+   "scene": "photo:lane"
+  }
+ ],
+ "yt_title": "Rules for the Night Watchman. Rule 4: Never Open the Storeroom",
+ "hook": "I took a job guarding an old tea estate bungalow. The list of rules on the wall had one line crossed out.",
+ "tags": [
+  "rules horror",
+  "night shift horror",
+  "tea estate",
+  "sri lanka horror",
+  "watchman",
+  "scary stories",
+  "horror story",
+  "creepy",
+  "shorts"
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "title": "Texts From My Own Number",
+ "format": "short",
+ "voice": "ryan",
+ "lines": [
+  {
+   "text": "At 3:07 AM, I got a text from my own number.",
+   "scene": "phone",
+   "say": "At three oh seven AM, I got a text from my own number."
+  },
+  {
+   "text": "It said: Don't go upstairs.",
+   "red": true
+  },
+  {
+   "text": "I live alone. My phone was in my hand.",
+   "scene": "photo:room"
+  },
+  {
+   "text": "I figured it was a glitch. Some kind of scam.",
+   "scene": "phone"
+  },
+  {
+   "text": "Then a second message came. \"I mean it. Stay in the kitchen.\"",
+   "say": "Then a second message came. I mean it. Stay in the kitchen."
+  },
+  {
+   "text": "I heard a floorboard creak above me.",
+   "scene": "photo:stairs",
+   "red": true
+  },
+  {
+   "text": "Slowly, I typed back: Who is this?",
+   "scene": "phone"
+  },
+  {
+   "text": "The answer came instantly. \"You. Twenty minutes from now.\""
+  },
+  {
+   "text": "Then a photo arrived.",
+   "red": true
+  },
+  {
+   "text": "It was my kitchen. Taken from the top of the stairs.",
+   "scene": "photo:stairs"
+  },
+  {
+   "text": "And in the photo, I was standing right where I was standing now.",
+   "scene": "photo:room"
+  },
+  {
+   "text": "The floor creaked again. Closer to the stairs this time."
+  },
+  {
+   "text": "Another message. \"Don't call out. It copies voices.\"",
+   "scene": "phone",
+   "say": "Another message. Don't call out. It copies voices."
+  },
+  {
+   "text": "Then, from upstairs, I heard my own voice.",
+   "scene": "photo:stairs",
+   "red": true
+  },
+  {
+   "text": "\"Hey,\" it called. \"Come up here. I found something.\"",
+   "say": "Hey, it called. Come up here. I found something."
+  },
+  {
+   "text": "I didn't move. I didn't breathe.",
+   "scene": "photo:window"
+  },
+  {
+   "text": "My phone buzzed one last time.",
+   "scene": "phone"
+  },
+  {
+   "text": "\"Good. Now delete these messages before it reads them.\""
+  },
+  {
+   "text": "Behind me, a voice said softly, \"Too late.\"",
+   "scene": "photo:figures",
+   "red": true,
+   "say": "Behind me, a voice said softly. Too late."
+  },
+  {
+   "text": "Follow for a new scary story every night.",
+   "scene": "photo:lane"
+  }
+ ],
+ "yt_title": "I Got a Text From My Own Number at 3:07 AM: \"Don't Go Upstairs\"",
+ "hook": "At 3:07 AM, I got a text from my own number. It said: Don't go upstairs.",
+ "tags": [
+  "phone horror",
+  "text message horror",
+  "creepy texts",
+  "3am",
+  "scary stories",
+  "horror story",
+  "creepy",
+  "ghost story",
+  "shorts"
+ ]
+}
