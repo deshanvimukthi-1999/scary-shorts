@@ -1,0 +1,104 @@
+{
+ "title": "Footsteps Above the Top Floor",
+ "format": "short",
+ "voice": "ryan",
+ "lines": [
+  {
+   "text": "I live on the top floor of an old building.",
+   "scene": "photo:house"
+  },
+  {
+   "text": "There's nothing above me but the roof.",
+   "scene": "photo:window"
+  },
+  {
+   "text": "So who walks up there every night?",
+   "red": true
+  },
+  {
+   "text": "It starts at three. Slow footsteps. Back and forth. Back and forth.",
+   "scene": "photo:room"
+  },
+  {
+   "text": "The roof door is at the end of my hallway, and it locks from my side.",
+   "scene": "door"
+  },
+  {
+   "text": "I keep the key on a hook by my bed.",
+   "scene": "photo:room"
+  },
+  {
+   "text": "One night, the footsteps stopped right above my bed.",
+   "red": true
+  },
+  {
+   "text": "Then they walked to the roof door, and someone started knocking.",
+   "scene": "door"
+  },
+  {
+   "text": "\"Hey,\" a voice called. \"You locked me out again.\"",
+   "scene": "photo:stairs",
+   "red": true,
+   "say": "Hey, a voice called. You locked me out again."
+  },
+  {
+   "text": "It was my voice. Exactly my voice."
+  },
+  {
+   "text": "I didn't answer. The knocking went on until dawn.",
+   "scene": "photo:window"
+  },
+  {
+   "text": "In the morning, I went up and unlocked the door.",
+   "scene": "photo:stairs"
+  },
+  {
+   "text": "The roof was empty. Just puddles and an old chair facing the street.",
+   "scene": "photo:house"
+  },
+  {
+   "text": "Next to the chair, there was a pair of slippers.",
+   "red": true
+  },
+  {
+   "text": "My slippers. The ones I'd been looking for all week.",
+   "scene": "photo:room"
+  },
+  {
+   "text": "That night, I left the roof door locked and pushed a cupboard against it.",
+   "scene": "door"
+  },
+  {
+   "text": "At three, the footsteps started. But not above me.",
+   "scene": "photo:stairs",
+   "red": true
+  },
+  {
+   "text": "In the hallway. Walking toward my bedroom.",
+   "scene": "photo:room"
+  },
+  {
+   "text": "And from the roof, my own voice screamed, \"Don't let him in! That's not me!\"",
+   "scene": "photo:figures",
+   "red": true,
+   "say": "And from the roof, my own voice screamed. Don't let him in! That's not me!"
+  },
+  {
+   "text": "Follow for a new scary story every night.",
+   "scene": "photo:lane"
+  }
+ ],
+ "yt_title": "I Live on the Top Floor. Someone Walks Above Me Every Night",
+ "hook": "I live on the top floor. There's nothing above me but the roof. So who walks up there every night?",
+ "tags": [
+  "apartment horror",
+  "footsteps",
+  "roof door",
+  "neighbour horror",
+  "scary stories",
+  "horror story",
+  "creepy",
+  "3am",
+  "shorts"
+ ]
+}

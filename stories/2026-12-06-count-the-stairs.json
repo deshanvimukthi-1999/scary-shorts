@@ -1,0 +1,105 @@
+{
+ "title": "Count the Stairs",
+ "format": "short",
+ "voice": "ryan",
+ "lines": [
+  {
+   "text": "Taped under the stairs of my new rented house, I found a note.",
+   "scene": "photo:stairs"
+  },
+  {
+   "text": "It said: Count the stairs every night. There should be thirteen.",
+   "red": true
+  },
+  {
+   "text": "I laughed and threw it away.",
+   "scene": "photo:room"
+  },
+  {
+   "text": "But that night, going up to bed, I counted anyway.",
+   "scene": "photo:stairs"
+  },
+  {
+   "text": "Thirteen. Of course."
+  },
+  {
+   "text": "The next night, thirteen again. I felt stupid for checking.",
+   "scene": "photo:house"
+  },
+  {
+   "text": "On the fifth night, I counted fourteen.",
+   "scene": "photo:stairs",
+   "red": true
+  },
+  {
+   "text": "I went back down and counted again. Thirteen.",
+   "scene": "door"
+  },
+  {
+   "text": "I told myself I'd miscounted in the dark.",
+   "scene": "photo:room"
+  },
+  {
+   "text": "The next night, fourteen. Then fifteen.",
+   "scene": "photo:stairs",
+   "red": true
+  },
+  {
+   "text": "Every night, the climb felt longer. The landing felt further away."
+  },
+  {
+   "text": "I dug the note out of the bin. On the back, in different handwriting:",
+   "scene": "photo:room"
+  },
+  {
+   "text": "If you count more than sixteen, don't go up. Sleep downstairs.",
+   "red": true
+  },
+  {
+   "text": "Last night, I counted sixteen. I slept on the sofa.",
+   "scene": "photo:window"
+  },
+  {
+   "text": "At 3:07, I woke up to footsteps on the stairs.",
+   "scene": "photo:stairs",
+   "say": "At three oh seven, I woke up to footsteps on the stairs."
+  },
+  {
+   "text": "Someone was coming down, counting out loud, in a soft, happy voice."
+  },
+  {
+   "text": "\"Fourteen. Fifteen. Sixteen.\"",
+   "scene": "red",
+   "red": true,
+   "say": "Fourteen. Fifteen. Sixteen."
+  },
+  {
+   "text": "Then it stopped at the bottom and whispered, \"Seventeen.\"",
+   "scene": "photo:figures",
+   "red": true,
+   "say": "Then it stopped at the bottom, and whispered. Seventeen."
+  },
+  {
+   "text": "There is no seventeenth stair. Unless you count the one standing on it.",
+   "scene": "photo:room",
+   "red": true
+  },
+  {
+   "text": "Follow for a new scary story every night.",
+   "scene": "photo:lane"
+  }
+ ],
+ "yt_title": "Note Under My Stairs: There Should Be 13. Tonight There Were 14",
+ "hook": "Taped under the stairs of my rented house was a note: Count the stairs every night. There should be thirteen.",
+ "tags": [
+  "found note horror",
+  "stairs horror",
+  "rules horror",
+  "haunted house",
+  "scary stories",
+  "horror story",
+  "creepy",
+  "3am",
+  "shorts"
+ ]
+}

@@ -1,0 +1,99 @@
+{
+ "title": "The Woman on the Estate Road",
+ "format": "short",
+ "voice": "alan",
+ "lines": [
+  {
+   "text": "Every driver on the old estate road knows one rule.",
+   "scene": "photo:road"
+  },
+  {
+   "text": "Never stop for the woman in white after midnight."
+  },
+  {
+   "text": "I'd driven that road for years. I'd never seen her.",
+   "scene": "photo:road"
+  },
+  {
+   "text": "Until one wet night in November.",
+   "scene": "photo:lane"
+  },
+  {
+   "text": "She was standing at the bend by the old bridge, holding a small lamp.",
+   "scene": "photo:forest",
+   "red": true
+  },
+  {
+   "text": "I told myself she was just a tired woman walking home.",
+   "scene": "photo:lane"
+  },
+  {
+   "text": "So I stopped.",
+   "red": true
+  },
+  {
+   "text": "She got into the back seat without a word. The car went cold.",
+   "scene": "photo:road"
+  },
+  {
+   "text": "I asked where she was going. She said, \"Just to the bridge. Where you picked me up.\"",
+   "say": "I asked where she was going. She said, just to the bridge. Where you picked me up."
+  },
+  {
+   "text": "That made no sense. I kept driving. I didn't look in the mirror.",
+   "scene": "photo:road"
+  },
+  {
+   "text": "Ten minutes later, the headlights lit up a bend. The old bridge.",
+   "scene": "photo:forest"
+  },
+  {
+   "text": "I'd been driving away from it the whole time.",
+   "red": true
+  },
+  {
+   "text": "I checked the mirror. The back seat was empty.",
+   "scene": "mirror"
+  },
+  {
+   "text": "But the seatbelt was clicked shut.",
+   "red": true
+  },
+  {
+   "text": "I got out and walked to the bridge, shaking.",
+   "scene": "photo:road"
+  },
+  {
+   "text": "There was a small shrine there. Fresh flowers. A lamp. A photograph.",
+   "scene": "photo:shrine"
+  },
+  {
+   "text": "It was a photo of me.",
+   "scene": "red",
+   "red": true
+  },
+  {
+   "text": "Behind me, the car door opened, and she said, \"Thank you. Now you wait here for the next one.\"",
+   "scene": "photo:figures",
+   "red": true,
+   "say": "Behind me, the car door opened, and she said. Thank you. Now you wait here for the next one."
+  },
+  {
+   "text": "Follow for a new scary story every night.",
+   "scene": "photo:lane"
+  }
+ ],
+ "yt_title": "Never Stop for the Woman in White on the Estate Road",
+ "hook": "Drivers on the estate road all know one rule: never stop for the woman in white after midnight. That night, I forgot.",
+ "tags": [
+  "woman in white",
+  "road horror",
+  "ghost hitchhiker",
+  "sri lanka horror",
+  "mohini",
+  "scary stories",
+  "horror story",
+  "creepy",
+  "shorts"
+ ]
+}

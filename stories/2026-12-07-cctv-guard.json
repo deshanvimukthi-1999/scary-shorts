@@ -1,0 +1,97 @@
+{
+ "title": "Camera Nine",
+ "format": "short",
+ "voice": "ryan",
+ "lines": [
+  {
+   "text": "I work nights watching CCTV in an empty office tower.",
+   "scene": "photo:hospital"
+  },
+  {
+   "text": "Sixteen cameras. Sixteen empty hallways. Nothing ever happens.",
+   "scene": "hallway"
+  },
+  {
+   "text": "Camera nine points at my own desk, so the company knows I'm awake.",
+   "scene": "photo:room"
+  },
+  {
+   "text": "Last week, at 3:07, I glanced at camera nine.",
+   "say": "Last week, at three oh seven, I glanced at camera nine."
+  },
+  {
+   "text": "There I was, at my desk. And someone was standing behind my chair.",
+   "scene": "photo:figures",
+   "red": true
+  },
+  {
+   "text": "I spun around. Nothing. Just the dark wall.",
+   "scene": "photo:room"
+  },
+  {
+   "text": "I looked back at the screen. The figure was still there.",
+   "scene": "static",
+   "red": true
+  },
+  {
+   "text": "Closer now. Leaning down, right next to my head."
+  },
+  {
+   "text": "I didn't move. I could feel cold air on my neck.",
+   "scene": "photo:window"
+  },
+  {
+   "text": "I rewound the footage to see when it came in.",
+   "scene": "static"
+  },
+  {
+   "text": "It didn't come in. It had been there all night.",
+   "red": true
+  },
+  {
+   "text": "Every night. Standing behind me. For weeks.",
+   "scene": "photo:room"
+  },
+  {
+   "text": "Then I noticed the timestamp on camera nine.",
+   "scene": "static"
+  },
+  {
+   "text": "It wasn't tonight's date. It was tomorrow's."
+  },
+  {
+   "text": "I watched as the me on the screen stood up and walked into the hallway.",
+   "scene": "hallway"
+  },
+  {
+   "text": "The figure sat down in my chair.",
+   "red": true
+  },
+  {
+   "text": "Then it turned, looked straight into the camera, and smiled.",
+   "scene": "photo:figures",
+   "red": true
+  },
+  {
+   "text": "Tonight is tomorrow. And I'm not going into the hallway.",
+   "scene": "photo:hospital"
+  },
+  {
+   "text": "Follow for a new scary story every night.",
+   "scene": "photo:lane"
+  }
+ ],
+ "yt_title": "I Watched Myself on CCTV. Someone Was Standing Behind Me",
+ "hook": "I work nights watching CCTV in an empty office tower. Last week, camera nine showed someone standing right behind my chair.",
+ "tags": [
+  "cctv horror",
+  "security guard horror",
+  "night shift horror",
+  "camera footage",
+  "scary stories",
+  "horror story",
+  "creepy",
+  "3am",
+  "shorts"
+ ]
+}

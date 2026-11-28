@@ -1,0 +1,100 @@
+{
+ "title": "The Extra Guest at the Funeral House",
+ "format": "short",
+ "voice": "alan",
+ "lines": [
+  {
+   "text": "When my uncle passed, the whole village came to the funeral house.",
+   "scene": "photo:house"
+  },
+  {
+   "text": "By tradition, someone stays awake all night beside the coffin.",
+   "scene": "photo:lane"
+  },
+  {
+   "text": "So six of us sat at a table on the veranda, drinking tea, playing cards.",
+   "scene": "photo:room"
+  },
+  {
+   "text": "Around three, I counted the players to deal the next hand.",
+   "red": true
+  },
+  {
+   "text": "Seven.",
+   "scene": "photo:room",
+   "red": true
+  },
+  {
+   "text": "The man at the end of the table had his head down. A white sarong. A dark shawl."
+  },
+  {
+   "text": "I didn't know him. Nobody seemed to notice him.",
+   "scene": "photo:figures"
+  },
+  {
+   "text": "I dealt him cards anyway. He played every hand without a word.",
+   "scene": "photo:room"
+  },
+  {
+   "text": "His hands were grey. And they were very, very cold.",
+   "red": true
+  },
+  {
+   "text": "I whispered to my cousin, \"Who is that?\"",
+   "say": "I whispered to my cousin. Who is that?"
+  },
+  {
+   "text": "She looked down the table and said, \"Who's who?\"",
+   "scene": "photo:window",
+   "say": "She looked down the table and said. Who's who?"
+  },
+  {
+   "text": "When I looked back, the chair was empty. Just a cup of tea, still warm.",
+   "scene": "photo:room"
+  },
+  {
+   "text": "Before dawn, I went inside to sit beside the coffin.",
+   "scene": "photo:shrine"
+  },
+  {
+   "text": "My uncle lay there, in a white sarong. A dark shawl around his shoulders.",
+   "red": true
+  },
+  {
+   "text": "And tucked in his cold, grey hand was a single playing card.",
+   "scene": "photo:house"
+  },
+  {
+   "text": "It was the card I'd dealt to the stranger.",
+   "scene": "red",
+   "red": true
+  },
+  {
+   "text": "My grandmother came in, saw it, and just nodded.",
+   "scene": "photo:lane"
+  },
+  {
+   "text": "\"He always hated losing,\" she said. \"Deal him in again tomorrow.\"",
+   "scene": "photo:figures",
+   "red": true,
+   "say": "He always hated losing, she said. Deal him in again tomorrow."
+  },
+  {
+   "text": "Follow for a new scary story every night.",
+   "scene": "photo:lane"
+  }
+ ],
+ "yt_title": "Someone Joined Our All-Night Funeral Vigil. Nobody Knew Him",
+ "hook": "At the funeral house, we stayed awake all night, as is tradition. At 3 AM, there was one more person at the table than before.",
+ "tags": [
+  "funeral house",
+  "night vigil",
+  "sri lanka horror",
+  "village horror",
+  "ghost story",
+  "scary stories",
+  "horror story",
+  "creepy",
+  "shorts"
+ ]
+}

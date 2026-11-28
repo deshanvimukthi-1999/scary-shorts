@@ -1,0 +1,100 @@
+{
+ "title": "The Radio Plays Tomorrow's News",
+ "format": "short",
+ "voice": "ryan",
+ "lines": [
+  {
+   "text": "My grandfather's old radio hasn't worked in thirty years.",
+   "scene": "photo:room"
+  },
+  {
+   "text": "Last night, at 3:07, it turned on by itself.",
+   "scene": "static",
+   "red": true,
+   "say": "Last night, at three oh seven, it turned on by itself."
+  },
+  {
+   "text": "Through the static, a calm man's voice was reading the news.",
+   "scene": "static"
+  },
+  {
+   "text": "The weather. A cricket score. A traffic jam on the main road.",
+   "scene": "photo:road"
+  },
+  {
+   "text": "In the morning, I heard the same bulletin on my phone.",
+   "scene": "phone"
+  },
+  {
+   "text": "Word for word. Read twelve hours later.",
+   "red": true
+  },
+  {
+   "text": "The next night, I waited up. At 3:07, the radio clicked on again.",
+   "scene": "photo:room",
+   "say": "The next night, I waited up. At three oh seven, the radio clicked on again."
+  },
+  {
+   "text": "Weather. Scores. And then a house fire on a quiet lane.",
+   "scene": "photo:lane"
+  },
+  {
+   "text": "He read the address. It was my address.",
+   "red": true
+  },
+  {
+   "text": "\"The owner,\" the voice said, \"was found safe, hiding under the stairs.\"",
+   "scene": "photo:stairs",
+   "say": "The owner, the voice said, was found safe, hiding under the stairs."
+  },
+  {
+   "text": "I spent all day checking wires, the gas, every plug in the house.",
+   "scene": "photo:house"
+  },
+  {
+   "text": "Nothing was wrong. No smoke. No fire.",
+   "scene": "photo:window"
+  },
+  {
+   "text": "At 3:07 that night, the radio came on one more time.",
+   "scene": "static",
+   "say": "At three oh seven that night, the radio came on one more time."
+  },
+  {
+   "text": "\"Correction,\" the voice said. \"The owner was not alone under the stairs.\"",
+   "red": true,
+   "say": "Correction, the voice said. The owner was not alone under the stairs."
+  },
+  {
+   "text": "I turned toward the staircase.",
+   "scene": "photo:stairs"
+  },
+  {
+   "text": "The little door underneath it, the one I'd never opened, was ajar.",
+   "scene": "door",
+   "red": true
+  },
+  {
+   "text": "And something inside was whispering along with the radio.",
+   "scene": "photo:figures",
+   "red": true
+  },
+  {
+   "text": "Follow for a new scary story every night.",
+   "scene": "photo:lane"
+  }
+ ],
+ "yt_title": "My Old Radio Turned On at 3:07 AM and Read Tomorrow's News",
+ "hook": "My grandfather's old radio turned on by itself at 3:07 AM. The news it read hadn't happened yet.",
+ "tags": [
+  "radio horror",
+  "old radio",
+  "news from tomorrow",
+  "3am",
+  "scary stories",
+  "horror story",
+  "creepy",
+  "ghost story",
+  "shorts"
+ ]
+}
