@@ -18,6 +18,7 @@ Story JSON:
   #         bus figures house phone mirror door (illustrated, with silhouettes) and
   #         photo:<tag> = a realistic photo from photos/index.json (road house bus lane forest
   #         hospital shrine window figures mirror room stairs). Prefer photos; vary them.
+  # a line may also set "voice" (e.g. a second speaker)
   "lines": [
     "Every night at 3:07 AM,",                                   # plain line
     {"text": "He was staring at my house.", "red": true},        # red = chilling beat, longer pause
@@ -533,7 +534,8 @@ def main(story_path, out_path, platform=None):
         if isinstance(ln, str):
             ln = {"text": ln}
         items.append({"text": ln["text"], "say": ln.get("say", ln["text"].replace("\n", " ")),
-                      "red": bool(ln.get("red")) or i in red_idx, "scene": ln.get("scene")})
+                      "red": bool(ln.get("red")) or i in red_idx, "scene": ln.get("scene"),
+                      "voice": ln.get("voice")})
     lang = story.get("lang", "en")
     if platform:
         say = text = CTA[platform]["say"]
@@ -552,7 +554,7 @@ def main(story_path, out_path, platform=None):
     pcm += b"\x00\x00" * int(RATE * t)
     for i, it in enumerate(items):
         wav = os.path.join(work, f"n{i:03d}.wav")
-        it["speech"] = tts(it["say"], voice, wav, work)
+        it["speech"] = tts(it["say"], it.get("voice") or voice, wav, work)
         it["gap"] = 0.9 if it["red"] else 0.35
         it["start"] = t
         with wave.open(wav) as wf:
