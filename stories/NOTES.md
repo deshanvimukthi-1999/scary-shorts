@@ -1,5 +1,13 @@
 # Growth notes (newest first)
 
+## 2026-11-30 (Colombo, 03:10) — nightly check (no new upload: today already has a posted row; paced queue continues 20:30)
+- Channel: 30 subs, 1,241 total views, 11 videos.
+- BREAKOUT: "If Someone Calls Your Name at 3:07 AM, Don't Answer" (84 s) jumped 34 -> 631 views / 31 likes (5% like rate, best on the channel). So 1:20-1:30 CAN work when the hook is a direct "don't do X" rule + "3:07 AM" in the title. Strong Part 2 candidate ("The Voice Came Back the Next Night").
+- Empty House 3:07 (33 s) 579 / 12; Doorbell Camera 3:07 (44 s, Z4sbazIyIzc — it IS live, the user uploaded it) 323 / 8; Lamp at Shrine 113 / 5; Last Bus 93 / 1.
+- Stalled: Ward 7 33, Night Watchman 8, Text From My Own Number 5 (the three posted within 30 s), Last Room Pt 1 16, Empty House Pt 2 15 (<12 h old), Long version 2.
+- Pattern: top 3 all have "3:07 AM" in the title + a domestic/second-person premise. Keep "3:07 AM" in titles; prefer "If X at 3:07 AM, don't Y" rule hooks.
+- No new viewer comments since 11-28; no sequel requests from viewers yet.
+
 ## 2026-11-29 (Colombo, 03:10) — nightly check (no new upload: today already has a posted row; paced queue covers the next days)
 - Empty House 3:07 (33 s) keeps pulling away: 506 views / 11 likes / 4 comments (one viewer: "This sounds super creepy"; one other-channel compliment praising the simple, everyday premise). Part 2 is queued first for 18:30 tonight — the right move.
 - Last Bus 74 / 0; Lamp at the Shrine 27 / 2. The 80-105 s Shorts posted 2026-11-28 01:14-02:12 UTC: Call Your Name 34, Ward 7 13, Night Watchman 4, Text From My Own Number 1 — three went up within 30 s of each other and stalled. Last Room Pt 1 (manual, 1:44): 2 / 1 like.
