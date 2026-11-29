@@ -1,5 +1,7 @@
 # Posted stories
 
+> **Paced upload queue (for the evening upload task):** rows marked "queued for paced upload" ARE the pending queue — upload exactly ONE per evening at **20:30 Colombo** (moved from 18:30 so it sits ~3 h after the Sunday long video). Order: **2026-11-29 The Empty House Part 2 first**, then 12-04 → 12-10. The Last Room Pt 1 is already posted — skip it. When re-scheduling yourself, use 20:30 Asia/Colombo. The 3:07 AM nightly task must NOT upload "queued" rows (it only handles "pending upload").
+
 | Date | Title | Status |
 |---|---|---|
 | 2026-11-27 | The Empty House Next Door Turns Its Light On at 3:07 AM | posted https://www.youtube.com/watch?v=DOMwgGCPOO4 (manually by the user) |
