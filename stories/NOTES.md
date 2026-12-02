@@ -1,5 +1,10 @@
 # Growth notes (newest first)
 
+## 2026-12-02 — upload times (audience-based)
+- Views by country, last 7 days: US 823, Philippines 273, South Africa 151, India 119, Kenya 79, UK 43, Sri Lanka 42.
+- New slots: nightly new Short 05:23 Colombo (= 6:53 PM US Eastern, 3:53 PM Pacific, just before US evening peak); evening queued Short 18:53 Colombo (= 9:23 PM Philippines, 6:53 PM India, 3:23 PM South Africa).
+- Re-check per-video views vs posting time after ~1 week; move slots if one clearly underperforms.
+
 ## 2026-12-02 (Colombo, 03:10) — nightly check (no new upload: LOG already has a posted row dated 12-03)
 - Channel: 31 subs (+1), 2,302 total views (+1,061 in ~2 days), 11 videos. NOTHING new has gone up since 2026-11-29: the 7 "queued for paced upload" rows (12-04 to 12-10) are still waiting — no evening upload task exists any more, and the 12-01 nightly run failed (usage limit).
 - "If Someone Calls Your Name at 3:07 AM, Don't Answer" keeps climbing: 631 -> 1,055 views / 34 likes. Clear #1. Make "The Voice Came Back" Part 2 next.

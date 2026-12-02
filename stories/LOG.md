@@ -1,6 +1,6 @@
 # Posted stories
 
-> **Paced upload queue (for the "Evening queued Short" task, 20:23 Colombo):** rows marked "queued for paced upload" are the queue; upload exactly ONE per evening, oldest date first. When a queued row is posted, change its Date column to the actual Colombo posting date (the dates on queued rows are placeholders), so the 3:07 AM nightly task's "already posted today" check stays correct. The 3:07 AM nightly task must NOT upload "queued" rows (it only handles "pending upload").
+> **Paced upload queue (for the "Evening queued Short" task, 18:53 Colombo):** rows marked "queued for paced upload" are the queue; upload exactly ONE per evening, oldest date first. When a queued row is posted, change its Date column to the actual Colombo posting date (the dates on queued rows are placeholders), so the 3:07 AM nightly task's "already posted today" check stays correct. The 3:07 AM nightly task must NOT upload "queued" rows (it only handles "pending upload").
 
 | Date | Title | Status |
 |---|---|---|
