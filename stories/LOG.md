@@ -1,6 +1,6 @@
 # Posted stories
 
-> **Paced upload queue (for the evening upload task):** rows marked "queued for paced upload" ARE the pending queue — upload exactly ONE per evening at **20:30 Colombo** (moved from 18:30 so it sits ~3 h after the Sunday long video). Order: **2026-11-29 The Empty House Part 2 first**, then 12-04 → 12-10. The Last Room Pt 1 is already posted — skip it. When re-scheduling yourself, use 20:30 Asia/Colombo. The 3:07 AM nightly task must NOT upload "queued" rows (it only handles "pending upload").
+> **Paced upload queue (for the "Evening queued Short" task, 20:23 Colombo):** rows marked "queued for paced upload" are the queue; upload exactly ONE per evening, oldest date first. When a queued row is posted, change its Date column to the actual Colombo posting date (the dates on queued rows are placeholders), so the 3:07 AM nightly task's "already posted today" check stays correct. The 3:07 AM nightly task must NOT upload "queued" rows (it only handles "pending upload").
 
 | Date | Title | Status |
 |---|---|---|
@@ -13,7 +13,7 @@
 | 2026-12-01 | Ward 7 Has Been Closed for 20 Years. Its Call Button Still Rings | posted https://www.youtube.com/watch?v=ir-Sp05lFPo (via Zapier) |
 | 2026-12-02 | Rules for the Night Watchman. Rule 4: Never Open the Storeroom | posted https://www.youtube.com/watch?v=kUdmEr7wjLI (via Zapier) |
 | 2026-12-03 | I Got a Text From My Own Number at 3:07 AM: "Don't Go Upstairs" | posted https://www.youtube.com/watch?v=T14HD7KjFVc (via Zapier) |
-| 2026-12-04 | My Grandmother Covered Every Mirror After a Funeral. I Uncovered One | posted https://www.youtube.com/watch?v=-oCGekqzCNc (via Zapier, 2026-12-02 on user request) |
+| 2026-12-02 | My Grandmother Covered Every Mirror After a Funeral. I Uncovered One | posted https://www.youtube.com/watch?v=-oCGekqzCNc (via Zapier, 2026-12-02 on user request) |
 | 2026-12-05 | Never Stop for the Woman in White on the Estate Road | queued for paced upload (one per evening, 18:30 Colombo) |
 | 2026-12-06 | Note Under My Stairs: There Should Be 13. Tonight There Were 14 | queued for paced upload (one per evening, 18:30 Colombo) |
 | 2026-12-07 | I Watched Myself on CCTV. Someone Was Standing Behind Me | queued for paced upload (one per evening, 18:30 Colombo) |
