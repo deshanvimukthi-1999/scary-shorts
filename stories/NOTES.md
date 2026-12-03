@@ -1,5 +1,12 @@
 # Growth notes (newest first)
 
+## 2026-12-04 (Colombo, ~02:50) — nightly run: posted "Never Sweep After Dark" (YtA6dLHk7W4, 78 s)
+- Channel: 34 subs (+3 since 12-02), 2,799 total views, 15 videos.
+- NEW #2 performer: "My Grandmother Covered Every Mirror After a Funeral" (72 s) = 481 views in ~2 days (only 3 likes). Grandmother/family-custom rule + "I broke it" works. Tonight's Short copies that pattern (grandmother's "never sweep after dark" rule) + "3:07 AM" in the title.
+- Call Your Name 3:07 still #1 (1,056 / 34) but flat now. Empty House 581, Doorbell 338.
+- Evening-queue uploads are weak so far: Woman in White 14 views (~1.5 days), Note Under My Stairs 8 (~13 h). Re-check the 18:53 slot after a week; if it stays low, move it.
+- Still no viewer comments since 11-28 (only our own question comments). Question comment + playlist add done for tonight's video.
+
 ## 2026-12-02 — upload times (audience-based)
 - Views by country, last 7 days: US 823, Philippines 273, South Africa 151, India 119, Kenya 79, UK 43, Sri Lanka 42.
 - New slots: nightly new Short 05:23 Colombo (= 6:53 PM US Eastern, 3:53 PM Pacific, just before US evening peak); evening queued Short 18:53 Colombo (= 9:23 PM Philippines, 6:53 PM India, 3:23 PM South Africa).
