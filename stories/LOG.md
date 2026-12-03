@@ -15,7 +15,7 @@
 | 2026-11-28 | I Got a Text From My Own Number at 3:07 AM: "Don't Go Upstairs" | posted https://www.youtube.com/watch?v=T14HD7KjFVc (via Zapier) |
 | 2026-12-02 | My Grandmother Covered Every Mirror After a Funeral. I Uncovered One | posted https://www.youtube.com/watch?v=-oCGekqzCNc (via Zapier, 2026-12-02 on user request) |
 | 2026-12-02 | Never Stop for the Woman in White on the Estate Road | posted https://www.youtube.com/watch?v=AqDRnYCJiL4 (via Zapier, evening queue) |
-| 2026-12-06 | Note Under My Stairs: There Should Be 13. Tonight There Were 14 | queued for paced upload (one per evening, 18:30 Colombo) |
+| 2026-12-03 | Note Under My Stairs: There Should Be 13. Tonight There Were 14 | posted https://www.youtube.com/watch?v=h3JkNWt7ZFM (via Zapier, evening queue) |
 | 2026-12-07 | I Watched Myself on CCTV. Someone Was Standing Behind Me | queued for paced upload (one per evening, 18:30 Colombo) |
 | 2026-12-08 | Someone Joined Our All-Night Funeral Vigil. Nobody Knew Him | queued for paced upload (one per evening, 18:30 Colombo) |
 | 2026-12-09 | My Old Radio Turned On at 3:07 AM and Read Tomorrow's News | queued for paced upload (one per evening, 18:30 Colombo) |
