@@ -1,0 +1,28 @@
+{
+ "title": "Never Sweep After Dark",
+ "format": "short",
+ "voice": "ryan",
+ "lines": [
+  {"text": "In my grandmother's village, there is one rule: never sweep the house after dark.", "scene": "photo:house"},
+  {"text": "She says the night wind carries things in, and a broom tells them they're welcome."},
+  {"text": "Last month, I stayed in her old house while she was in hospital in the city.", "scene": "photo:lane"},
+  {"text": "A storm had blown leaves across every floor. So at midnight, I swept.", "scene": "photo:room"},
+  {"text": "Every corner. Every step. Then I locked up and went to bed.", "scene": "photo:stairs"},
+  {"text": "At 3:07 AM, a sound woke me.", "say": "At three oh seven A M, a sound woke me.", "scene": "photo:lr_ceiling"},
+  {"text": "Shhk. Shhk. Shhk. The slow scrape of a broom on the floor."},
+  {"text": "Someone was sweeping the house.", "red": true},
+  {"text": "It swept from the front door, down the hall, towards my room.", "scene": "hallway"},
+  {"text": "It stopped right outside my door.", "red": true},
+  {"text": "Then my phone lit up. A text from my grandmother.", "scene": "phone"},
+  {"text": "\"I came home early. Open your door, child.\""},
+  {"text": "Outside, the sweeping started again. Slower. Closer.", "scene": "photo:window"},
+  {"text": "Then the hospital called. The night nurse, whispering.", "scene": "photo:hospital"},
+  {"text": "\"Your grandmother is asleep in her bed. She hasn't moved all night.\"", "red": true},
+  {"text": "Behind my door, my grandmother's voice said: \"Open up. I've finished sweeping.\"", "scene": "red", "red": true},
+  {"text": "I never opened it. And every night at 3:07, it sweeps a little closer.", "say": "I never opened it. And every night at three oh seven, it sweeps a little closer.", "scene": "photo:lr_house"},
+  {"text": "Follow for a new scary story every night.", "scene": "photo:road"}
+ ],
+ "yt_title": "Grandma Said Never Sweep After Dark. At 3:07 AM, Something Swept Back",
+ "hook": "In my grandmother's village there is one rule: never sweep the house after dark. I swept at midnight. At 3:07 AM, something started sweeping back.",
+ "tags": ["scary stories","horror story","sri lankan horror","village folklore","grandmother rules","3am","3:07 am","creepy","ghost story","shorts"]
+}
