@@ -17,7 +17,7 @@
 | 2026-12-02 | Never Stop for the Woman in White on the Estate Road | posted https://www.youtube.com/watch?v=AqDRnYCJiL4 (via Zapier, evening queue) |
 | 2026-12-03 | Note Under My Stairs: There Should Be 13. Tonight There Were 14 | posted https://www.youtube.com/watch?v=h3JkNWt7ZFM (via Zapier, evening queue) |
 | 2026-12-04 | Grandma Said Never Sweep After Dark. At 3:07 AM, Something Swept Back | posted https://www.youtube.com/watch?v=YtA6dLHk7W4 (via Zapier) |
-| 2026-12-07 | I Watched Myself on CCTV. Someone Was Standing Behind Me | queued for paced upload (one per evening, 18:30 Colombo) |
+| 2026-12-04 | I Watched Myself on CCTV. Someone Was Standing Behind Me | posted https://www.youtube.com/watch?v=1qiy1P3P4HQ (via Zapier, evening queue) |
 | 2026-12-08 | Someone Joined Our All-Night Funeral Vigil. Nobody Knew Him | queued for paced upload (one per evening, 18:30 Colombo) |
 | 2026-12-09 | My Old Radio Turned On at 3:07 AM and Read Tomorrow's News | queued for paced upload (one per evening, 18:30 Colombo) |
 | 2026-12-10 | I Live on the Top Floor. Someone Walks Above Me Every Night | queued for paced upload (one per evening, 18:30 Colombo) |
