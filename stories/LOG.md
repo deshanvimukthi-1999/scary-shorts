@@ -19,6 +19,7 @@
 | 2026-12-04 | Grandma Said Never Sweep After Dark. At 3:07 AM, Something Swept Back | posted https://www.youtube.com/watch?v=YtA6dLHk7W4 (via Zapier) |
 | 2026-12-04 | I Watched Myself on CCTV. Someone Was Standing Behind Me | posted https://www.youtube.com/watch?v=1qiy1P3P4HQ (via Zapier, evening queue) |
 | 2026-12-05 | Someone Joined Our All-Night Funeral Vigil. Nobody Knew Him | posted https://www.youtube.com/watch?v=9Vb6p0qMki8 (via Zapier, evening queue) |
+| 2026-12-06 | If Every Dog Howls at 3:07 AM, Don't Open the Window | pending upload |
 | 2026-12-09 | My Old Radio Turned On at 3:07 AM and Read Tomorrow's News | queued for paced upload (one per evening, 18:30 Colombo) |
 | 2026-12-10 | I Live on the Top Floor. Someone Walks Above Me Every Night | queued for paced upload (one per evening, 18:30 Colombo) |
 | 2026-11-28 | My Missing Sister Texted Me: "Room 7. Come Alone." (The Last Room Pt 1, from the user's pack) | posted https://www.youtube.com/watch?v=A5J1sFmM4To (manually by the user) |

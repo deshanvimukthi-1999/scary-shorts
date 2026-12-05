@@ -1,0 +1,21 @@
+{
+ "title": "If Every Dog Howls at 3:07 AM, Don't Open the Window",
+ "format": "short",
+ "voice": "ryan",
+ "lines": [
+  {"text": "In my village, when every dog howls at once, something is walking the lane.", "scene": "photo:lane"},
+  {"text": "My grandmother's rule: when the dogs howl, never open the window."},
+  {"text": "Last night, at 3:07, every dog on our lane started howling.", "say": "Last night, at three oh seven, every dog on our lane started howling.", "scene": "photo:road"},
+  {"text": "Then, all at once, they stopped.", "red": true},
+  {"text": "Footsteps. Slow, bare feet on the gravel outside.", "scene": "photo:lane"},
+  {"text": "They stopped right outside my window.", "scene": "photo:window"},
+  {"text": "Something tapped on the glass. Three times.", "red": true},
+  {"text": "Then my grandmother whispered, \"Open the window, child. I'm locked out.\"", "say": "Then my grandmother whispered. Open the window, child. I'm locked out."},
+  {"text": "My hand was on the latch when I heard her snoring. In the next room.", "scene": "photo:room", "red": true},
+  {"text": "I didn't move until sunrise.", "scene": "photo:house"},
+  {"text": "At dawn, there were bare footprints in the dust under my window.", "scene": "photo:figures"},
+  {"text": "They walked up to the glass. None of them walked away.", "scene": "red", "red": true},
+  {"text": "Tonight the dogs are howling again. But not at the lane. At my house.", "scene": "photo:house"},
+  "Follow for a new scary story every night."
+ ]
+}
