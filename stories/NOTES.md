@@ -1,5 +1,12 @@
 # Growth notes (newest first)
 
+## 2026-12-06 (Colombo, ~02:45) — nightly run: posted "If Every Dog Howls at 3:07 AM, Don't Open the Window" (swf7cD16BD4, 56 s)
+- Channel: 34 subs (flat since 12-04), 2,825 total views (+26 in ~2 days), 17 videos. Reach has STALLED.
+- Every upload since 12-03 is dead: Funeral Vigil 4, Sweep After Dark 5 (nightly slot!), Note Under Stairs 7, Woman in White 11, CCTV 13. So it's not only the evening slot.
+- Top 4 unchanged: Call Your Name 1,057/34, Empty House 581/12, Covered Mirrors 482/3, Doorbell 338/8 — all "3:07 AM"/rule/domestic, mostly short or ~80 s.
+- Tonight's test: shorter (56 s, 14 lines) to raise completion/loop rate, "If X at 3:07 AM, don't Y" title, village dog-howl folklore. If shorter does better than the 75-85 s ones, keep 45-60 s.
+- No viewer comments (each video's 1 comment is our own). Added to playlist.
+
 ## 2026-12-04 (Colombo, ~02:50) — nightly run: posted "Never Sweep After Dark" (YtA6dLHk7W4, 78 s)
 - Channel: 34 subs (+3 since 12-02), 2,799 total views, 15 videos.
 - NEW #2 performer: "My Grandmother Covered Every Mirror After a Funeral" (72 s) = 481 views in ~2 days (only 3 likes). Grandmother/family-custom rule + "I broke it" works. Tonight's Short copies that pattern (grandmother's "never sweep after dark" rule) + "3:07 AM" in the title.
