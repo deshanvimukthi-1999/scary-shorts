@@ -21,6 +21,7 @@
 | 2026-12-05 | Someone Joined Our All-Night Funeral Vigil. Nobody Knew Him | posted https://www.youtube.com/watch?v=9Vb6p0qMki8 (via Zapier, evening queue) |
 | 2026-12-06 | If Every Dog Howls at 3:07 AM, Don't Open the Window | posted https://www.youtube.com/watch?v=swf7cD16BD4 (via Zapier) |
 | 2026-12-06 | My Old Radio Turned On at 3:07 AM and Read Tomorrow's News | posted https://www.youtube.com/watch?v=NTS1BDwUZAk (via Zapier, evening queue) |
+| 2026-12-07 | If It Rains on Only One Window at 3:07 AM, Don't Look Up | pending upload |
 | 2026-12-10 | I Live on the Top Floor. Someone Walks Above Me Every Night | queued for paced upload (one per evening, 18:30 Colombo) |
 | 2026-11-28 | My Missing Sister Texted Me: "Room 7. Come Alone." (The Last Room Pt 1, from the user's pack) | posted https://www.youtube.com/watch?v=A5J1sFmM4To (manually by the user) |
 | 2026-11-29 | I Finally Went Inside the Empty House Next Door at 3:07 AM - Part 2 | posted https://www.youtube.com/watch?v=5QBOVLsueIA (via Zapier) |

@@ -1,0 +1,19 @@
+{
+ "title": "If It Rains on Only One Window at 3:07 AM, Don't Look Up",
+ "format": "short",
+ "voice": "alan",
+ "lines": [
+  {"text": "If it's raining on only one window of your house, don't look up.", "scene": "photo:window"},
+  {"text": "Last night at 3:07, rain was tapping on my bedroom glass.", "say": "Last night at three oh seven, rain was tapping on my bedroom glass.", "scene": "photo:room"},
+  {"text": "But the sky was clear. I could see the stars.", "scene": "photo:house"},
+  {"text": "The street was dry. The roof next door was dry.", "scene": "photo:road"},
+  {"text": "Only my window was wet. And the drops were warm.", "scene": "photo:window", "red": true},
+  {"text": "They fell slowly. Drip. Drip. Like water running off long hair."},
+  {"text": "I pressed my face to the glass and looked up.", "scene": "photo:figures"},
+  {"text": "A woman was hanging upside down from the gutter, staring at me.", "scene": "red", "red": true},
+  {"text": "Her hair was soaked. Her eyes never blinked.", "scene": "photo:mirror"},
+  {"text": "This morning I cleaned the gutter. It was full of long black hair.", "scene": "photo:house"},
+  {"text": "And tonight, it's raining on the inside of my window.", "scene": "photo:room", "red": true},
+  "Follow for a new scary story every night."
+ ]
+}
