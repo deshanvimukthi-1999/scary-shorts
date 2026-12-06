@@ -25,4 +25,4 @@
 | 2026-11-28 | My Missing Sister Texted Me: "Room 7. Come Alone." (The Last Room Pt 1, from the user's pack) | posted https://www.youtube.com/watch?v=A5J1sFmM4To (manually by the user) |
 | 2026-11-29 | I Finally Went Inside the Empty House Next Door at 3:07 AM - Part 2 | posted https://www.youtube.com/watch?v=5QBOVLsueIA (via Zapier) |
 | 2026-11-29 | LONG: The Empty House Next Door Turns Its Light On at 3:07 AM - Full Story (4:51) | posted https://www.youtube.com/watch?v=aCPXQ6NIToU (via Zapier) |
-| 2026-12-06 | LONG: If Someone Calls Your Name at 3:07 AM, Don't Answer - Full Story (4:37) | pending upload |
+| 2026-12-06 | LONG: If Someone Calls Your Name at 3:07 AM, Don't Answer - Full Story (4:37) | posted https://www.youtube.com/watch?v=4gctmesp3-w (via Zapier) |
