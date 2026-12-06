@@ -1,5 +1,12 @@
 # Growth notes (newest first)
 
+## 2026-12-07 (Colombo, ~02:45) — nightly run: posted "If It Rains on Only One Window at 3:07 AM, Don't Look Up" (UoavYYXA9hg, 62 s, alan voice)
+- Channel: 34 subs (flat since 12-04), 2,838 total views (+13 in a day), 20 videos.
+- Last night's shorter test FAILED to help: Dog Howl (57 s) = 8 views / 1 like in ~24 h. Radio 4, Long Call Your Name 1, Funeral Vigil 5, CCTV 13. Length isn't the problem; every upload since 12-03 is stuck under 15 views.
+- Top 4 frozen: Call Your Name 1,057/34, Empty House 580/12, Covered Mirrors 482/3, Doorbell 338/8.
+- Likely cause: feed distribution throttled (very similar templated uploads, 2/day + a long video). Consider: 1 upload/day only (pause the evening queue for a few days), a stronger/stranger first frame (photo + big hook text in frame 1), and a fresh visual look so videos don't all read as the same template.
+- Tonight: rainy-window photo matches the hook perfectly; "If X at 3:07 AM, don't Y" title kept. No viewer comments to answer. Added to playlist.
+
 ## 2026-12-06 (Colombo, ~02:45) — nightly run: posted "If Every Dog Howls at 3:07 AM, Don't Open the Window" (swf7cD16BD4, 56 s)
 - Channel: 34 subs (flat since 12-04), 2,825 total views (+26 in ~2 days), 17 videos. Reach has STALLED.
 - Every upload since 12-03 is dead: Funeral Vigil 4, Sweep After Dark 5 (nightly slot!), Note Under Stairs 7, Woman in White 11, CCTV 13. So it's not only the evening slot.
