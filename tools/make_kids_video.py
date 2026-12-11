@@ -28,6 +28,9 @@ Story JSON:
 - "big": {"text": "RED", "color": "red"} — a huge coloured word in the middle.
 - "say": what the voice reads when it differs from the caption.
 Shorts: 9-14 lines, 35-55 s. Long ("format": "long"): 45-75 lines, 3-6 min, scene change every 4-8 lines. The last line should be a warm goodbye; a 3 s end card is added.
+Motion is automatic: characters sway and blink, the speaker hops and lip-syncs to the voice, new cast members
+walk in from the side, the camera slowly pushes in on each scene, fireflies/butterflies/bubbles float, and the
+title, big words and counted objects pop in. A 1-minute Short takes ~2 min to render, a 5-minute long ~12 min.
 Needs ffmpeg, Pillow, numpy, piper-tts and voices in $VOICE_DIR (tools/get_voices.sh).
 """
 import json, math, os, random, subprocess, sys, tempfile, wave
@@ -86,7 +89,14 @@ def eyes(d, cx, cy, gap, r, blink, lw):
             d.ellipse([x - r * 0.15, cy - r * 0.65, x + r * 0.35, cy - r * 0.15], fill=(255, 255, 255))
 
 
+MOUTH_OPEN = False
+
+
 def smile(d, cx, cy, r, lw):
+    if MOUTH_OPEN:
+        d.ellipse([cx - r * 0.75, cy - r * 0.15, cx + r * 0.75, cy + r * 0.95], fill=(120, 40, 60), outline=INK, width=int(lw))
+        d.ellipse([cx - r * 0.4, cy + r * 0.45, cx + r * 0.4, cy + r * 0.85], fill=(245, 120, 140))
+        return
     d.arc([cx - r, cy - r * 0.8, cx + r, cy + r * 0.6], 20, 160, fill=INK, width=int(lw))
 
 
@@ -323,11 +333,14 @@ SIZE = {"elephant": 1.15, "crocodile": 1.0, "turtle": 0.8, "duck": 0.7, "owl": 0
 _sprites = {}
 
 
-def sprite(name, s, blink, flip):
-    key = (name, s, blink, flip)
+def sprite(name, s, blink, flip, talk=False):
+    global MOUTH_OPEN
+    key = (name, s, blink, flip, talk)
     if key not in _sprites:
         im = Image.new("RGBA", (int(s * 1.5), int(s * 1.25)), (0, 0, 0, 0))
+        MOUTH_OPEN = talk
         CAST[name](ImageDraw.Draw(im), im.width / 2, im.height - s * 0.06, s, blink)
+        MOUTH_OPEN = False
         if flip:
             im = im.transpose(Image.FLIP_LEFT_RIGHT)
         _sprites[key] = im
@@ -498,6 +511,10 @@ class Scene:
                     E(d, x + math.cos(a) * 11, y + math.sin(a) * 11, 9, 9, c, 0)
                 E(d, x, y, 7, 7, (255, 170, 40), 0)
         self.night = night
+        self.kind = "fireflies" if night else ("bubbles" if name in ("beach", "playroom") else "butterflies")
+        n = {"fireflies": 16, "bubbles": 8, "butterflies": 5}[self.kind]
+        self.parts = [(rnd.uniform(0, W), rnd.uniform(H * 0.15, H * 0.7), rnd.uniform(0, 6.3), rnd.uniform(0.6, 1.4),
+                       rnd.choice([(245, 120, 175), (255, 200, 60), (150, 110, 230), (90, 180, 240)])) for _ in range(n)]
         self.clouds = [] if name == "playroom" else [
             (cloud(rnd.randint(220, 330)), rnd.uniform(0, W), rnd.uniform(H * 0.12, H * 0.38), rnd.uniform(8, 18))
             for _ in range(0 if night else 3)]
@@ -536,6 +553,29 @@ class Scene:
             x = (x0 + t * sp) % (W + cim.width) - cim.width
             im.paste(cim, (int(x), int(y)), cim)
         im.paste(self.land, (0, 0), self.land)
+        d = ImageDraw.Draw(im)
+        for x0, y0, ph, sp, col in self.parts:
+            if self.kind == "fireflies":
+                x = x0 + math.sin(t * 0.5 * sp + ph) * 60
+                y = y0 + math.sin(t * 0.7 * sp + ph * 2) * 40
+                g = 0.5 + 0.5 * math.sin(t * 3 * sp + ph)
+                r = 5 + 5 * g
+                d.ellipse([x - r * 2.2, y - r * 2.2, x + r * 2.2, y + r * 2.2], fill=mix(self.sky.getpixel((int(x) % W, int(min(H - 1, max(0, y))))), (255, 240, 150), 0.25 * g))
+                d.ellipse([x - r, y - r, x + r, y + r], fill=(255, 245, 160))
+            elif self.kind == "bubbles":
+                y = (y0 - t * 60 * sp) % (H * 0.75)
+                x = x0 + math.sin(t * 1.5 + ph) * 30
+                r = 14 + 10 * sp
+                d.ellipse([x - r, y - r, x + r, y + r], outline=(255, 255, 255), width=4)
+                d.ellipse([x - r * 0.5, y - r * 0.6, x - r * 0.1, y - r * 0.2], fill=(255, 255, 255))
+            else:
+                x = (x0 + t * 45 * sp) % (W + 100) - 50
+                y = y0 + math.sin(t * 1.3 * sp + ph) * 70
+                f = abs(math.sin(t * 9 * sp + ph))
+                ww, hh = 26 * (0.25 + 0.75 * f), 22
+                for sx in (-1, 1):
+                    d.ellipse([x + sx * ww * 0.15 - ww / 2 + sx * ww / 2, y - hh, x + sx * ww * 0.15 + ww / 2 + sx * ww / 2, y + 4], fill=col, outline=INK, width=3)
+                d.line([(x, y - 14), (x, y + 10)], fill=INK, width=4)
         return im
 
 
@@ -679,7 +719,20 @@ def set_format(fmt):
     _sprites.clear()
 
 
-def draw_cast(im, names, tt, speaker=None, speaking=False, base=None):
+def ease_out(x):
+    x = min(1, max(0, x))
+    return 1 - (1 - x) ** 3
+
+
+def ease_back(x):
+    x = min(1, max(0, x))
+    c = 1.70158
+    return 1 + (c + 1) * (x - 1) ** 3 + c * (x - 1) ** 2
+
+
+def draw_cast(im, names, tt, speaker=None, speaking=False, base=None, mouth=False, enter=(), since=0.0):
+    """Characters stand on the ground, sway, blink; the speaker hops and moves its mouth with the voice;
+    names in `enter` walk/hop in from the nearest side during the first 0.6 s after `since`."""
     xs = {1: [0.5], 2: [0.3, 0.7], 3: [0.2, 0.5, 0.8]}.get(len(names), [])
     if base is None:
         base = (470 if len(names) < 3 else 360) if H > W else (440 if len(names) < 3 else 380)
@@ -688,11 +741,20 @@ def draw_cast(im, names, tt, speaker=None, speaking=False, base=None):
             continue
         s = int(base * SIZE.get(nm, 1.0))
         talk = speaking and speaker == nm
-        bob = math.sin(tt * (9 if talk else 2.4) + k * 1.7) * (s * (0.045 if talk else 0.012))
         blink = (tt + k * 1.3) % 3.7 < 0.13
         flip = nm in SIDE_VIEW and xf > 0.5
-        sp = sprite(nm, s, blink, flip)
-        im.paste(sp, (int(W * xf - sp.width / 2), int(GROUND - sp.height + s * 0.06 - abs(bob))), sp)
+        sp = sprite(nm, s, blink, flip, talk and mouth)
+        x = W * xf
+        lift = abs(math.sin(tt * (7.5 if talk else 2.4) + k * 1.7)) * s * (0.05 if talk else 0.012)
+        ang = math.sin(tt * 1.7 + k * 2.1) * (4.0 if talk else 2.2)
+        if nm in enter and tt - since < 0.6:
+            e = ease_out((tt - since) / 0.6)
+            side = -1 if xf <= 0.5 else 1
+            x += side * (1 - e) * (W * 0.5 + sp.width)
+            lift += abs(math.sin((tt - since) * 16)) * s * 0.08 * (1 - e)
+        if abs(ang) > 0.3:
+            sp = sp.rotate(ang, resample=Image.BICUBIC, expand=True, center=(sp.width / 2, sp.height))
+        im.paste(sp, (int(x - sp.width / 2), int(GROUND - sp.height + s * 0.06 - lift)), sp)
 
 
 def thumbnail(story, path):
@@ -747,6 +809,24 @@ def main(story_path, out_path, thumb=None):
     total = t + END_SECONDS
     pcm += b"\x00\x00" * int(RATE * END_SECONDS)
     voice_arr = np.frombuffer(bytes(pcm), dtype="<i2").astype(np.float64) / 32767
+    hop = RATE // FPS
+    nfr = len(voice_arr) // hop
+    env = np.sqrt((voice_arr[: nfr * hop].reshape(nfr, hop) ** 2).mean(axis=1))
+    mouth_th = max(0.02, np.percentile(env[env > 0.005], 35) if (env > 0.005).any() else 0.02)
+    prev_cast, prev_sc, run_start = [], None, 0.0
+    for it in items:
+        if it["scene"] != prev_sc:
+            run_start = it["start"]
+            it["enter"] = set(it["cast"])
+        else:
+            it["enter"] = set(it["cast"]) - set(prev_cast)
+        it["scene_start"] = run_start
+        if it is items[0]:
+            it["enter"] = set()
+        prev_cast, prev_sc = it["cast"], it["scene"]
+    scene_end = {}
+    for it in items:
+        scene_end[it["scene_start"]] = it["start"] + it["speech"] + it["gap"]
 
     pops = []
     for it in items:
@@ -792,13 +872,23 @@ def main(story_path, out_path, thumb=None):
         if it["scene"] not in scenes:
             scenes[it["scene"]] = Scene(it["scene"], seed + len(scenes))
         im = scenes[it["scene"]].frame(tt)
-        draw_cast(im, it["cast"], tt, it["speaker"], tt < it["start"] + it["speech"])
+        fi_env = env[min(fi, len(env) - 1)]
+        draw_cast(im, it["cast"], tt, it["speaker"], tt < it["start"] + it["speech"],
+                  mouth=fi_env > mouth_th, enter=it["enter"], since=it["start"])
+        # slow camera push-in across each scene
+        span = max(1.0, scene_end[it["scene_start"]] - it["scene_start"])
+        z = 1.0 + 0.07 * min(1, max(0, (tt - it["scene_start"]) / span))
+        cw, ch = W / z, H / z
+        px = max(0.0, min(W - cw, (W - cw) / 2 + math.sin(it["scene_start"]) * (W - cw) / 2 * 0.8))
+        py = max(0.0, (H - ch) * 0.6)
+        im = im.resize((W, H), Image.BILINEAR, box=(px, py, px + cw, py + ch))
         d = ImageDraw.Draw(im)
         label_pill(im, label, lcol)
         if idx == 0 and title_lines and not it["count"]:
-            a = min(1, tt / 0.3)
+            a = ease_back(tt / 0.45)
+            tf = font("LuckiestGuy-Regular.woff", max(10, int(104 * a))) if a < 0.999 else title_font
             for i, ln in enumerate(title_lines):
-                outlined(d, (W / 2, H * (0.32 if H > W else 0.27) + i * 112 - (1 - a) * 40), ln, title_font, (255, 215, 60), 11)
+                outlined(d, (W / 2, H * (0.32 if H > W else 0.27) + i * 112 + math.sin(tt * 3 + i) * 6), ln, tf, (255, 215, 60), 11)
         if it["count"]:
             c = it["count"]
             n = max(1, min(10, int(c.get("n", 1))))
@@ -826,8 +916,9 @@ def main(story_path, out_path, thumb=None):
                 outlined(d, (W / 2, H * 0.155) if H > W else (W * 0.1, H * 0.3), str(visible), num_font, (255, 255, 255), 12)
         if it["big"]:
             bcol = COLORS.get(it["big"].get("color", ""), (255, 215, 60))
-            e = min(1, (tt - it["start"]) / 0.25)
-            outlined(d, (W / 2, H * 0.33 + (1 - e) * 30), it["big"]["text"].upper(), big_font, bcol, 14)
+            e = ease_back((tt - it["start"]) / 0.4)
+            bf = font("LuckiestGuy-Regular.woff", max(10, int(260 * e))) if e < 0.999 else big_font
+            outlined(d, (W / 2, H * 0.33 + math.sin(tt * 4) * 10), it["big"]["text"].upper(), bf, bcol, 14)
         prog = min(1, max(0, (tt - it["start"]) / max(0.1, it["speech"])))
         caption(im, it["text"], prog)
         if prev_scene is not None and it["scene"] != prev_scene:
