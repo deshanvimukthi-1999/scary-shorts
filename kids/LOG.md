@@ -2,7 +2,9 @@
 
 Rotation: bedtime -> learning -> folktale -> bedtime ... (next kind = the one after the newest row's kind).
 Weekend long video: every Saturday (format "long", 3-6 min, 16:9).
+Upload slots (testing which reaches best): US evening 05:20 LK (Mon/Thu/Sat), South Asia evening 17:20 LK (Tue/Fri), UK/Europe evening 23:50 LK (Wed/Sun).
+Title styles alternate: "search" (keywords first, e.g. "Bedtime Story for Kids | Pip and the Lost Little Star") vs "curiosity" (a question/hook, e.g. "Why Was the Little Star Crying? | Pip's Bedtime Story").
 
-| Date | Kind | Title | Status |
-|---|---|---|---|
-| 2026-12-12 | bedtime | Pip and the Lost Little Star | pending upload |
+| Date | Kind | Slot | Title style | Title | Status |
+|---|---|---|---|---|---|
+| 2026-12-12 | bedtime | US evening (05:20 LK) | search | Pip and the Lost Little Star | pending upload |

@@ -1,5 +1,8 @@
 # Kids growth notes (newest first)
 
+## 2026-12-11 — reach experiments
+- User asked to post at the right time daily and try different ways to reach the audience. Running 3 upload slots (US evening / South Asia evening / UK evening) and 2 title styles (search vs curiosity), plus series playlists. After ~14 uploads compare views at 48 h per slot and per title style; then move most days to the winning slot and style.
+
 ## 2026-12-11 — channel pivot
 - Channel rebranded from horror ("3 07 AM Stories") to kids stories, English first (Sinhala/other languages later, once English is working).
 - Formats rotate: bedtime story, learning (counting/colours/animals), Sri Lankan folk tale. Saturday: one long 16:9 story (3-6 min) for watch hours.
