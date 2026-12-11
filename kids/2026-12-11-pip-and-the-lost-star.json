@@ -1,0 +1,19 @@
+{
+  "title": "Pip and the Lost Little Star",
+  "kind": "bedtime",
+  "voice": "lessac",
+  "lines": [
+    {"text": "One night, Pip the bunny saw a little star fall from the sky!", "scene": "night", "cast": ["bunny"]},
+    {"text": "It landed softly in the grass. And it was crying.", "count": {"thing": "star", "n": 1}},
+    {"text": "\"I'm lost,\" said the little star. \"I can't find my way home.\""},
+    {"text": "\"Don't worry,\" said Pip. \"My friends will help!\"", "speaker": "bunny"},
+    {"text": "Ollie the owl flew down. \"Hoo hoo! Stars live way up high!\"", "cast": ["bunny", "owl"], "speaker": "owl"},
+    {"text": "Ellie the elephant lifted them up with her long trunk.", "cast": ["bunny", "elephant", "owl"], "speaker": "elephant"},
+    {"text": "Up, up, up! But the sky was still too far away."},
+    {"text": "Then Pip had an idea. \"Let's sing the star a lullaby!\"", "speaker": "bunny"},
+    {"text": "So all the friends sang, soft and slow.", "say": "So all the friends sang... soft, and slow."},
+    {"text": "The little star began to glow, and float, and fly!", "count": {"thing": "star", "n": 3}},
+    {"text": "Now it twinkles above Pip's window, every single night.", "cast": ["bunny"]},
+    {"text": "Goodnight, little star. Goodnight, Pip. Sweet dreams!", "say": "Goodnight, little star. Goodnight, Pip. Sweet dreams."}
+  ]
+}
