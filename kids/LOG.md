@@ -8,4 +8,4 @@ Title styles alternate: "search" (keywords first, e.g. "Bedtime Story for Kids |
 | Date | Kind | Slot | Title style | Title | Status |
 |---|---|---|---|---|---|
 | 2026-12-12 | bedtime | US evening (05:20 LK) | search | Pip and the Lost Little Star | posted https://www.youtube.com/watch?v=EZMItYbXEUs (via Zapier) |
-| 2026-12-12 | learning | Sat long (19:00 LK) | search | Pip and the Big Rainbow Hunt | LONG | pending upload |
+| 2026-12-12 | learning | LONG Sat 19:00 LK | search | Pip and the Big Rainbow Hunt (LONG) | posted https://www.youtube.com/watch?v=JAobHL5EntU (via Zapier) |
