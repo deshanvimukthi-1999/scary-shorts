@@ -1,0 +1,19 @@
+{
+  "title": "Tilly the Turtle's Slow Walk Home",
+  "kind": "bedtime",
+  "voice": "lessac",
+  "lines": [
+    {"text": "Oh no! The sun was going down, and Tilly the turtle was still far from home!", "scene": "meadow", "cast": ["turtle"]},
+    {"text": "\"I'm too slow,\" sighed Tilly. \"I'll never get home by bedtime.\"", "speaker": "turtle"},
+    {"text": "Benny the bear came stomping by. \"Then I'll walk slow too!\"", "cast": ["bear", "turtle"], "speaker": "bear"},
+    {"text": "Coco the cat stretched and yawned. \"Me three! Slow is nice.\"", "cast": ["bear", "turtle", "cat"], "speaker": "cat"},
+    {"text": "So the three friends walked into the forest. Step... by step... by step.", "scene": "forest", "say": "So the three friends walked into the forest. Step... by step... by step."},
+    {"text": "Walking slowly, they saw things they never noticed before.", "count": {"thing": "flower", "n": 3}},
+    {"text": "Three sleepy flowers, closing up for the night."},
+    {"text": "Then the stars came out. \"Let's count them!\" said Benny.", "scene": "night", "speaker": "bear"},
+    {"text": "One, two, three, four, five twinkly stars!", "count": {"thing": "star", "n": 5}},
+    {"text": "And there was Tilly's cozy home, right by the pond.", "cast": ["turtle"]},
+    {"text": "\"Thank you for walking with me,\" smiled Tilly.", "speaker": "turtle"},
+    {"text": "Goodnight, Tilly. Goodnight, friends. Sweet dreams!", "say": "Goodnight, Tilly. Goodnight, friends. Sweet dreams."}
+  ]
+}
