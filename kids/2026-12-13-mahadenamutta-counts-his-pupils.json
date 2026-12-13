@@ -1,0 +1,80 @@
+{
+  "title": "Mahadenamutta and the Missing Pupil",
+  "kind": "folktale",
+  "voice": "amy",
+  "lines": [
+    {
+      "text": "Oh no! Five pupils crossed the river, but now one is missing!",
+      "scene": "river",
+      "cast": [
+        "boy"
+      ]
+    },
+    {
+      "text": "A funny Sri Lankan tale about Mahadenamutta and his pupils!",
+      "say": "A funny Sri Lankan tale, about Maha dena muttha and his pupils!",
+      "cast": [
+        "farmer",
+        "boy"
+      ]
+    },
+    {
+      "text": "\"Let us count,\" said Mahadenamutta. \"One, two, three, four!\"",
+      "say": "Let us count, said Maha dena muttha. One, two, three, four!",
+      "speaker": "farmer",
+      "big": {
+        "text": "4 ?",
+        "color": "orange"
+      }
+    },
+    {
+      "text": "The boy counted too. \"One, two, three, four. Only four!\"",
+      "speaker": "boy"
+    },
+    {
+      "text": "\"Our friend is lost!\" they cried."
+    },
+    {
+      "text": "Then a little monkey peeked down from a tree.",
+      "cast": [
+        "farmer",
+        "boy",
+        "monkey"
+      ]
+    },
+    {
+      "text": "\"Hee hee! Stand in a line, and I will count you!\"",
+      "speaker": "monkey"
+    },
+    {
+      "text": "One, two, three, four... FIVE!",
+      "say": "One, two, three, four, five!",
+      "speaker": "monkey",
+      "count": {
+        "thing": "star",
+        "n": 5
+      }
+    },
+    {
+      "text": "\"You forgot to count yourself!\" laughed the monkey.",
+      "speaker": "monkey"
+    },
+    {
+      "text": "Everyone laughed, and Mahadenamutta laughed the loudest!",
+      "say": "Everyone laughed, and Maha dena muttha laughed the loudest!",
+      "scene": "village",
+      "speaker": "farmer"
+    },
+    {
+      "text": "So remember: check carefully, and always count yourself in!",
+      "big": {
+        "text": "COUNT YOU TOO!",
+        "color": "green"
+      }
+    },
+    {
+      "text": "Bye bye, friends! See you at the next story time!",
+      "say": "Bye bye, friends! See you at the next story time."
+    }
+  ]
+}
