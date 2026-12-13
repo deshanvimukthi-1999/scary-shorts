@@ -1,5 +1,9 @@
 # Kids growth notes (newest first)
 
+## 2026-12-14 — stats check (US-slot run)
+- ~48 h: bedtime Short (US slot, search title) still 4 views / 1 like. ~36 h: Saturday LONG learning 73 views (flat since yesterday; most views came on day 1). ~11 h: first folktale Short (UK slot, curiosity title) 0 views.
+- Shorts are getting almost no browse reach yet; too few uploads to judge slot or title style. Today: bedtime Short #2 (Tilly the turtle, Benny, Coco; meadow→forest→night; 53 s, lessac, search title) in the US slot.
+
 ## 2026-12-13 — early stats (too early for 48 h reads)
 - ~1.5 days in: bedtime Short (US slot, search title) 4 views / 1 like; Saturday LONG learning (search title) 72 views. Long video is far ahead so far.
 - First folktale + first curiosity title + first UK-slot upload posted today (Mahadenamutta counting tale, amy voice, 54 s).
