@@ -1,5 +1,9 @@
 # Kids growth notes (newest first)
 
+## 2026-12-13 — early stats (too early for 48 h reads)
+- ~1.5 days in: bedtime Short (US slot, search title) 4 views / 1 like; Saturday LONG learning (search title) 72 views. Long video is far ahead so far.
+- First folktale + first curiosity title + first UK-slot upload posted today (Mahadenamutta counting tale, amy voice, 54 s).
+
 ## 2026-12-11 — reach experiments
 - User asked to post at the right time daily and try different ways to reach the audience. Running 3 upload slots (US evening / South Asia evening / UK evening) and 2 title styles (search vs curiosity), plus series playlists. After ~14 uploads compare views at 48 h per slot and per title style; then move most days to the winning slot and style.
 
