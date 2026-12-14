@@ -772,9 +772,11 @@ def thumbnail(story, path):
     im.resize((1280, 720), Image.LANCZOS).save(path, quality=90)
 
 
-def main(story_path, out_path, thumb=None):
+def main(story_path, out_path, thumb=None, endcard_on=True, fmt=None):
+    """endcard_on=False ends with a short tail instead of the end card (used for compilations);
+    fmt overrides the story's "format" ("short" / "long")."""
     story = json.load(open(story_path))
-    fmt = story.get("format", "short")
+    fmt = fmt or story.get("format", "short")
     if thumb:
         thumbnail(story, thumb)
     set_format(fmt)
@@ -806,8 +808,9 @@ def main(story_path, out_path, thumb=None):
         pcm += b"\x00\x00" * int(RATE * it["gap"])
         t += it["speech"] + it["gap"]
     story_end = t
-    total = t + END_SECONDS
-    pcm += b"\x00\x00" * int(RATE * END_SECONDS)
+    tail = END_SECONDS if endcard_on else 0.8
+    total = t + tail
+    pcm += b"\x00\x00" * int(RATE * tail)
     voice_arr = np.frombuffer(bytes(pcm), dtype="<i2").astype(np.float64) / 32767
     hop = RATE // FPS
     nfr = len(voice_arr) // hop
@@ -861,7 +864,7 @@ def main(story_path, out_path, thumb=None):
     last = None
     for fi in range(frames):
         tt = fi / FPS
-        if tt >= story_end:
+        if tt >= story_end and endcard_on:
             im = endcard(tt)
             if tt - story_end < 0.35 and last is not None:
                 im = Image.blend(last, im, (tt - story_end) / 0.35)

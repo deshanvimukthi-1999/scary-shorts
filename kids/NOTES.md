@@ -1,5 +1,10 @@
 # Kids growth notes (newest first)
 
+## 2026-12-14 — plan change: more long videos
+- After 3 days: Saturday LONG 73 views vs Shorts 2-4 views each; subs still 34 (old horror subs). Long-form is what YouTube is pushing for this channel now, and it is what counts for watch hours.
+- Added a weekly Wednesday long "collection" (the week's Shorts re-rendered 16:9 and joined, tools/make_kids_compilation.py) on top of the Saturday long story.
+- Channel page: long video set as the trailer for non-subscribers, playlists added as home-page sections, parents' subscribe link (?sub_confirmation=1) in the channel description.
+
 ## 2026-12-14 — stats check (US-slot run)
 - ~48 h: bedtime Short (US slot, search title) still 4 views / 1 like. ~36 h: Saturday LONG learning 73 views (flat since yesterday; most views came on day 1). ~11 h: first folktale Short (UK slot, curiosity title) 0 views.
 - Shorts are getting almost no browse reach yet; too few uploads to judge slot or title style. Today: bedtime Short #2 (Tilly the turtle, Benny, Coco; meadow→forest→night; 53 s, lessac, search title) in the US slot.
