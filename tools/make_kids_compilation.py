@@ -6,7 +6,11 @@ Usage:
 
 Each story is re-rendered in landscape (1920x1080) with the same animation as make_kids_video.py,
 a 3 s title card opens the video, and only the last story keeps the channel end card.
+Inputs may also be already-rendered 16:9 .mp4 files (e.g. past long videos/collections), joined as they are
+(fast, no re-render); COMP_SUBTITLE sets the card's second line (default "N stories").
 Use 3-8 stories (about 3-10 minutes). Rendering takes ~2.5 min per story.
+For a very long video (e.g. a 30-minute bedtime collection) set COMP_HEIGHT=720 and COMP_CRF=30 in the
+environment so the file stays under ~95 MB (GitHub's limit is 100 MB per file).
 """
 import os, subprocess, sys, tempfile, json
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -20,8 +24,10 @@ def run(cmd):
 
 def title_card(title, stories, path_png):
     k.set_format("long")
-    first = json.load(open(stories[0]))
-    scene = next((ln.get("scene") for ln in first["lines"] if isinstance(ln, dict) and ln.get("scene")), "meadow")
+    scene = "night"
+    if stories[0].endswith(".json"):
+        first = json.load(open(stories[0]))
+        scene = next((ln.get("scene") for ln in first["lines"] if isinstance(ln, dict) and ln.get("scene")), "meadow")
     im = k.Scene(scene, 11).frame(0.0)
     k.draw_cast(im, ["owl", "bunny", "elephant"], 0.3)
     d = ImageDraw.Draw(im)
@@ -29,7 +35,8 @@ def title_card(title, stories, path_png):
     lines = k.wrap(title.upper(), f, k.W - 200)[:2]
     for i, ln in enumerate(lines):
         k.outlined(d, (k.W / 2, 200 + i * 130), ln, f, (255, 215, 60), 14)
-    k.outlined(d, (k.W / 2, 200 + len(lines) * 130 + 10), f"{len(stories)} stories", k.font("Fredoka-SemiBold.woff", 70), (255, 255, 255), 8)
+    sub = os.environ.get("COMP_SUBTITLE") or f"{len(stories)} stories"
+    k.outlined(d, (k.W / 2, 200 + len(lines) * 130 + 10), sub, k.font("Fredoka-SemiBold.woff", 70), (255, 255, 255), 8)
     im.save(path_png)
 
 
@@ -43,11 +50,15 @@ def main(out, thumb, title, stories):
          "-crf", "20", "-c:a", "aac", "-b:a", "160k", "-shortest", intro])
     parts = [intro]
     for i, sp in enumerate(stories):
+        if sp.endswith(".mp4"):   # an already-rendered 16:9 long video: use as is
+            parts.append(sp)
+            continue
         o = os.path.join(work, f"p{i + 1:02d}.mp4")
         k.main(sp, o, endcard_on=(i == len(stories) - 1), fmt="long")
         parts.append(o)
     if thumb:
-        t = json.load(open(stories[0]))
+        js = next((x for x in stories if x.endswith(".json")), None)
+        t = json.load(open(js)) if js else {"lines": [{"text": "", "scene": "night", "cast": ["owl", "bunny", "elephant"]}]}
         t["title"] = title
         k.thumbnail(t, thumb)
     args = []
@@ -55,8 +66,11 @@ def main(out, thumb, title, stories):
         args += ["-i", p]
     n = len(parts)
     fc = "".join(f"[{i}:v][{i}:a]" for i in range(n)) + f"concat=n={n}:v=1:a=1[v][a]"
+    h = int(os.environ.get("COMP_HEIGHT", "1080"))
+    if h != 1080:
+        fc = fc.replace("[v][a]", "[vc][a]") + f";[vc]scale=-2:{h}[v]"
     run(["ffmpeg", "-y", "-loglevel", "error", *args, "-filter_complex", fc, "-map", "[v]", "-map", "[a]", "-c:v", "libx264",
-         "-preset", "veryfast", "-crf", "21", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", out])
+         "-preset", "veryfast", "-crf", os.environ.get("COMP_CRF", "21"), "-tune", "animation", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", os.environ.get("COMP_ABR", "128k"), "-movflags", "+faststart", out])
     dur = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", out]))
     print(f"{out} {dur / 60:.1f} min {os.path.getsize(out) / 1e6:.1f}MB")
 
