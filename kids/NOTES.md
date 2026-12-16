@@ -1,5 +1,10 @@
 # Kids growth notes (newest first)
 
+## 2026-12-17 — stats check (US-slot run, 05:10 LK)
+- Wed collection (3 stories, 16:9, search title) already 36 views at ~10 h: best start of any upload so far; long-form/compilations keep winning. Saturday LONG flat at 75.
+- Shorts at ~48 h+: bedtime US/search 5 (1 like), bedtime US/search Tilly 2, folktale UK/curiosity 2, learning UK/curiosity opposites 0 at ~5 h. Shorts still near zero; no slot or title-style winner yet (5 Shorts, need ~14).
+- Today: folktale Short #2 (Monkey and the Crocodile, lessac, 53 s, river→forest, search title) in the US slot, added to the folktale playlist.
+
 - 2026-12-16 (Wed collection run): first collection posted today (3 stories, 2.7 min), so no earlier collection to compare yet; last Saturday LONG (Rainbow Hunt) still 75 views / 0 likes at ~4 days (flat).
 
 ## 2026-12-16 — stats check (delayed Tue run, 09:48 LK)
