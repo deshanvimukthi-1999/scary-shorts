@@ -1,5 +1,7 @@
 # Kids growth notes (newest first)
 
+- 2026-12-16 (Wed collection run): first collection posted today (3 stories, 2.7 min), so no earlier collection to compare yet; last Saturday LONG (Rainbow Hunt) still 75 views / 0 likes at ~4 days (flat).
+
 ## 2026-12-16 — stats check (delayed Tue run, 09:48 LK)
 - Tue 2026-12-15 South Asia slot Short was missed (that run stopped on a usage limit); no Short for 12-15.
 - Views now: bedtime Short #1 (US, search) 5 / 1 like at ~4 days; folktale (UK, curiosity) 2 at ~2.5 days; bedtime #2 Tilly (US, search) 2 at ~2 days; Saturday LONG 75 (flat). Shorts still get almost no reach; long-form keeps winning.

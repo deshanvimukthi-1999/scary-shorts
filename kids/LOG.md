@@ -12,4 +12,4 @@ Title styles alternate: "search" (keywords first, e.g. "Bedtime Story for Kids |
 | 2026-12-13 | folktale | UK evening (23:50 LK) | curiosity | Who Forgot to Count Himself? \| Mahadenamutta Folk Tale | posted https://www.youtube.com/watch?v=vkFu6bj8Obg (via Zapier) |
 | 2026-12-14 | bedtime | US evening (05:20 LK) | search | Tilly the Turtle's Slow Walk Home | posted https://www.youtube.com/watch?v=myMqA1noTIU (via Zapier) |
 | 2026-12-16 | learning | UK evening (23:50 LK) | curiosity | Who Is Big and Who Is Small? \| Learn Opposites with Pip | pending upload (made early by the delayed Tue run; left for the 23:37 UK-slot run to post at the right time) |
-| 2026-12-16 | mixed | COLLECTION Wed 19:00 LK | search | Bedtime Stories for Kids \| 3 Stories with Pip, Tilly and a Sri Lankan Folk Tale — 2026-12-12, 2026-12-13, 2026-12-14 | pending upload |
+| 2026-12-16 | mixed | COLLECTION Wed 19:00 LK | search | Bedtime Stories for Kids \| 3 Stories with Pip, Tilly and a Sri Lankan Folk Tale — 2026-12-12, 2026-12-13, 2026-12-14 | posted https://www.youtube.com/watch?v=2Xd5UHrltBU (via Zapier) |
