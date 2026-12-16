@@ -1,0 +1,19 @@
+{
+  "title": "Pip Learns Opposites at the Beach",
+  "kind": "learning",
+  "voice": "lessac",
+  "lines": [
+    {"text": "Pip found a giant footprint in the sand! Whose can it be?", "scene": "beach", "cast": ["bunny"], "speaker": "bunny"},
+    {"text": "It's Ellie the elephant! Ellie is BIG.", "cast": ["bunny", "elephant"], "big": {"text": "BIG", "color": "blue"}},
+    {"text": "And Pip is small. Small, small, small!", "big": {"text": "SMALL", "color": "pink"}},
+    {"text": "Big and small are opposites!", "speaker": "elephant"},
+    {"text": "Here comes Tilly the turtle. She walks slow... so slow.", "cast": ["bunny", "elephant", "turtle"], "big": {"text": "SLOW", "color": "green"}},
+    {"text": "Zoom! Pip hops fast!", "speaker": "bunny", "big": {"text": "FAST", "color": "orange"}},
+    {"text": "Slow and fast are opposites!", "speaker": "turtle"},
+    {"text": "Ellie throws a ball up, up, up!", "speaker": "elephant", "big": {"text": "UP", "color": "purple"}},
+    {"text": "And down it comes. Down! Bounce, bounce!", "big": {"text": "DOWN", "color": "red"}},
+    {"text": "Let's count the balls on the sand. One, two, three, four!", "count": {"thing": "ball", "n": 4}},
+    {"text": "Let's say them again: big and small, slow and fast, up and down!", "speaker": "bunny"},
+    {"text": "Great job, friends! See you next time. Bye bye!", "speaker": "bunny", "say": "Great job, friends! See you next time. Bye, bye!"}
+  ]
+}

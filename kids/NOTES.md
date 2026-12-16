@@ -1,5 +1,10 @@
 # Kids growth notes (newest first)
 
+## 2026-12-16 — stats check (delayed Tue run, 09:48 LK)
+- Tue 2026-12-15 South Asia slot Short was missed (that run stopped on a usage limit); no Short for 12-15.
+- Views now: bedtime Short #1 (US, search) 5 / 1 like at ~4 days; folktale (UK, curiosity) 2 at ~2.5 days; bedtime #2 Tilly (US, search) 2 at ~2 days; Saturday LONG 75 (flat). Shorts still get almost no reach; long-form keeps winning.
+- Today's learning Short (opposites at the beach, 46 s) rendered early and left "pending upload" so the 23:37 run posts it in the UK slot instead of at 09:48 (a dead hour everywhere).
+
 ## 2026-12-14 — plan change: more long videos
 - After 3 days: Saturday LONG 73 views vs Shorts 2-4 views each; subs still 34 (old horror subs). Long-form is what YouTube is pushing for this channel now, and it is what counts for watch hours.
 - Added a weekly Wednesday long "collection" (the week's Shorts re-rendered 16:9 and joined, tools/make_kids_compilation.py) on top of the Saturday long story.
