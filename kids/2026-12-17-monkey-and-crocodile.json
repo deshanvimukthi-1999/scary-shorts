@@ -1,0 +1,20 @@
+{
+  "title": "The Monkey and the Crocodile",
+  "kind": "folktale",
+  "voice": "lessac",
+  "lines": [
+    {"text": "Can a monkey ride on a crocodile's back? This one did!", "scene": "river", "cast": ["monkey"]},
+    {"text": "A Sri Lankan folk tale: the monkey and the crocodile."},
+    {"text": "Mali the monkey shared sweet mangoes with her friend, Kimbula the crocodile.", "say": "Mali the monkey shared sweet mangoes with her friend, Kim-bula the crocodile.", "cast": ["monkey", "crocodile"], "count": {"thing": "mango", "n": 3}},
+    {"text": "\"Hop on my back,\" said Kimbula. \"I will show you the river!\"", "say": "Hop on my back, said Kim-bula. I will show you the river!", "speaker": "crocodile"},
+    {"text": "In the middle of the river, his tummy rumbled."},
+    {"text": "\"Mali, is a monkey's heart as sweet as mangoes?\"", "say": "Mali, is a monkey's heart as sweet as mangoes?", "speaker": "crocodile"},
+    {"text": "Mali stayed calm and smiled. \"Oh! My heart is up in my tree. Let's go back!\"", "say": "Mali stayed calm, and smiled. Oh! My heart is up in my tree. Let's go back!", "speaker": "monkey"},
+    {"text": "So Kimbula swam all the way back to the shore.", "say": "So Kim-bula swam all the way back to the shore."},
+    {"text": "Hop! Mali jumped right up into her tree.", "scene": "forest", "big": {"text": "HOP!", "color": "orange"}},
+    {"text": "\"Silly Kimbula! My heart stays inside me. Friends are kind to friends.\"", "say": "Silly Kim-bula! My heart stays inside me. Friends are kind to friends.", "speaker": "monkey"},
+    {"text": "Kimbula said sorry, and Mali still shared her mangoes.", "say": "Kim-bula said sorry, and Mali still shared her mangoes.", "speaker": "crocodile"},
+    {"text": "Stay calm, think clever, and always be a kind friend.", "big": {"text": "BE KIND", "color": "green"}},
+    {"text": "Goodbye, little friends! See you tomorrow!", "say": "Goodbye, little friends! See you tomorrow!"}
+  ]
+}
