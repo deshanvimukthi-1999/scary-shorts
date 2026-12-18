@@ -1,5 +1,10 @@
 # Kids growth notes (newest first)
 
+## 2026-12-18 — stats check (South Asia-slot run, 17:10 LK)
+- Wed collection (16:9, search) 61 views at ~2 days: still the best per-day start; Saturday LONG flat at 75. Long-form/compilations keep winning.
+- Shorts at ~48 h+: bedtime US/search 5 (1 like), Tilly bedtime US/search 2, folktale UK/curiosity 2, opposites learning UK/curiosity 1, Monkey & Crocodile folktale US/search 1 at ~36 h. 6 Shorts so far; no slot/title-style/kind winner yet.
+- Today: first South Asia-slot Short (bedtime, Ellie and the Bedtime Hiccups, Ellie+Pip+Ollie, night, southern voice for the first time, ~53 s, curiosity title), added to the bedtime playlist.
+
 ## 2026-12-17 — stats check (US-slot run, 05:10 LK)
 - Wed collection (3 stories, 16:9, search title) already 36 views at ~10 h: best start of any upload so far; long-form/compilations keep winning. Saturday LONG flat at 75.
 - Shorts at ~48 h+: bedtime US/search 5 (1 like), bedtime US/search Tilly 2, folktale UK/curiosity 2, learning UK/curiosity opposites 0 at ~5 h. Shorts still near zero; no slot or title-style winner yet (5 Shorts, need ~14).
