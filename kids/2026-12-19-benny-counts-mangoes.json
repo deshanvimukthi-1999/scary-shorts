@@ -1,0 +1,19 @@
+{
+  "title": "Benny Bear Counts the Mangoes",
+  "kind": "learning",
+  "voice": "lessac",
+  "lines": [
+    {"text": "Uh oh! Benny the bear is hungry, but the mangoes are way up high!", "scene": "village", "cast": ["bear"]},
+    {"text": "How many mangoes are in the tree? Let's count!", "speaker": "bear"},
+    {"text": "One, two, three, four, five!", "count": {"thing": "mango", "n": 5, "color": "yellow"}},
+    {"text": "Five! Five yellow mangoes!", "big": {"text": "FIVE", "color": "yellow"}},
+    {"text": "Here comes Coco the cat.", "cast": ["bear", "cat"]},
+    {"text": "I can't reach them either, Benny!", "speaker": "cat"},
+    {"text": "Then Ellie the elephant walks in.", "cast": ["bear", "cat", "elephant"]},
+    {"text": "My long trunk can help! Here you go!", "speaker": "elephant"},
+    {"text": "Now count the happy friends. One, two, three!", "count": {"thing": "heart", "n": 3, "color": "red"}},
+    {"text": "Three friends share five mangoes. Yum!", "big": {"text": "SHARE", "color": "orange"}},
+    {"text": "Let's count again! One, two, three, four, five!", "count": {"thing": "mango", "n": 5, "color": "yellow"}},
+    {"text": "Bye bye, friends! See you next time!", "speaker": "bear", "say": "Bye bye, friends! See you next time!"}
+  ]
+}
