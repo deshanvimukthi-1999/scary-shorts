@@ -14,3 +14,4 @@ Title styles alternate: "search" (keywords first, e.g. "Bedtime Story for Kids |
 | 2026-12-16 | learning | UK evening (23:50 LK) | curiosity | Who Is Big and Who Is Small? \| Learn Opposites with Pip | posted https://www.youtube.com/watch?v=KbXWSBuUTZU (via Zapier) |
 | 2026-12-16 | mixed | COLLECTION Wed 19:00 LK | search | Bedtime Stories for Kids \| 3 Stories with Pip, Tilly and a Sri Lankan Folk Tale — 2026-12-12, 2026-12-13, 2026-12-14 | posted https://www.youtube.com/watch?v=2Xd5UHrltBU (via Zapier) |
 | 2026-12-17 | folktale | US evening (05:20 LK) | search | Sri Lankan Folk Tale for Kids \| The Monkey and the Crocodile | posted https://www.youtube.com/watch?v=ykdbEIwjLV4 (via Zapier) |
+| 2026-12-18 | bedtime | South Asia evening (17:20 LK) | curiosity | Why Couldn't Ellie Fall Asleep? \| Pip's Bedtime Story | pending upload |

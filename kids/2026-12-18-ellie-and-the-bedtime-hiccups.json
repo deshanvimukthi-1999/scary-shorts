@@ -1,0 +1,66 @@
+{
+  "title": "Ellie and the Bedtime Hiccups",
+  "kind": "bedtime",
+  "voice": "southern",
+  "lines": [
+    {
+      "text": "Hic! Hic! Ellie the elephant had the hiccups, right at bedtime!",
+      "say": "Hic! Hic! Ellie the elephant had the hiccups... right at bedtime!",
+      "scene": "night",
+      "cast": [
+        "elephant"
+      ]
+    },
+    {
+      "text": "Pip the bunny hopped over. \"Ellie, are you okay?\"",
+      "cast": [
+        "elephant",
+        "bunny"
+      ],
+      "speaker": "bunny"
+    },
+    {
+      "text": "\"I can't stop hiccuping, and I'm so sleepy!\"",
+      "speaker": "elephant"
+    },
+    {
+      "text": "Pip had an idea. \"Let's take slow, deep breaths together.\"",
+      "speaker": "bunny"
+    },
+    {
+      "text": "Breathe in... and breathe out. In... and out.",
+      "say": "Breathe in... and breathe out. In... and out."
+    },
+    {
+      "text": "Then Ollie the owl flew down to help.",
+      "cast": [
+        "elephant",
+        "bunny",
+        "owl"
+      ]
+    },
+    {
+      "text": "\"Hoo, hoo. I will sing you a soft little song.\"",
+      "speaker": "owl"
+    },
+    {
+      "text": "Ellie breathed slowly while Ollie sang. Hic... hic... then, quiet.",
+      "say": "Ellie breathed slowly while Ollie sang. Hic... hic... and then... quiet."
+    },
+    {
+      "text": "The hiccups were gone! Ellie smiled a big, sleepy smile.",
+      "speaker": "elephant"
+    },
+    {
+      "text": "\"Thank you, friends. You helped me feel calm.\"",
+      "speaker": "elephant"
+    },
+    {
+      "text": "When friends help each other, even hiccups float away."
+    },
+    {
+      "text": "Goodnight, Ellie, Pip and Ollie. Sweet dreams, little one!",
+      "say": "Goodnight, Ellie. Goodnight, Pip and Ollie. Sweet dreams, little one!"
+    }
+  ]
+}
