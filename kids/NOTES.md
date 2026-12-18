@@ -1,5 +1,10 @@
 # Kids growth notes (newest first)
 
+## 2026-12-19 — stats check (US-slot run, 05:10 LK)
+- Wed collection (16:9, search) 65 views at ~3 days; Saturday LONG flat at 75. Long-form/compilations still carry the channel.
+- Shorts: bedtime US/search 5 (1 like), Tilly bedtime US/search 2, folktale UK/curiosity 2, opposites learning UK/curiosity 1, Monkey & Crocodile folktale US/search 1 at ~48 h, Ellie bedtime South Asia/curiosity 1 at ~12 h. 7 Shorts; no slot/title-style/kind winner yet (bedtime slightly ahead).
+- Today: learning Short #2 (counting 1-5 mangoes + sharing, Benny+Coco+Ellie, village, lessac, 42 s, search title) in the US slot, added to the learning playlist.
+
 ## 2026-12-18 — stats check (South Asia-slot run, 17:10 LK)
 - Wed collection (16:9, search) 61 views at ~2 days: still the best per-day start; Saturday LONG flat at 75. Long-form/compilations keep winning.
 - Shorts at ~48 h+: bedtime US/search 5 (1 like), Tilly bedtime US/search 2, folktale UK/curiosity 2, opposites learning UK/curiosity 1, Monkey & Crocodile folktale US/search 1 at ~36 h. 6 Shorts so far; no slot/title-style/kind winner yet.
