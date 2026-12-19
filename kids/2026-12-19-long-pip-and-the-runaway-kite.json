@@ -1,0 +1,506 @@
+{
+ "title": "Pip and the Runaway Kite",
+ "format": "long",
+ "kind": "bedtime",
+ "voice": "lessac",
+ "lines": [
+  {
+   "text": "Whoosh! Pip's kite just flew away all by itself!",
+   "scene": "meadow",
+   "cast": [
+    "bunny"
+   ],
+   "speaker": "bunny"
+  },
+  {
+   "text": "It was a bright red kite with a long, wiggly tail."
+  },
+  {
+   "text": "Pip the bunny had been flying it in the meadow all morning."
+  },
+  {
+   "text": "But the wind went whoosh, and the string slipped right out of Pip's paws!",
+   "speaker": "bunny"
+  },
+  {
+   "text": "Oh no! My kite! Come back!",
+   "speaker": "bunny"
+  },
+  {
+   "text": "The kite danced up in the sky, higher and higher."
+  },
+  {
+   "text": "Can you say it with me? Whoosh, whoosh, little kite!",
+   "big": {
+    "text": "WHOOSH!",
+    "color": "red"
+   }
+  },
+  {
+   "text": "Chapter one. A friend to help.",
+   "big": {
+    "text": "CHAPTER 1",
+    "color": "blue"
+   }
+  },
+  {
+   "text": "Here comes Benny the bear, rolling down the hill.",
+   "cast": [
+    "bunny",
+    "bear"
+   ]
+  },
+  {
+   "text": "Benny landed with a soft bump, right on his bottom.",
+   "speaker": "bear"
+  },
+  {
+   "text": "Oops! Hello, Pip! Why do you look so sad?",
+   "speaker": "bear"
+  },
+  {
+   "text": "My red kite flew away, Benny. I have to find it!",
+   "speaker": "bunny"
+  },
+  {
+   "text": "Then I will help you! Two friends are better than one!",
+   "speaker": "bear"
+  },
+  {
+   "text": "The kite floated over the trees and into the big green forest."
+  },
+  {
+   "text": "Whoosh, whoosh, little kite, where are you going tonight?",
+   "say": "Whoosh, whoosh, little kite, where are you going tonight?"
+  },
+  {
+   "text": "Chapter two. Into the forest.",
+   "scene": "forest",
+   "cast": [
+    "bunny",
+    "bear"
+   ],
+   "big": {
+    "text": "CHAPTER 2",
+    "color": "green"
+   }
+  },
+  {
+   "text": "The forest was cool and quiet. The leaves went swish, swish."
+  },
+  {
+   "text": "Pip looked up. Benny looked up. But there were so many trees!"
+  },
+  {
+   "text": "Who-whooo! Who is looking for something?",
+   "cast": [
+    "bunny",
+    "bear",
+    "owl"
+   ],
+   "speaker": "owl"
+  },
+  {
+   "text": "It was Ollie the owl, sitting on a branch."
+  },
+  {
+   "text": "We are looking for my red kite! Did you see it, Ollie?",
+   "speaker": "bunny"
+  },
+  {
+   "text": "I see everything from up here! But first, I am a little hungry.",
+   "speaker": "owl"
+  },
+  {
+   "text": "Ollie had some apples. Let's count them together!",
+   "speaker": "owl"
+  },
+  {
+   "text": "One, two, three, four!",
+   "count": {
+    "thing": "apple",
+    "n": 4,
+    "color": "red"
+   }
+  },
+  {
+   "text": "Four red apples! One for Pip, one for Benny, and two for Ollie.",
+   "big": {
+    "text": "FOUR",
+    "color": "red"
+   }
+  },
+  {
+   "text": "Benny's tummy rumbled. Rumble, rumble! Everyone giggled.",
+   "speaker": "bear"
+  },
+  {
+   "text": "Now Ollie flew up high and looked all around.",
+   "speaker": "owl"
+  },
+  {
+   "text": "I see it! Your kite went to the river! Follow me!",
+   "speaker": "owl"
+  },
+  {
+   "text": "Whoosh, whoosh, little kite, where are you going tonight?",
+   "say": "Whoosh, whoosh, little kite, where are you going tonight?"
+  },
+  {
+   "text": "Chapter three. Down by the river.",
+   "scene": "river",
+   "cast": [
+    "bunny",
+    "bear"
+   ],
+   "big": {
+    "text": "CHAPTER 3",
+    "color": "blue"
+   }
+  },
+  {
+   "text": "The river went splish, splash, over the shiny stones."
+  },
+  {
+   "text": "Look! The kite's tail was floating near the water, then whoosh! Up it went again."
+  },
+  {
+   "text": "Hello there, slowly, slowly.",
+   "cast": [
+    "bunny",
+    "bear",
+    "turtle"
+   ],
+   "speaker": "turtle"
+  },
+  {
+   "text": "It was Tilly the turtle, taking her slow afternoon walk."
+  },
+  {
+   "text": "Tilly, have you seen a red kite?",
+   "speaker": "bunny"
+  },
+  {
+   "text": "I did! It flew past my nose. It tickled! Hee hee!",
+   "speaker": "turtle"
+  },
+  {
+   "text": "A family of fish swam by to say hello. Let's count the fish!",
+   "speaker": "turtle"
+  },
+  {
+   "text": "One, two, three, four, five, six!",
+   "count": {
+    "thing": "fish",
+    "n": 6,
+    "color": "orange"
+   }
+  },
+  {
+   "text": "Six little orange fish! Blub, blub, blub!",
+   "big": {
+    "text": "SIX",
+    "color": "orange"
+   }
+  },
+  {
+   "text": "The kite went that way, toward the village.",
+   "speaker": "turtle"
+  },
+  {
+   "text": "Thank you, Tilly! Will you come too?",
+   "speaker": "bunny"
+  },
+  {
+   "text": "I am slow, but I never give up. Let's go!",
+   "speaker": "turtle"
+  },
+  {
+   "text": "So they walked over the little wooden bridge, all together."
+  },
+  {
+   "text": "Benny walked slowly so Tilly would not be left behind.",
+   "speaker": "bear"
+  },
+  {
+   "text": "That is what good friends do."
+  },
+  {
+   "text": "Whoosh, whoosh, little kite, where are you going tonight?",
+   "say": "Whoosh, whoosh, little kite, where are you going tonight?"
+  },
+  {
+   "text": "Chapter four. The big mango tree.",
+   "scene": "village",
+   "cast": [
+    "bunny",
+    "bear",
+    "turtle"
+   ],
+   "big": {
+    "text": "CHAPTER 4",
+    "color": "yellow"
+   }
+  },
+  {
+   "text": "The village was busy and happy. Ding, ding, went a bicycle bell."
+  },
+  {
+   "text": "And there, in the top of a big mango tree, was the red kite!",
+   "speaker": "bunny"
+  },
+  {
+   "text": "It's stuck! It's way up high!",
+   "speaker": "bunny"
+  },
+  {
+   "text": "Benny tried to jump. Boing! Too short.",
+   "speaker": "bear"
+  },
+  {
+   "text": "Pip tried to hop. Boing, boing! Still too short.",
+   "speaker": "bunny"
+  },
+  {
+   "text": "Then they heard a happy trumpet. Toot toot!",
+   "cast": [
+    "bunny",
+    "bear",
+    "elephant"
+   ]
+  },
+  {
+   "text": "It was Ellie the elephant!",
+   "speaker": "elephant"
+  },
+  {
+   "text": "I have a long, long trunk. Let me help!",
+   "speaker": "elephant"
+  },
+  {
+   "text": "Ellie reached up, up, up, and gently lifted the kite down.",
+   "speaker": "elephant"
+  },
+  {
+   "text": "Hooray! Thank you, Ellie!",
+   "speaker": "bunny"
+  },
+  {
+   "text": "Some mangoes wiggled loose and fell down, plop, plop. Let's count!"
+  },
+  {
+   "text": "One, two, three!",
+   "count": {
+    "thing": "mango",
+    "n": 3,
+    "color": "yellow"
+   }
+  },
+  {
+   "text": "Three yellow mangoes! Enough for a snack.",
+   "big": {
+    "text": "THREE",
+    "color": "yellow"
+   }
+  },
+  {
+   "text": "Can you spot the colour of Pip's kite? Is it blue? Is it green?"
+  },
+  {
+   "text": "It's red! A big, bright red kite!",
+   "big": {
+    "text": "RED",
+    "color": "red"
+   }
+  },
+  {
+   "text": "Pip held the string tight with both paws.",
+   "speaker": "bunny"
+  },
+  {
+   "text": "But then, guess what happened? The wind came back!"
+  },
+  {
+   "text": "Whoosh! The kite pulled and pulled, and the string slipped away again!"
+  },
+  {
+   "text": "Oh no, not again! Whoosh, whoosh, little kite!",
+   "speaker": "bunny",
+   "say": "Whoosh, whoosh, little kite, where are you going tonight?"
+  },
+  {
+   "text": "Chapter five. By the big blue sea.",
+   "scene": "beach",
+   "cast": [
+    "bunny",
+    "elephant"
+   ],
+   "big": {
+    "text": "CHAPTER 5",
+    "color": "blue"
+   }
+  },
+  {
+   "text": "The kite flew all the way to the sandy beach."
+  },
+  {
+   "text": "Ellie walked with big, slow steps. Stomp, stomp. Pip hopped beside her."
+  },
+  {
+   "text": "The waves went shhh, shhh, on the sand."
+  },
+  {
+   "text": "Ahoy there! Is this kite yours?",
+   "cast": [
+    "bunny",
+    "elephant",
+    "monkey"
+   ],
+   "speaker": "monkey"
+  },
+  {
+   "text": "It was Milo the monkey, holding the kite string in his tail!",
+   "speaker": "monkey"
+  },
+  {
+   "text": "I caught it when it flew past my coconut tree!",
+   "speaker": "monkey"
+  },
+  {
+   "text": "You found it! Oh, thank you, Milo!",
+   "speaker": "bunny"
+  },
+  {
+   "text": "Milo had coconuts to share. Let's count them!",
+   "speaker": "monkey"
+  },
+  {
+   "text": "One, two!",
+   "count": {
+    "thing": "coconut",
+    "n": 2
+   }
+  },
+  {
+   "text": "Two coconuts! One for Ellie, and one for Milo.",
+   "big": {
+    "text": "TWO",
+    "color": "brown"
+   }
+  },
+  {
+   "text": "Pip looked at the kite. Then Pip had an idea.",
+   "speaker": "bunny"
+  },
+  {
+   "text": "This kite is too big for just one bunny.",
+   "speaker": "bunny"
+  },
+  {
+   "text": "Let's all fly it together! Everybody, hold on!",
+   "speaker": "bunny"
+  },
+  {
+   "text": "Benny and Tilly came too. Everyone held the string together.",
+   "cast": [
+    "bunny",
+    "bear",
+    "turtle"
+   ]
+  },
+  {
+   "text": "The kite flew up, up, up, so high and so happy!",
+   "speaker": "bear"
+  },
+  {
+   "text": "And this time, nobody let go.",
+   "speaker": "turtle"
+  },
+  {
+   "text": "Whoosh, whoosh, little kite, now you can play with all of us!",
+   "say": "Whoosh, whoosh, little kite! Now you can play with all of us!"
+  },
+  {
+   "text": "Chapter six. Home under the stars.",
+   "scene": "night",
+   "cast": [
+    "bunny",
+    "owl"
+   ],
+   "big": {
+    "text": "CHAPTER 6",
+    "color": "purple"
+   }
+  },
+  {
+   "text": "The sun went down, and the sky turned dark and cozy."
+  },
+  {
+   "text": "Pip walked home with the kite tucked under one arm.",
+   "speaker": "bunny"
+  },
+  {
+   "text": "Ollie the owl flew beside Pip. Who-whooo! What a day!",
+   "speaker": "owl"
+  },
+  {
+   "text": "The stars came out one by one. Let's count them softly.",
+   "speaker": "owl"
+  },
+  {
+   "text": "One, two, three, four, five.",
+   "count": {
+    "thing": "star",
+    "n": 5,
+    "color": "yellow"
+   }
+  },
+  {
+   "text": "Five sleepy little stars.",
+   "big": {
+    "text": "FIVE",
+    "color": "yellow"
+   }
+  },
+  {
+   "text": "Pip yawned a big, big yawn.",
+   "speaker": "bunny"
+  },
+  {
+   "text": "Ollie, I lost my kite two times today.",
+   "speaker": "bunny"
+  },
+  {
+   "text": "But every time, a friend helped me find it.",
+   "speaker": "bunny"
+  },
+  {
+   "text": "Benny, Ollie, Tilly, Ellie and Milo. My friends!",
+   "speaker": "bunny"
+  },
+  {
+   "text": "That's right, Pip. Friends help each other, and sharing makes fun even bigger.",
+   "speaker": "owl"
+  },
+  {
+   "text": "Pip smiled and curled up in a soft, warm bed.",
+   "cast": [
+    "bunny"
+   ]
+  },
+  {
+   "text": "The red kite rested in the corner, sleepy and still."
+  },
+  {
+   "text": "Outside, the wind whispered very softly. Whoosh, whoosh."
+  },
+  {
+   "text": "Good night, little kite. Good night, little Pip.",
+   "say": "Good night, little kite. Good night, little Pip."
+  },
+  {
+   "text": "Thank you for flying with us today. Bye bye, friend! See you next time!",
+   "speaker": "bunny"
+  }
+ ]
+}
