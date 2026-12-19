@@ -1,5 +1,7 @@
 # Kids growth notes (newest first)
 
+MONETIZATION PROGRESS 2026-12-19: 34/1000 subs, 13.4/4000 watch hours (801 min, last 365 days)
+
 ## 2026-12-19 — stats check (US-slot run, 05:10 LK)
 - Wed collection (16:9, search) 65 views at ~3 days; Saturday LONG flat at 75. Long-form/compilations still carry the channel.
 - Shorts: bedtime US/search 5 (1 like), Tilly bedtime US/search 2, folktale UK/curiosity 2, opposites learning UK/curiosity 1, Monkey & Crocodile folktale US/search 1 at ~48 h, Ellie bedtime South Asia/curiosity 1 at ~12 h. 7 Shorts; no slot/title-style/kind winner yet (bedtime slightly ahead).
