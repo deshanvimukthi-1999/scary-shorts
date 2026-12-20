@@ -1,0 +1,19 @@
+{
+  "title": "Andare and the One-Coin Challenge",
+  "kind": "folktale",
+  "voice": "amy",
+  "lines": [
+    {"text": "Can one tiny coin fill a whole big room?", "scene": "village", "cast": ["king"]},
+    {"text": "The king smiled at funny, clever Andare.", "cast": ["king", "farmer"]},
+    {"text": "Andare, here is one coin. Fill my empty hall by tonight!", "speaker": "king", "big": {"text": "1 COIN", "color": "yellow"}},
+    {"text": "Hmm. One coin buys only a little straw.", "speaker": "farmer"},
+    {"text": "Not many sweets, and not many flowers either.", "speaker": "farmer"},
+    {"text": "At the market, a girl was selling little clay lamps.", "cast": ["farmer", "girl"]},
+    {"text": "One lamp, please!", "speaker": "farmer", "say": "One lamp, please! said Andare, and he gave her the coin."},
+    {"text": "That night, Andare lit the lamp in the king's hall.", "scene": "night", "cast": ["king", "farmer"]},
+    {"text": "Glow, glow! Warm light filled every corner.", "big": {"text": "LIGHT", "color": "yellow"}},
+    {"text": "You did it, Andare!", "speaker": "king", "say": "You did it, Andare! laughed the king."},
+    {"text": "A clever idea can do more than a big bag of coins.", "cast": ["king", "farmer"]},
+    {"text": "Goodbye, friends! Come back soon for another story.", "say": "Goodbye, friends! Come back soon for another story."}
+  ]
+}

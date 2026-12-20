@@ -2,6 +2,11 @@
 
 MONETIZATION PROGRESS 2026-12-19: 34/1000 subs, 13.4/4000 watch hours (801 min, last 365 days)
 
+## 2026-12-20 — stats check (UK-slot run, 23:40 LK)
+- Saturday LONG #2 (Runaway Kite, bedtime, search) 62 views at ~1 day: matches LONG #1 (76) and the Wed collection (66). Long-form is consistently ~60-75 views; Shorts are not.
+- Shorts: Pip bedtime US/search now 10 (2 likes) — best Short; Mahadenamutta folktale UK/curiosity 5; Tilly bedtime US/search 3; opposites UK/curiosity, Monkey&Croc US/search, Ellie South Asia/curiosity 1 each; mango counting US/search 0 at ~42 h. 9 Shorts; bedtime and the US slot slightly ahead, no clear winner yet.
+- Today: folktale #3 (Andare and the One-Coin Challenge, king+farmer+girl, village→night, amy, 52 s, curiosity title) in the UK slot.
+
 ## 2026-12-19 — stats check (US-slot run, 05:10 LK)
 - Wed collection (16:9, search) 65 views at ~3 days; Saturday LONG flat at 75. Long-form/compilations still carry the channel.
 - Shorts: bedtime US/search 5 (1 like), Tilly bedtime US/search 2, folktale UK/curiosity 2, opposites learning UK/curiosity 1, Monkey & Crocodile folktale US/search 1 at ~48 h, Ellie bedtime South Asia/curiosity 1 at ~12 h. 7 Shorts; no slot/title-style/kind winner yet (bedtime slightly ahead).
