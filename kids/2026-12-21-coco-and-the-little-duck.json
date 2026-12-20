@@ -1,0 +1,19 @@
+{
+  "title": "Coco and the Little Duck's Cozy Nest",
+  "kind": "bedtime",
+  "voice": "lessac",
+  "lines": [
+    {"text": "Coco the cat heard a tiny \"brrr\" by the river!", "say": "Coco the cat heard a tiny, brrr, by the river!", "scene": "river", "cast": ["cat"]},
+    {"text": "It was a little duck, all alone and cold.", "cast": ["cat", "duck"]},
+    {"text": "\"The wind blew my nest away,\" said the little duck.", "speaker": "duck"},
+    {"text": "\"Don't worry. We can make a new one!\" said Coco.", "speaker": "cat"},
+    {"text": "Then Pip the bunny hopped over to help.", "cast": ["cat", "duck", "bunny"]},
+    {"text": "\"I will bring soft leaves!\" said Pip.", "speaker": "bunny"},
+    {"text": "Coco brought warm, fluffy grass.", "speaker": "cat"},
+    {"text": "Together they made a round, cozy nest.", "scene": "night"},
+    {"text": "The little duck snuggled in. \"So warm!\" she said.", "speaker": "duck"},
+    {"text": "Look! Three stars came out to say goodnight.", "count": {"thing": "star", "n": 3}},
+    {"text": "\"Thank you for being so kind,\" whispered the duck.", "speaker": "duck"},
+    {"text": "Goodnight, little duck. Goodnight, everyone!", "speaker": "bunny"}
+  ]
+}
