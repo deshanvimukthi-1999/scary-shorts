@@ -19,4 +19,4 @@ Title styles alternate: "search" (keywords first, e.g. "Bedtime Story for Kids |
 | 2026-12-19 | bedtime | LONG Sat 19:00 LK | search | Pip and the Runaway Kite (LONG) | posted https://www.youtube.com/watch?v=nAPNYDqUG7o (via Zapier) |
 | 2026-12-20 | folktale | UK evening (23:50 LK) | curiosity | How Did Andare Fill a Room With One Coin? \| Sri Lankan Folk Tale | posted https://www.youtube.com/watch?v=OefAEHZUSoc (via Zapier) |
 | 2026-12-21 | bedtime | US evening (05:20 LK) | search | Bedtime Story for Kids \| Coco and the Little Duck's Cozy Nest | posted https://www.youtube.com/watch?v=zxWlLii8MDw (via Zapier) |
-| 2026-12-22 | learning | South Asia evening (17:20 LK) | curiosity | What Colour Is Tilly's Balloon? \| Learn Colours with Pip | pending upload |
+| 2026-12-22 | learning | South Asia evening (17:20 LK) | curiosity | What Colour Is Tilly's Balloon? \| Learn Colours with Pip | posted https://www.youtube.com/watch?v=bm_XQTjmphY (via Zapier) |
