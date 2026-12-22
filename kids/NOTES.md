@@ -2,6 +2,11 @@
 
 MONETIZATION PROGRESS 2026-12-19: 34/1000 subs, 13.4/4000 watch hours (801 min, last 365 days)
 
+## 2026-12-22 — stats check (South Asia-slot run, 17:10 LK)
+- Still flat: Pip bedtime US/search 10 (2 likes) best Short; Mahadenamutta 5, Tilly 3; Coco/duck bedtime US/search 1 at ~36 h; opposites, Monkey&Croc, Ellie 1; mango counting and Andare 0 at ~48 h. LONGs 77 / 64, Wed collection 67.
+- 11 Shorts: Shorts get almost no reach in any slot/style; bedtime + US + search marginally ahead (one video). Long-form remains what grows watch hours.
+- Today: learning Short (colours red/blue/yellow/green + count 3 balloons, Tilly+Ollie+Pip, playroom, lessac, 41 s, curiosity title) in the South Asia slot.
+
 ## 2026-12-21 — stats check (US-slot run, 05:10 LK)
 - Flat overnight: Pip bedtime US/search 10 (2 likes) still the best Short; Mahadenamutta 5, Tilly 3; opposites, Monkey&Croc, Ellie 1 each; mango counting 0 at ~48 h; Andare folktale UK/curiosity 0 at ~5 h. LONGs 76 / 62, Wed collection 67.
 - 10 Shorts: US slot + search titles + bedtime still marginally ahead (driven by one video); no clear winner yet.

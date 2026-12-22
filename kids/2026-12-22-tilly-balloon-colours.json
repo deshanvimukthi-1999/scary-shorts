@@ -1,0 +1,19 @@
+{
+  "title": "Tilly's Party Balloons",
+  "kind": "learning",
+  "voice": "lessac",
+  "lines": [
+    {"text": "Pop! Oh no! Tilly's party balloons are all mixed up!", "scene": "playroom", "cast": ["turtle"], "speaker": "turtle"},
+    {"text": "Can you help Tilly find the colours? Let's look!", "speaker": "turtle"},
+    {"text": "This balloon is red. Red!", "big": {"text": "RED", "color": "red"}},
+    {"text": "Here comes Ollie the owl.", "cast": ["turtle", "owl"]},
+    {"text": "I found a blue balloon! Blue!", "speaker": "owl", "big": {"text": "BLUE", "color": "blue"}},
+    {"text": "Then Pip the bunny hops in.", "cast": ["turtle", "owl", "bunny"]},
+    {"text": "Mine is yellow, like the sun! Yellow!", "speaker": "bunny", "big": {"text": "YELLOW", "color": "yellow"}},
+    {"text": "Now let's count the green balloons. One, two, three!", "count": {"thing": "balloon", "n": 3, "color": "green"}},
+    {"text": "Three green balloons! Green!", "big": {"text": "GREEN", "color": "green"}},
+    {"text": "Thank you, friends! Now my party is so bright!", "speaker": "turtle"},
+    {"text": "Red, blue, yellow, green. Can you say them with me?", "big": {"text": "COLOURS", "color": "orange"}},
+    {"text": "Bye bye, friends! See you next time!", "speaker": "turtle"}
+  ]
+}
