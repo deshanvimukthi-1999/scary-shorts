@@ -21,3 +21,4 @@ Title styles alternate: "search" (keywords first, e.g. "Bedtime Story for Kids |
 | 2026-12-21 | bedtime | US evening (05:20 LK) | search | Bedtime Story for Kids \| Coco and the Little Duck's Cozy Nest | posted https://www.youtube.com/watch?v=zxWlLii8MDw (via Zapier) |
 | 2026-12-22 | learning | South Asia evening (17:20 LK) | curiosity | What Colour Is Tilly's Balloon? \| Learn Colours with Pip | posted https://www.youtube.com/watch?v=bm_XQTjmphY (via Zapier) |
 | 2026-12-23 | mixed | COLLECTION Wed 19:00 LK | search | Bedtime Stories for Kids \| 7 Stories: Counting, Colours and Sri Lankan Folk Tales — 2026-12-16, 2026-12-17, 2026-12-18, 2026-12-19, 2026-12-20, 2026-12-21, 2026-12-22 | posted https://www.youtube.com/watch?v=gfs3xWL86MU (via Zapier) |
+| 2026-12-23 | folktale | UK evening (23:50 LK) | search | Sri Lankan Folk Tale for Kids \| The Hare in the Moon | pending upload |

@@ -1,0 +1,88 @@
+{
+  "title": "The Hare in the Moon",
+  "kind": "folktale",
+  "voice": "southern",
+  "lines": [
+    {
+      "text": "Look up at the moon tonight. Can you see a little hare?",
+      "scene": "night",
+      "cast": [
+        "bunny"
+      ]
+    },
+    {
+      "text": "In Sri Lanka, grandmas tell how the hare got there.",
+      "scene": "forest",
+      "cast": [
+        "bunny"
+      ]
+    },
+    {
+      "text": "Long ago, a kind hare lived in the forest with his friend, the monkey.",
+      "cast": [
+        "bunny",
+        "monkey"
+      ]
+    },
+    {
+      "text": "One evening, a tired old man came walking by.",
+      "cast": [
+        "bunny",
+        "monkey",
+        "farmer"
+      ]
+    },
+    {
+      "text": "I am so hungry, said the old man.",
+      "speaker": "farmer"
+    },
+    {
+      "text": "I will bring you sweet mangoes! said the monkey.",
+      "speaker": "monkey",
+      "count": {
+        "thing": "mango",
+        "n": 3
+      }
+    },
+    {
+      "text": "The little hare looked around. He only had grass.",
+      "speaker": "bunny"
+    },
+    {
+      "text": "I have no food to give, said the hare. But I can give my whole heart.",
+      "speaker": "bunny"
+    },
+    {
+      "text": "He shared his soft bed of leaves and sat close beside him.",
+      "speaker": "bunny"
+    },
+    {
+      "text": "The old man smiled. He was really the kind spirit of the moon!",
+      "speaker": "farmer"
+    },
+    {
+      "text": "You gave all you had. Now your picture will shine on the moon!",
+      "scene": "night",
+      "speaker": "farmer"
+    },
+    {
+      "text": "And there the hare is, shining every night.",
+      "cast": [
+        "bunny"
+      ],
+      "big": {
+        "text": "KIND",
+        "color": "yellow"
+      }
+    },
+    {
+      "text": "Sharing with a kind heart is the best gift of all.",
+      "speaker": "bunny"
+    },
+    {
+      "text": "Goodnight, little friends. Look for the hare in the moon! Bye bye!",
+      "say": "Goodnight, little friends. Look for the hare in the moon! Bye-bye!",
+      "speaker": "bunny"
+    }
+  ]
+}

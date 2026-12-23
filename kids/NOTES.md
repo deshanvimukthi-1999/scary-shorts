@@ -1,5 +1,10 @@
 # Kids growth notes (newest first)
 
+## 2026-12-23 — stats check (UK-slot run, 23:40 LK)
+- Flat again: Pip bedtime US/search 10 (2 likes) still the best Short; Mahadenamutta 5, Tilly 3; Coco/duck, colours balloon, opposites, Monkey&Croc, Ellie 1; mango counting and Andare 0. LONGs 77 / 64, collection #1 67, collection #2 0 at ~5 h.
+- 12 Shorts: no slot/style/kind winner (all Shorts 0-10 views); long-form still the only thing getting reach.
+- Today: folktale Short (The Hare in the Moon, hare+monkey+old man, night→forest→night, southern voice, ~55 s, search title) in the UK slot.
+
 - 2026-12-23 (Wed collection run): posted collection #2 (7 stories, 5.5 min). Last collection (3 stories, 12-16) 67 views at ~7 days; last Saturday LONG (Runaway Kite) 64 views at ~4 days.
 
 MONETIZATION PROGRESS 2026-12-19: 34/1000 subs, 13.4/4000 watch hours (801 min, last 365 days)
