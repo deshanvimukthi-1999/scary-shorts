@@ -1,5 +1,10 @@
 # Kids growth notes (newest first)
 
+## 2026-12-24 — stats check (US-slot run, 05:10 LK)
+- Unchanged: Pip bedtime US/search 10 (2 likes) best Short; Mahadenamutta 5, Tilly 3; Coco/duck, colours, opposites, Monkey&Croc, Ellie 1; mango counting, Andare 0; Hare in the Moon UK/search 0 at ~5 h. LONGs 77 / 64, collection #1 67, collection #2 9 at ~1.5 days (slower than #1).
+- 13 Shorts: still no slot/style/kind winner; long-form remains the only reach.
+- Today: bedtime Short (Benny Bear's Missing Sleepy Song, bear+bunny+owl, forest→night, lessac, 53 s, curiosity title) in the US slot.
+
 ## 2026-12-23 — stats check (UK-slot run, 23:40 LK)
 - Flat again: Pip bedtime US/search 10 (2 likes) still the best Short; Mahadenamutta 5, Tilly 3; Coco/duck, colours balloon, opposites, Monkey&Croc, Ellie 1; mango counting and Andare 0. LONGs 77 / 64, collection #1 67, collection #2 0 at ~5 h.
 - 12 Shorts: no slot/style/kind winner (all Shorts 0-10 views); long-form still the only thing getting reach.

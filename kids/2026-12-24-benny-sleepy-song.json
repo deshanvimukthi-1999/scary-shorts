@@ -1,0 +1,20 @@
+{
+  "title": "Benny Bear's Missing Sleepy Song",
+  "kind": "bedtime",
+  "voice": "lessac",
+  "lines": [
+    {"text": "Benny the bear opened his mouth to sing... but no song came out!", "scene": "forest", "cast": ["bear"]},
+    {"text": "\"Oh no! I forgot my sleepy song!\"", "say": "Oh no! I forgot my sleepy song!", "speaker": "bear"},
+    {"text": "Every night, Benny hums his sleepy song. Without it, he can't fall asleep."},
+    {"text": "Then Pip the bunny hopped over.", "cast": ["bear", "bunny"]},
+    {"text": "\"Don't worry, Benny. We'll help you find it!\"", "say": "Don't worry, Benny. We'll help you find it!", "speaker": "bunny"},
+    {"text": "Ollie the owl flew down from a tree.", "cast": ["bear", "bunny", "owl"]},
+    {"text": "\"I remember! It goes hoo, hoo, hmmm.\"", "say": "I remember! It goes hoo, hoo, hmmm.", "speaker": "owl"},
+    {"text": "\"And then it goes la, la, laaa!\" said Pip.", "say": "And then it goes la, la, laaa! said Pip.", "speaker": "bunny"},
+    {"text": "\"Hoo, hoo, la, la... that's it! That's my song!\"", "say": "Hoo, hoo, la, la... that's it! That's my song!", "speaker": "bear"},
+    {"text": "The three friends hummed the song together, under the twinkly stars.", "scene": "night"},
+    {"text": "Benny gave a big, cozy yawn, and closed his eyes."},
+    {"text": "\"Thank you, friends. Good night,\" whispered Benny.", "say": "Thank you, friends. Good night, whispered Benny.", "speaker": "bear"},
+    {"text": "Good night, little one. Sweet dreams. See you tomorrow!"}
+  ]
+}
