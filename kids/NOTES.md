@@ -1,5 +1,7 @@
 # Kids growth notes (newest first)
 
+- 2026-12-23 (Wed collection run): posted collection #2 (7 stories, 5.5 min). Last collection (3 stories, 12-16) 67 views at ~7 days; last Saturday LONG (Runaway Kite) 64 views at ~4 days.
+
 MONETIZATION PROGRESS 2026-12-19: 34/1000 subs, 13.4/4000 watch hours (801 min, last 365 days)
 
 ## 2026-12-22 — stats check (South Asia-slot run, 17:10 LK)
