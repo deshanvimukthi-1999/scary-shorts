@@ -1,0 +1,21 @@
+{
+  "title": "The Monkey and the Talking Rock",
+  "kind": "folktale",
+  "voice": "lessac",
+  "lines": [
+    {"text": "Why would a monkey say hello to a rock?", "scene": "river", "cast": ["monkey"]},
+    {"text": "This Sri Lankan folk tale is about a clever little monkey.", "cast": ["monkey"]},
+    {"text": "Every day, Monkey hopped across the river on a big flat rock to pick sweet mangoes.", "count": {"thing": "mango", "n": 3}},
+    {"text": "One day, Crocodile had a sneaky plan.", "cast": ["monkey", "crocodile"]},
+    {"text": "He lay very, very still on the rock, pretending to be the rock!"},
+    {"text": "Monkey stopped and looked. Hmm. The rock looked bigger today."},
+    {"text": "Hello, Rock! How are you today?", "speaker": "monkey"},
+    {"text": "The rock said nothing at all."},
+    {"text": "That's funny. My rock always says hello back!", "speaker": "monkey"},
+    {"text": "So Crocodile called out, Hello, Monkey!", "speaker": "crocodile"},
+    {"text": "Ha ha! Rocks can't talk! I see you, Crocodile!", "speaker": "monkey"},
+    {"text": "Crocodile laughed. You are too clever for me, little Monkey!", "speaker": "crocodile"},
+    {"text": "So remember: stop, look, and think before you hop.", "big": {"text": "THINK!", "color": "green"}},
+    {"text": "Bye bye, friends! See you next time!", "say": "Bye bye, friends! See you next time!"}
+  ]
+}

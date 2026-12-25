@@ -1,5 +1,10 @@
 # Kids growth notes (newest first)
 
+## 2026-12-26 — stats check (US-slot run, 05:10 LK)
+- Flat: Pip bedtime US/search 10 (2 likes) still best Short; Mahadenamutta 5; Tilly, Hare in the Moon 3; Coco/duck 2; colours, opposites, Monkey&Croc, Ellie 1; mango counting, Andare, animal sounds (~12 h) 0. LONGs 77 / 64, collections 67 / 27.
+- 15 Shorts: still no slot/style/kind winner (search + US marginally ahead on one video). Long-form/collections stay the only reach.
+- Today: folktale Short (The Monkey and the Talking Rock, Jataka-style river tale, monkey+crocodile, river, lessac, 55 s incl. end card, curiosity title) in the US slot.
+
 ## 2026-12-25 — stats check (South Asia-slot run, 17:10 LK)
 - Shorts still flat: Pip bedtime US/search 10 (2 likes) best; Mahadenamutta 5; Tilly 3, Hare in the Moon UK/search 3 at ~41 h; Coco/duck 2; colours, opposites, Monkey&Croc, Ellie 1; mango counting, Andare 0. LONGs 77 / 64, collection #1 67, collection #2 27 at ~2 days.
 - 14 Shorts (incl. Benny, sent for manual upload): no slot, title-style or kind winner (all 0-10 views, differences = noise). By slot: US avg ~3, UK ~2, South Asia ~1; by style: search ~3, curiosity ~1.5 — search + US slightly ahead but too small to call. Recommend (not changed): keep testing; long-form/collections remain the only real reach, so they matter more than the Short slot.
