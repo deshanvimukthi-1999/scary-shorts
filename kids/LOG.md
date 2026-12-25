@@ -23,3 +23,4 @@ Title styles alternate: "search" (keywords first, e.g. "Bedtime Story for Kids |
 | 2026-12-23 | mixed | COLLECTION Wed 19:00 LK | search | Bedtime Stories for Kids \| 7 Stories: Counting, Colours and Sri Lankan Folk Tales — 2026-12-16, 2026-12-17, 2026-12-18, 2026-12-19, 2026-12-20, 2026-12-21, 2026-12-22 | posted https://www.youtube.com/watch?v=gfs3xWL86MU (via Zapier) |
 | 2026-12-23 | folktale | UK evening (23:50 LK) | search | Sri Lankan Folk Tale for Kids \| The Hare in the Moon | posted https://www.youtube.com/watch?v=LWyLvFMocsk (via Zapier) |
 | 2026-12-24 | bedtime | US evening (05:20 LK) | curiosity | Why Can't Benny Bear Sleep? \| Pip's Bedtime Story | sent to user for manual upload (Zapier upload 429 twice) |
+| 2026-12-25 | learning | South Asia evening (17:20 LK) | search | Animal Sounds for Toddlers \| Pip's Animal Sounds Game | pending upload |

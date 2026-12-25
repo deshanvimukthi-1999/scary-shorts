@@ -1,0 +1,18 @@
+{
+  "title": "Pip's Animal Sounds Game",
+  "kind": "learning",
+  "voice": "amy",
+  "lines": [
+    {"text": "Shh! Pip hears a sound in the meadow. Who is it?", "scene": "meadow", "cast": ["bunny"], "speaker": "bunny"},
+    {"text": "Quack, quack! It's a little duck!", "cast": ["bunny", "duck"], "speaker": "duck", "big": {"text": "QUACK", "color": "yellow"}},
+    {"text": "The duck says quack. Can you say quack?", "speaker": "bunny"},
+    {"text": "Meow, meow! Here comes Coco the cat!", "cast": ["bunny", "duck", "cat"], "speaker": "cat", "big": {"text": "MEOW", "color": "orange"}},
+    {"text": "The cat says meow. Meow!", "speaker": "bunny"},
+    {"text": "Hoo, hoo! Ollie the owl flies down from a tree.", "cast": ["bunny", "cat", "owl"], "speaker": "owl", "big": {"text": "HOO HOO", "color": "purple"}},
+    {"text": "And a big friendly lion says a soft little roar!", "cast": ["bunny", "owl", "lion"], "speaker": "lion", "big": {"text": "ROAR", "color": "red"}},
+    {"text": "Let's count all our animal friends. One, two, three, four!", "count": {"thing": "heart", "n": 4, "color": "pink"}},
+    {"text": "Duck says quack. Cat says meow. Owl says hoo. Lion says roar!", "big": {"text": "SOUNDS", "color": "green"}},
+    {"text": "What a happy, noisy meadow!", "speaker": "bunny"},
+    {"text": "Bye bye, friends! Quack, meow, hoo, see you soon!", "speaker": "bunny"}
+  ]
+}
