@@ -26,3 +26,6 @@ Title styles alternate: "search" (keywords first, e.g. "Bedtime Story for Kids |
 | 2026-12-25 | learning | South Asia evening (17:20 LK) | search | Animal Sounds for Toddlers \| Pip's Animal Sounds Game | posted https://www.youtube.com/watch?v=y1Q4K71Orlc (via Zapier) |
 | 2026-12-26 | folktale | US evening (05:20 LK) | curiosity | Why Did the Monkey Say Hello to a Rock? \| Sri Lankan Folk Tale | sent to user for manual upload (Zapier upload 429 twice) |
 | 2026-12-26 | learning | LONG Sat 19:00 LK | search | Pip and Ellie's Big Birthday Surprise (LONG) | posted https://www.youtube.com/watch?v=dSJqpDGHpH8 (via Zapier) |
+| 2026-12-26 | learning | EXTRA Sat night (new short format) | question | How Many Friends Can Fit in Pip's Boat? | pending upload by chat |
+| 2026-12-27 | learning | UK evening (23:50 LK) | question | Which Bed Fits Ellie? Small, Medium or Big? | ready for 2026-12-27, videos/2026-12-27-which-bed-fits-ellie.mp4 |
+| 2026-12-28 | bedtime | US evening (05:20 LK) | promise | Goodnight, Pip! 4 Steps to Bedtime | ready for 2026-12-28, videos/2026-12-28-goodnight-pip-4-steps.mp4 |

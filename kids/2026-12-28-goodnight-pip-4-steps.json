@@ -1,0 +1,68 @@
+{
+ "title": "Goodnight, Pip! 4 Steps to Bedtime",
+ "kind": "bedtime",
+ "voice": "lessac",
+ "lines": [
+  {
+   "text": "Uh oh! Pip is too bouncy for bed!",
+   "scene": "playroom",
+   "cast": [
+    "bunny"
+   ],
+   "action": [
+    {
+     "who": "bunny",
+     "do": "spin"
+    }
+   ]
+  },
+  {
+   "text": "Step one. Splash, splash! Bath time!",
+   "icon": "bubbles",
+   "action": [
+    {
+     "who": "bunny",
+     "do": "jump"
+    }
+   ]
+  },
+  {
+   "text": "Step two. Brush, brush, brush your teeth!",
+   "icon": "toothbrush",
+   "action": [
+    {
+     "who": "bunny",
+     "do": "shake"
+    }
+   ]
+  },
+  {
+   "text": "Step three. Read a cozy little book.",
+   "icon": "book",
+   "cast": [
+    "bunny",
+    "bear"
+   ]
+  },
+  {
+   "text": "Step four. Hop into bed!",
+   "scene": "night",
+   "cast": [
+    "bunny"
+   ],
+   "set": {
+    "name": "bed",
+    "scale": 0.8
+   },
+   "action": [
+    {
+     "who": "bunny",
+     "do": "fall"
+    }
+   ]
+  },
+  {
+   "text": "Goodnight, Pip! Goodnight, you!"
+  }
+ ]
+}

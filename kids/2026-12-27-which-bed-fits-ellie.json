@@ -1,0 +1,107 @@
+{
+ "title": "Which Bed Fits Ellie?",
+ "kind": "learning",
+ "voice": "lessac",
+ "lines": [
+  {
+   "text": "Boing! This bed is too small!",
+   "scene": "night",
+   "cast": [
+    "elephant"
+   ],
+   "set": {
+    "name": "bed",
+    "scale": 0.45
+   },
+   "action": [
+    {
+     "who": "elephant",
+     "do": "fall"
+    }
+   ]
+  },
+  {
+   "text": "Small bed. Big Ellie. Oh no!",
+   "big": {
+    "text": "SMALL",
+    "color": "red"
+   },
+   "action": [
+    {
+     "who": "elephant",
+     "do": "shake"
+    }
+   ]
+  },
+  {
+   "text": "Let's try the medium bed!",
+   "set": {
+    "name": "bed",
+    "scale": 0.68
+   },
+   "big": {
+    "text": "MEDIUM",
+    "color": "orange"
+   },
+   "action": [
+    {
+     "who": "elephant",
+     "do": "jump"
+    }
+   ]
+  },
+  {
+   "text": "Wobble, wobble! Still too small!",
+   "set": {
+    "name": "bed",
+    "scale": 0.68,
+    "wobble": true
+   },
+   "action": [
+    {
+     "who": "elephant",
+     "do": "shake"
+    }
+   ]
+  },
+  {
+   "text": "Look! A great big bed!",
+   "set": {
+    "name": "bed",
+    "scale": 1.0
+   },
+   "big": {
+    "text": "BIG",
+    "color": "green"
+   },
+   "action": [
+    {
+     "who": "elephant",
+     "do": "fall"
+    }
+   ]
+  },
+  {
+   "text": "It fits! There's room for Pip too!",
+   "cast": [
+    "elephant",
+    "bunny"
+   ],
+   "action": [
+    {
+     "who": "bunny",
+     "do": "fall"
+    }
+   ]
+  },
+  {
+   "text": "Night night, Ellie! Night night, Pip!",
+   "action": [
+    {
+     "who": "elephant",
+     "do": "jump"
+    }
+   ]
+  }
+ ]
+}

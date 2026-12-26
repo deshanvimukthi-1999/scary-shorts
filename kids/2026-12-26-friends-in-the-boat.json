@@ -1,0 +1,154 @@
+{
+ "title": "How Many Friends Can Fit in Pip's Boat?",
+ "kind": "learning",
+ "voice": "lessac",
+ "lines": [
+  {
+   "text": "Uh oh! Pip's boat is wobbling!",
+   "scene": "river",
+   "cast": [
+    "bunny"
+   ],
+   "set": {
+    "name": "boat",
+    "wobble": true
+   },
+   "action": [
+    {
+     "who": "bunny",
+     "do": "shake"
+    }
+   ]
+  },
+  {
+   "text": "One! Can more friends fit?",
+   "set": {
+    "name": "boat"
+   },
+   "big": {
+    "text": "1",
+    "color": "red"
+   },
+   "action": [
+    {
+     "who": "bunny",
+     "do": "jump"
+    }
+   ]
+  },
+  {
+   "text": "Two! In hops Coco the cat!",
+   "cast": [
+    "bunny",
+    "cat"
+   ],
+   "big": {
+    "text": "2",
+    "color": "blue"
+   },
+   "action": [
+    {
+     "who": "cat",
+     "do": "fall"
+    }
+   ]
+  },
+  {
+   "text": "Three! Quack, quack, little duck!",
+   "cast": [
+    "bunny",
+    "cat",
+    "duck"
+   ],
+   "big": {
+    "text": "3",
+    "color": "yellow"
+   },
+   "action": [
+    {
+     "who": "duck",
+     "do": "fall"
+    }
+   ]
+  },
+  {
+   "text": "Four! Hello, Tilly the turtle!",
+   "cast": [
+    "bunny",
+    "cat",
+    "duck",
+    "turtle"
+   ],
+   "big": {
+    "text": "4",
+    "color": "green"
+   },
+   "action": [
+    {
+     "who": "turtle",
+     "do": "spin"
+    }
+   ]
+  },
+  {
+   "text": "Oh no! Here comes big Ellie!",
+   "cast": [
+    "bunny",
+    "cat",
+    "duck",
+    "turtle",
+    "elephant"
+   ],
+   "set": {
+    "name": "boat",
+    "wobble": true
+   },
+   "action": [
+    {
+     "who": "elephant",
+     "do": "fall"
+    },
+    {
+     "who": "bunny",
+     "do": "shake"
+    },
+    {
+     "who": "cat",
+     "do": "shake"
+    }
+   ]
+  },
+  {
+   "text": "Five! Everybody fits! Hooray!",
+   "set": {
+    "name": "boat"
+   },
+   "big": {
+    "text": "5",
+    "color": "purple"
+   },
+   "action": [
+    {
+     "who": "bunny",
+     "do": "jump"
+    },
+    {
+     "who": "cat",
+     "do": "jump"
+    },
+    {
+     "who": "duck",
+     "do": "jump"
+    },
+    {
+     "who": "turtle",
+     "do": "jump"
+    },
+    {
+     "who": "elephant",
+     "do": "jump"
+    }
+   ]
+  }
+ ]
+}

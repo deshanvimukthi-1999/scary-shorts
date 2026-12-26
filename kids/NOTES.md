@@ -1,5 +1,10 @@
 # Kids growth notes (newest first)
 
+## 2026-12-26 — new format (from the user's chat; applies to every video)
+- Shorts now follow kids/PLAYBOOK.md: 17-28 s, action in the first second, no title or end card.
+- LONG stories: only half the viewers are left after 11 s and a quarter after 22 s. Start on a visible problem with an "action", no "Chapter one", no greeting; put "action" on at least every second line and change the scene or cast every 3-5 lines.
+- COLLECTIONS: new Shorts are short, so use 8 stories and add older ones until the video is at least 5 minutes; put the liveliest story first.
+
 MONETIZATION PROGRESS 2026-12-26: 33/1000 subs, 14.0/4000 watch hours (842 min, last 365 days)
 
 - 2026-12-26 (Sat LONG run): posted LONG #3, learning (Pip and Ellie's Big Birthday Surprise, 6.2 min, 128 lines, count flowers/balloons + colours I Spy, lessac, search title, category 27); added to long + learning playlists. Channel 262 total views.

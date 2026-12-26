@@ -27,7 +27,13 @@ Story JSON:
             "color": optional colour name} — objects pop in one by one with the number.
 - "big": {"text": "RED", "color": "red"} — a huge coloured word in the middle.
 - "say": what the voice reads when it differs from the caption.
-Shorts: 9-14 lines, 35-55 s. Long ("format": "long"): 45-75 lines, 3-6 min, scene change every 4-8 lines. The last line should be a warm goodbye; a 3 s end card is added.
+- "action": {"who": "elephant", "do": "jump"} — a big cartoon move with a boing at the start of the line.
+           do: jump shake spin fall grow. Give a list for several characters. Use one on MOST lines.
+- "set": {"name": "boat"|"bed", "scale": 0.4-1.2, "wobble": true} — the cast (up to 5) rides in / stands on it.
+           Carries over until changed; "set": null removes it.
+- "icon": "toothbrush"|"bubbles"|"book" — a big moving object above the cast.
+Shorts have no title card and no end card, start moving on frame 1 and cut closer/wider on every line.
+Shorts: 6-9 very short lines, 17-28 s. Long ("format": "long"): 45-75 lines, 3-6 min, scene change every 4-8 lines. The last line should be a warm goodbye; a 3 s end card is added.
 Motion is automatic: characters sway and blink, the speaker hops and lip-syncs to the voice, new cast members
 walk in from the side, the camera slowly pushes in on each scene, fireflies/butterflies/bubbles float, and the
 title, big words and counted objects pop in. A 1-minute Short takes ~2 min to render, a 5-minute long ~12 min.
@@ -730,12 +736,75 @@ def ease_back(x):
     return 1 + (c + 1) * (x - 1) ** 3 + c * (x - 1) ** 2
 
 
-def draw_cast(im, names, tt, speaker=None, speaking=False, base=None, mouth=False, enter=(), since=0.0):
+def act(do, u, s):
+    """Offsets (dx, lift, angle, scale) of a cartoon move, u seconds after it starts."""
+    if do == "jump" and u < 0.9:
+        return 0, abs(math.sin(math.pi * u / 0.45)) * s * 0.42, 0, 1
+    if do == "shake" and u < 1.1:
+        return math.sin(u * 42) * s * 0.07, 0, math.sin(u * 30) * 7, 1
+    if do == "spin" and u < 0.8:
+        return 0, math.sin(math.pi * u / 0.8) * s * 0.35, 360 * ease_out(u / 0.8), 1
+    if do == "fall" and u < 0.9:
+        f = 1 - (u / 0.4) ** 2 if u < 0.4 else abs(math.sin(math.pi * (u - 0.4) / 0.25)) * 0.12
+        return 0, max(0, f) * H * 0.55, 0, 1
+    if do == "grow" and u < 0.6:
+        return 0, 0, 0, 0.35 + 0.65 * ease_back(u / 0.6)
+    return 0, 0, 0, 1
+
+
+def set_piece(name, w):
+    """(back, front, seat height, inner width) images of a boat or bed, w pixels wide."""
+    w = int(w); h = int(w * 0.62)
+    back, front = (Image.new("RGBA", (w, h), (0, 0, 0, 0)) for _ in range(2))
+    b, f = ImageDraw.Draw(back), ImageDraw.Draw(front)
+    if name == "boat":
+        f.polygon([(8, h * .55), (w - 8, h * .55), (w * .84, h - 8), (w * .16, h - 8)], fill=(225, 80, 70), outline=INK, width=8)
+        f.rounded_rectangle([4, h * .5, w - 4, h * .63], radius=16, fill=(255, 210, 90), outline=INK, width=8)
+        return back, front, h * .36, .8
+    b.rounded_rectangle([6, h * .02, w * .1, h - 6], radius=18, fill=(170, 110, 65), outline=INK, width=8)
+    f.rounded_rectangle([w * .04, h * .62, w * .96, h * .9], radius=26, fill=(110, 170, 245), outline=INK, width=8)
+    f.rounded_rectangle([w * .07, h * .52, w * .3, h * .68], radius=22, fill=(255, 255, 255), outline=INK, width=8)
+    f.rounded_rectangle([w * .9, h * .42, w - 6, h - 6], radius=18, fill=(170, 110, 65), outline=INK, width=8)
+    return back, front, h * .36, .7
+
+
+def icon(im, name, tt):
+    r_ = int(min(W, H) * 0.2)
+    o = Image.new("RGBA", (r_ * 2, r_ * 2), (0, 0, 0, 0)); d = ImageDraw.Draw(o)
+    if name == "toothbrush":
+        d.rounded_rectangle([r_ * .1, r_ * .95, r_ * 1.9, r_ * 1.2], radius=20, fill=(70, 190, 230), outline=INK, width=8)
+        d.rounded_rectangle([r_ * .15, r_ * .6, r_ * .75, r_ * .98], radius=10, fill=(255, 255, 255), outline=INK, width=8)
+    elif name == "book":
+        for x0, x1, c in ((.15, 1, (250, 120, 110)), (1, 1.85, (255, 160, 90))):
+            d.polygon([(r_ * x0, r_ * .5), (r_ * x1, r_ * .65), (r_ * x1, r_ * 1.55), (r_ * x0, r_ * 1.4)] if x0 < 1 else
+                      [(r_ * x0, r_ * .65), (r_ * x1, r_ * .5), (r_ * x1, r_ * 1.4), (r_ * x0, r_ * 1.55)], fill=c, outline=INK, width=8)
+    else:
+        for i in range(6):
+            q = r_ * (.18 + .05 * (i % 3)); x = r_ * (.4 + .24 * i); y = r_ * (1 + .55 * math.sin(tt * 2.5 + i * 1.9))
+            d.ellipse([x - q, y - q, x + q, y + q], fill=(200, 235, 255, 210), outline=INK, width=6)
+    o = o.rotate(math.sin(tt * 9) * (14 if name == "toothbrush" else 5), resample=Image.BICUBIC)
+    im.paste(o, (int(W / 2 - r_), int(H * 0.22 - r_)), o)
+
+
+def draw_cast(im, names, tt, speaker=None, speaking=False, base=None, mouth=False, enter=(), since=0.0, actions=None, stage=None):
     """Characters stand on the ground, sway, blink; the speaker hops and moves its mouth with the voice;
     names in `enter` walk/hop in from the nearest side during the first 0.6 s after `since`."""
     xs = {1: [0.5], 2: [0.3, 0.7], 3: [0.2, 0.5, 0.8]}.get(len(names), [])
     if base is None:
-        base = (470 if len(names) < 3 else 360) if H > W else (440 if len(names) < 3 else 380)
+        base = (600 if len(names) < 3 else 400) if H > W else (500 if len(names) < 3 else 410)
+    actions = actions or {}
+    seat, tilt = 0, 0
+    if stage:
+        sw = W * (0.95 if H > W else 0.6) * stage.get("scale", 1.0)
+        back, front, seat, inner = set_piece(stage.get("name", "boat"), sw)
+        tilt = math.sin(tt * 6) * 9 if stage.get("wobble") else math.sin(tt * 1.6) * (1.2 if stage.get("name") == "boat" else 0)
+        n = max(1, len(names))
+        xs = [0.5 + ((k + 0.5) / n - 0.5) * inner * sw / W for k in range(n)]
+        base = min(base, 520 if n == 1 else (430 if n < 3 else 1350 / n * (W / 1080 if H > W else 1.2)))
+        def put(o):
+            o = o.rotate(tilt, resample=Image.BICUBIC)
+            im.paste(o, (int(W / 2 - o.width / 2), int(GROUND + 40 - o.height)), o)
+        put(back)
     for k, (nm, xf) in enumerate(zip(names, xs)):
         if nm not in CAST:
             continue
@@ -752,9 +821,26 @@ def draw_cast(im, names, tt, speaker=None, speaking=False, base=None, mouth=Fals
             side = -1 if xf <= 0.5 else 1
             x += side * (1 - e) * (W * 0.5 + sp.width)
             lift += abs(math.sin((tt - since) * 16)) * s * 0.08 * (1 - e)
+        dx = 0
+        if nm in actions:
+            dx, up, turn, sc = act(actions[nm], tt - since, s)
+            lift += up
+            if sc != 1:
+                sp = sp.resize((max(2, int(sp.width * sc)), max(2, int(sp.height * sc))))
+            if turn:
+                sp = sp.rotate(turn, resample=Image.BICUBIC)
+        x += dx
+        lift += seat + (math.sin(math.radians(tilt)) * (W / 2 - x) * -1 if stage else 0)
         if abs(ang) > 0.3:
             sp = sp.rotate(ang, resample=Image.BICUBIC, expand=True, center=(sp.width / 2, sp.height))
         im.paste(sp, (int(x - sp.width / 2), int(GROUND - sp.height + s * 0.06 - lift)), sp)
+    if stage:
+        put(front)
+        if stage.get("name", "boat") == "boat":  # water in front of the hull
+            for k, c in enumerate(((95, 185, 240), (60, 150, 225))):
+                y0 = GROUND - 45 + k * 55
+                pts = [(x, y0 + 14 * math.sin(x / 90 + tt * (3 - k) + k * 2)) for x in range(0, W + 40, 40)]
+                ImageDraw.Draw(im).polygon(pts + [(W, H), (0, H)], fill=c)
 
 
 def thumbnail(story, path):
@@ -786,20 +872,29 @@ def main(story_path, out_path, thumb=None, endcard_on=True, fmt=None):
     seed = sum(map(ord, story.get("title", story_path)))
     work = tempfile.mkdtemp()
 
-    items, scene, cast = [], "meadow", []
+    short = fmt == "short"
+    endcard_on = endcard_on and not short
+    items, scene, cast, stage = [], "meadow", [], None
     for ln in story["lines"]:
         if isinstance(ln, str):
             ln = {"text": ln}
         scene = ln.get("scene", scene)
-        cast = ln.get("cast", cast)[:3]
+        stage = ln.get("set", stage)
+        cast = ln.get("cast", cast)[:5 if stage else 3]
+        a = ln.get("action") or []
+        a = {q["who"]: q["do"] for q in (a if isinstance(a, list) else [a])}
+        if not a and not items and cast:
+            a = {cast[0]: "jump"}
         items.append({"text": ln["text"], "say": ln.get("say", ln["text"]), "scene": scene, "cast": list(cast),
-                      "speaker": ln.get("speaker"), "count": ln.get("count"), "big": ln.get("big")})
+                      "speaker": ln.get("speaker"), "count": ln.get("count"), "big": ln.get("big"),
+                      "set": stage, "action": a, "icon": ln.get("icon")})
 
-    t, pcm = 0.3, bytearray(b"\x00\x00" * int(RATE * 0.3))
+    lead = 0.08 if short else 0.3
+    t, pcm = lead, bytearray(b"\x00\x00" * int(RATE * lead))
     for i, it in enumerate(items):
         wav = os.path.join(work, f"n{i:03d}.wav")
         it["speech"] = tts(it["say"], voice, wav, work, pace)
-        it["gap"] = 0.45 if kind != "bedtime" else 0.6
+        it["gap"] = (0.22 if kind != "bedtime" else 0.32) if short else (0.45 if kind != "bedtime" else 0.6)
         if it["count"]:
             it["gap"] += 0.4
         it["start"] = t
@@ -808,7 +903,7 @@ def main(story_path, out_path, thumb=None, endcard_on=True, fmt=None):
         pcm += b"\x00\x00" * int(RATE * it["gap"])
         t += it["speech"] + it["gap"]
     story_end = t
-    tail = END_SECONDS if endcard_on else 0.8
+    tail = END_SECONDS if endcard_on else (0.35 if short else 0.8)
     total = t + tail
     pcm += b"\x00\x00" * int(RATE * tail)
     voice_arr = np.frombuffer(bytes(pcm), dtype="<i2").astype(np.float64) / 32767
@@ -842,6 +937,12 @@ def main(story_path, out_path, thumb=None, endcard_on=True, fmt=None):
         m = np.frombuffer(wf.readframes(wf.getnframes()), dtype="<i2").astype(np.float64) / 32767
     n = min(len(voice_arr), len(m))
     mixw = voice_arr[:n] + m[:n] + pop_sound(n, pops)
+    for it in items:
+        if it["action"]:
+            i0, bt = int(it["start"] * RATE), np.arange(int(RATE * 0.35)) / RATE
+            bo = np.sin(2 * np.pi * (170 * bt + 9 * np.sin(2 * np.pi * 9 * bt) + 260 * bt ** 2)) * np.exp(-bt * 9) * 0.3
+            j0 = min(n, i0 + len(bo))
+            mixw[i0:j0] += bo[:max(0, j0 - i0)]
     mixw = np.clip(mixw, -0.98, 0.98)
     audio = os.path.join(work, "mix.wav")
     with wave.open(audio, "w") as wf:
@@ -877,17 +978,24 @@ def main(story_path, out_path, thumb=None, endcard_on=True, fmt=None):
         im = scenes[it["scene"]].frame(tt)
         fi_env = env[min(fi, len(env) - 1)]
         draw_cast(im, it["cast"], tt, it["speaker"], tt < it["start"] + it["speech"],
-                  mouth=fi_env > mouth_th, enter=it["enter"], since=it["start"])
+                  mouth=fi_env > mouth_th, enter=it["enter"], since=it["start"] if idx else 0.0, actions=it["action"], stage=it["set"])
+        if it["icon"]:
+            icon(im, it["icon"], tt)
         # slow camera push-in across each scene
         span = max(1.0, scene_end[it["scene_start"]] - it["scene_start"])
         z = 1.0 + 0.07 * min(1, max(0, (tt - it["scene_start"]) / span))
+        if short:  # cut closer / wider on every line, with a quick punch-in on the first
+            z = (1.0, 1.14)[idx % 2] + 0.05 * min(1, (tt - it["start"]) / max(0.5, it["speech"]))
+            if idx == 0:
+                z += 0.22 * (1 - ease_out(tt / 0.5))
         cw, ch = W / z, H / z
         px = max(0.0, min(W - cw, (W - cw) / 2 + math.sin(it["scene_start"]) * (W - cw) / 2 * 0.8))
         py = max(0.0, (H - ch) * 0.6)
         im = im.resize((W, H), Image.BILINEAR, box=(px, py, px + cw, py + ch))
         d = ImageDraw.Draw(im)
-        label_pill(im, label, lcol)
-        if idx == 0 and title_lines and not it["count"]:
+        if not short:
+            label_pill(im, label, lcol)
+        if idx == 0 and not short and title_lines and not it["count"]:
             a = ease_back(tt / 0.45)
             tf = font("LuckiestGuy-Regular.woff", max(10, int(104 * a))) if a < 0.999 else title_font
             for i, ln in enumerate(title_lines):
@@ -921,7 +1029,7 @@ def main(story_path, out_path, thumb=None, endcard_on=True, fmt=None):
             bcol = COLORS.get(it["big"].get("color", ""), (255, 215, 60))
             e = ease_back((tt - it["start"]) / 0.4)
             bf = font("LuckiestGuy-Regular.woff", max(10, int(260 * e))) if e < 0.999 else big_font
-            outlined(d, (W / 2, H * 0.33 + math.sin(tt * 4) * 10), it["big"]["text"].upper(), bf, bcol, 14)
+            outlined(d, (W / 2, H * (0.17 if short else 0.33) + math.sin(tt * 4) * 10), it["big"]["text"].upper(), bf, bcol, 14)
         prog = min(1, max(0, (tt - it["start"]) / max(0.1, it["speech"])))
         caption(im, it["text"], prog)
         if prev_scene is not None and it["scene"] != prev_scene:
