@@ -1,5 +1,9 @@
 # Kids growth notes (newest first)
 
+MONETIZATION PROGRESS 2026-12-26: 33/1000 subs, 14.0/4000 watch hours (842 min, last 365 days)
+
+- 2026-12-26 (Sat LONG run): posted LONG #3, learning (Pip and Ellie's Big Birthday Surprise, 6.2 min, 128 lines, count flowers/balloons + colours I Spy, lessac, search title, category 27); added to long + learning playlists. Channel 262 total views.
+
 ## 2026-12-26 — stats check (US-slot run, 05:10 LK)
 - Flat: Pip bedtime US/search 10 (2 likes) still best Short; Mahadenamutta 5; Tilly, Hare in the Moon 3; Coco/duck 2; colours, opposites, Monkey&Croc, Ellie 1; mango counting, Andare, animal sounds (~12 h) 0. LONGs 77 / 64, collections 67 / 27.
 - 15 Shorts: still no slot/style/kind winner (search + US marginally ahead on one video). Long-form/collections stay the only reach.
