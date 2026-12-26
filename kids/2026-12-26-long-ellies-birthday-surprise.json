@@ -1,0 +1,603 @@
+{
+ "title": "Pip and Ellie's Big Birthday Surprise",
+ "format": "long",
+ "kind": "learning",
+ "voice": "lessac",
+ "lines": [
+  {
+   "text": "Shh! Can you keep a secret?",
+   "scene": "meadow",
+   "cast": [
+    "bunny"
+   ],
+   "speaker": "bunny"
+  },
+  {
+   "text": "Tomorrow is a very special day."
+  },
+  {
+   "text": "It is Ellie the elephant's birthday!",
+   "big": {
+    "text": "BIRTHDAY!",
+    "color": "pink"
+   }
+  },
+  {
+   "text": "Pip the bunny had a big idea."
+  },
+  {
+   "text": "Let's make Ellie a surprise party!",
+   "speaker": "bunny"
+  },
+  {
+   "text": "But Pip could not do it all alone."
+  },
+  {
+   "text": "So Pip said the happy words."
+  },
+  {
+   "text": "Hop, hop, hooray! We can do it today!",
+   "speaker": "bunny"
+  },
+  {
+   "text": "Can you say it too? Hop, hop, hooray!",
+   "say": "Can you say it too? Hop, hop, hooray! We can do it today!"
+  },
+  {
+   "text": "First, Pip needed flowers.",
+   "scene": "meadow",
+   "cast": [
+    "bunny"
+   ]
+  },
+  {
+   "text": "Then Coco the cat came skipping by.",
+   "cast": [
+    "bunny",
+    "cat"
+   ]
+  },
+  {
+   "text": "Hello Pip! What are you doing?",
+   "speaker": "cat"
+  },
+  {
+   "text": "Shh! I'm making a surprise for Ellie!",
+   "speaker": "bunny"
+  },
+  {
+   "text": "Ooh, I love surprises! I will help!",
+   "speaker": "cat"
+  },
+  {
+   "text": "They picked the prettiest flowers in the meadow."
+  },
+  {
+   "text": "Let's count them together!",
+   "count": {
+    "thing": "flower",
+    "n": 5
+   }
+  },
+  {
+   "text": "One, two, three, four, five flowers!",
+   "say": "One. Two. Three. Four. Five flowers!"
+  },
+  {
+   "text": "Coco sniffed a flower. Ah... ah... achoo!",
+   "speaker": "cat"
+  },
+  {
+   "text": "The petals went flying everywhere! Oops!"
+  },
+  {
+   "text": "Pip giggled. Coco giggled too."
+  },
+  {
+   "text": "Hop, hop, hooray! We can do it today!",
+   "cast": [
+    "bunny",
+    "cat"
+   ],
+   "speaker": "bunny"
+  },
+  {
+   "text": "Next, the friends needed balloons.",
+   "scene": "playroom",
+   "cast": [
+    "bunny",
+    "cat"
+   ]
+  },
+  {
+   "text": "Ollie the owl lived near the playroom."
+  },
+  {
+   "text": "Hoo! Hoo! Did someone say balloons?",
+   "cast": [
+    "bunny",
+    "cat",
+    "owl"
+   ],
+   "speaker": "owl"
+  },
+  {
+   "text": "I have lots of balloons! Let's blow them up!",
+   "speaker": "owl"
+  },
+  {
+   "text": "Ollie puffed and puffed."
+  },
+  {
+   "text": "Here is a red balloon!",
+   "big": {
+    "text": "RED",
+    "color": "red"
+   }
+  },
+  {
+   "text": "Can you spot the colour? It is red!"
+  },
+  {
+   "text": "Here is a blue balloon!",
+   "big": {
+    "text": "BLUE",
+    "color": "blue"
+   }
+  },
+  {
+   "text": "And here is a yellow balloon!",
+   "big": {
+    "text": "YELLOW",
+    "color": "yellow"
+   }
+  },
+  {
+   "text": "How many balloons are there now? Let's count!",
+   "count": {
+    "thing": "balloon",
+    "n": 3
+   }
+  },
+  {
+   "text": "One, two, three balloons!",
+   "say": "One. Two. Three balloons!"
+  },
+  {
+   "text": "Then Ollie puffed one more time, a little too hard."
+  },
+  {
+   "text": "Pffft! The balloon zoomed around the room!"
+  },
+  {
+   "text": "Wheee! Everyone laughed and laughed."
+  },
+  {
+   "text": "Hop, hop, hooray! We can do it today!",
+   "speaker": "owl"
+  },
+  {
+   "text": "Now the party needed yummy food.",
+   "scene": "village",
+   "cast": [
+    "bunny",
+    "cat"
+   ]
+  },
+  {
+   "text": "Ellie's favourite fruit is sweet mango."
+  },
+  {
+   "text": "Pip and Coco went to the village."
+  },
+  {
+   "text": "There they met the kind farmer.",
+   "cast": [
+    "bunny",
+    "cat",
+    "farmer"
+   ]
+  },
+  {
+   "text": "Good morning, little friends!",
+   "speaker": "farmer"
+  },
+  {
+   "text": "Please may we have some mangoes for Ellie's party?",
+   "speaker": "bunny"
+  },
+  {
+   "text": "Of course! Sharing makes my heart happy.",
+   "speaker": "farmer"
+  },
+  {
+   "text": "He gave them a big basket of mangoes."
+  },
+  {
+   "text": "Sweet yellow mangoes, all for the party!"
+  },
+  {
+   "text": "Then along came Benny the bear.",
+   "cast": [
+    "bunny",
+    "cat",
+    "bear"
+   ]
+  },
+  {
+   "text": "Mmm! Mangoes! Are they for me?",
+   "speaker": "bear"
+  },
+  {
+   "text": "No Benny, they are for Ellie's surprise!",
+   "speaker": "bunny"
+  },
+  {
+   "text": "Oh! Then I will carry the basket!",
+   "speaker": "bear"
+  },
+  {
+   "text": "Benny carried the basket very carefully."
+  },
+  {
+   "text": "Well, he only sniffed the mangoes a teeny bit.",
+   "speaker": "bear"
+  },
+  {
+   "text": "Hop, hop, hooray! We can do it today!",
+   "speaker": "bear"
+  },
+  {
+   "text": "The friends walked down to the river.",
+   "scene": "river",
+   "cast": [
+    "bunny",
+    "bear"
+   ]
+  },
+  {
+   "text": "They needed one more thing."
+  },
+  {
+   "text": "A happy birthday song!"
+  },
+  {
+   "text": "Down by the water sat Tilly the turtle.",
+   "cast": [
+    "bunny",
+    "bear",
+    "turtle"
+   ]
+  },
+  {
+   "text": "Hello Tilly! Will you help us?",
+   "speaker": "bunny"
+  },
+  {
+   "text": "I am very slow, Pip.",
+   "speaker": "turtle"
+  },
+  {
+   "text": "I cannot carry flowers or balloons.",
+   "speaker": "turtle"
+  },
+  {
+   "text": "But I know how to sing!",
+   "speaker": "turtle"
+  },
+  {
+   "text": "Tilly sang a gentle little song.",
+   "speaker": "turtle"
+  },
+  {
+   "text": "La la la, happy day, la la la, hip hooray!",
+   "speaker": "turtle"
+  },
+  {
+   "text": "Daisy the duck swam over to listen.",
+   "cast": [
+    "bunny",
+    "turtle",
+    "duck"
+   ]
+  },
+  {
+   "text": "Quack! I can sing too!",
+   "speaker": "duck"
+  },
+  {
+   "text": "Quack, quack, la la la! What a lovely song!",
+   "speaker": "duck"
+  },
+  {
+   "text": "Everyone has something special to give, said Pip.",
+   "speaker": "bunny"
+  },
+  {
+   "text": "Hop, hop, hooray! We can do it today!",
+   "speaker": "bunny"
+  },
+  {
+   "text": "Uh oh! Who is that coming through the forest?",
+   "scene": "forest",
+   "cast": [
+    "bunny",
+    "cat"
+   ]
+  },
+  {
+   "text": "Stomp, stomp, stomp. It was Ellie!",
+   "cast": [
+    "bunny",
+    "cat",
+    "elephant"
+   ]
+  },
+  {
+   "text": "Oh no! She must not see the surprise!",
+   "speaker": "cat"
+  },
+  {
+   "text": "Hello Pip! Hello Coco! What are you two doing?",
+   "speaker": "elephant"
+  },
+  {
+   "text": "Um... we are... playing a game!",
+   "speaker": "bunny"
+  },
+  {
+   "text": "A game? I love games! Can I play?",
+   "speaker": "elephant"
+  },
+  {
+   "text": "Yes! It is called... I Spy!",
+   "speaker": "bunny"
+  },
+  {
+   "text": "I spy something big and green.",
+   "speaker": "bunny"
+  },
+  {
+   "text": "Can you spot it too? It is a tree!",
+   "big": {
+    "text": "GREEN",
+    "color": "green"
+   }
+  },
+  {
+   "text": "Ellie laughed. Now my turn!",
+   "speaker": "elephant"
+  },
+  {
+   "text": "I spy something small and purple.",
+   "speaker": "elephant"
+  },
+  {
+   "text": "It is a tiny flower! Can you see it?",
+   "big": {
+    "text": "PURPLE",
+    "color": "purple"
+   }
+  },
+  {
+   "text": "Coco looked behind her. A balloon string was poking out of her bag!",
+   "speaker": "cat"
+  },
+  {
+   "text": "Coco quickly sat on the bag. Squeak!",
+   "speaker": "cat"
+  },
+  {
+   "text": "What was that noise? asked Ellie.",
+   "speaker": "elephant"
+  },
+  {
+   "text": "Oh, nothing! said Coco, with a very big smile.",
+   "speaker": "cat"
+  },
+  {
+   "text": "Ellie, can you go for a long walk to the waterfall?",
+   "speaker": "bunny"
+  },
+  {
+   "text": "Then come to the beach when the sun goes down.",
+   "speaker": "bunny"
+  },
+  {
+   "text": "Why? asked Ellie. Pip just winked.",
+   "speaker": "elephant"
+  },
+  {
+   "text": "Okay! See you later, friends!",
+   "speaker": "elephant"
+  },
+  {
+   "text": "Stomp, stomp, stomp. Off went Ellie.",
+   "cast": [
+    "bunny",
+    "cat"
+   ]
+  },
+  {
+   "text": "Phew! That was close!",
+   "speaker": "cat"
+  },
+  {
+   "text": "Pip and Coco did a happy little dance."
+  },
+  {
+   "text": "Hop to the left. Hop to the right. Spin around!"
+  },
+  {
+   "text": "Can you do the happy dance too? Hop, hop, spin!"
+  },
+  {
+   "text": "Hop, hop, hooray! We can do it today!",
+   "speaker": "bunny"
+  },
+  {
+   "text": "Then it was time to get ready.",
+   "scene": "beach",
+   "cast": [
+    "bunny",
+    "cat",
+    "owl"
+   ]
+  },
+  {
+   "text": "The friends went to the soft sandy beach."
+  },
+  {
+   "text": "Coco put the flowers in a circle.",
+   "speaker": "cat"
+  },
+  {
+   "text": "Ollie tied the balloons to a stick.",
+   "speaker": "owl"
+  },
+  {
+   "text": "Benny put out the mangoes.",
+   "cast": [
+    "bunny",
+    "bear",
+    "turtle"
+   ]
+  },
+  {
+   "text": "Tilly practised her song, slow and sweet.",
+   "speaker": "turtle"
+  },
+  {
+   "text": "Everything looked beautiful!"
+  },
+  {
+   "text": "Now, everybody hide!",
+   "speaker": "bunny"
+  },
+  {
+   "text": "Pip hid behind a rock. Benny hid behind a tree."
+  },
+  {
+   "text": "But Benny's big round ears were sticking out!"
+  },
+  {
+   "text": "Shh! Here she comes!",
+   "speaker": "bunny"
+  },
+  {
+   "text": "Stomp, stomp, stomp. Ellie came walking by.",
+   "scene": "beach",
+   "cast": [
+    "bunny",
+    "elephant",
+    "bear"
+   ]
+  },
+  {
+   "text": "Everyone jumped out. SURPRISE!",
+   "big": {
+    "text": "SURPRISE!",
+    "color": "orange"
+   }
+  },
+  {
+   "text": "Happy birthday, Ellie!",
+   "speaker": "bunny"
+  },
+  {
+   "text": "Ellie's eyes went big and round.",
+   "speaker": "elephant"
+  },
+  {
+   "text": "Oh my! Is all of this for me?",
+   "speaker": "elephant"
+  },
+  {
+   "text": "Yes! We all helped!",
+   "speaker": "bear"
+  },
+  {
+   "text": "Tilly and Daisy sang the birthday song.",
+   "cast": [
+    "elephant",
+    "turtle",
+    "duck"
+   ],
+   "speaker": "turtle"
+  },
+  {
+   "text": "La la la, happy day, la la la, hip hooray!",
+   "speaker": "duck"
+  },
+  {
+   "text": "Ellie lifted her trunk and trumpeted with joy.",
+   "speaker": "elephant"
+  },
+  {
+   "text": "Toot toot! Thank you, my friends!",
+   "speaker": "elephant"
+  },
+  {
+   "text": "Then everyone shared the sweet mangoes.",
+   "cast": [
+    "bunny",
+    "elephant",
+    "bear"
+   ]
+  },
+  {
+   "text": "Benny got the very last one. Yum!",
+   "speaker": "bear"
+  },
+  {
+   "text": "When the stars came out, the party was over.",
+   "scene": "night",
+   "cast": [
+    "bunny",
+    "elephant"
+   ]
+  },
+  {
+   "text": "Ellie gave Pip a big, gentle hug."
+  },
+  {
+   "text": "This was my best birthday ever, said Ellie.",
+   "speaker": "elephant"
+  },
+  {
+   "text": "Pip smiled a big, sleepy smile.",
+   "speaker": "bunny"
+  },
+  {
+   "text": "Coco gave flowers. Ollie gave balloons."
+  },
+  {
+   "text": "Benny carried the mangoes. Tilly and Daisy sang."
+  },
+  {
+   "text": "Everyone helped in their own special way."
+  },
+  {
+   "text": "And that made the biggest, happiest surprise of all.",
+   "big": {
+    "text": "TEAMWORK",
+    "color": "green"
+   }
+  },
+  {
+   "text": "One more time, all together!"
+  },
+  {
+   "text": "Hop, hop, hooray! We can do it today!",
+   "speaker": "bunny"
+  },
+  {
+   "text": "Thank you for helping Pip today, little friend.",
+   "speaker": "bunny"
+  },
+  {
+   "text": "Goodbye for now, and see you next time on Pip's Story Time!",
+   "speaker": "bunny"
+  }
+ ]
+}

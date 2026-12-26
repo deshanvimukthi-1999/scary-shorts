@@ -25,3 +25,4 @@ Title styles alternate: "search" (keywords first, e.g. "Bedtime Story for Kids |
 | 2026-12-24 | bedtime | US evening (05:20 LK) | curiosity | Why Can't Benny Bear Sleep? \| Pip's Bedtime Story | sent to user for manual upload (Zapier upload 429 twice) |
 | 2026-12-25 | learning | South Asia evening (17:20 LK) | search | Animal Sounds for Toddlers \| Pip's Animal Sounds Game | posted https://www.youtube.com/watch?v=y1Q4K71Orlc (via Zapier) |
 | 2026-12-26 | folktale | US evening (05:20 LK) | curiosity | Why Did the Monkey Say Hello to a Rock? \| Sri Lankan Folk Tale | sent to user for manual upload (Zapier upload 429 twice) |
+| 2026-12-26 | learning | LONG Sat 19:00 LK | search | Pip and Ellie's Big Birthday Surprise (LONG) | pending upload |
