@@ -1,5 +1,9 @@
 # Kids growth notes (newest first)
 
+## 2026-12-27 — stats check (UK-slot run, 23:45 LK)
+- Zapier upload returned 429 twice again (3rd day: 12-24, 12-26, 12-27); "Which Bed Fits Ellie?" stays ready for the 12-28 run, Goodnight Pip moved to 12-29. Last 14 days traffic: RELATED_VIDEO 147, YT_CHANNEL 19, other 8, subscriber 6, other page 4, search 2, playlist 2, SHORTS 1 (first SHORTS view seen). New-format Shorts so far: 1 (Boat, 1 view at ~1 day) — too early to compare with old format (avg ~3 views).
+- Views: LONGs 77 / 64 / 40 (Birthday, ~1.5 days), collections 67 / 31; Pip star Short 11 (2 likes) still best Short; Mahadenamutta 5; Coco 4; Tilly, Hare 3; animal sounds 0.
+
 ## 2026-12-26 — new format (from the user's chat; applies to every video)
 - Shorts now follow kids/PLAYBOOK.md: 17-28 s, action in the first second, no title or end card.
 - LONG stories: only half the viewers are left after 11 s and a quarter after 22 s. Start on a visible problem with an "action", no "Chapter one", no greeting; put "action" on at least every second line and change the scene or cast every 3-5 lines.
