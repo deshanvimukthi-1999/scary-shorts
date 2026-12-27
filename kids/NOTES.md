@@ -1,5 +1,9 @@
 # Kids growth notes (newest first)
 
+## 2026-12-28 — stats check (US-slot run, 05:10 LK)
+- Zapier upload 429 twice again (4th day in a row with failures: 12-24, 12-26, 12-27, 12-28). "Which Bed Fits Ellie?" failed on two days → sent to user for manual upload; Goodnight Pip stays ready for 12-29. Zapier uploads look broken (quota/rate limit), not a one-off.
+- Last 14 days traffic: RELATED_VIDEO 147, YT_CHANNEL 15, other 8, other page 4, subscriber 3, search 2, playlist 2, SHORTS 1. New-format Shorts: 1 posted (Boat, 1 view at ~1.5 days) — still too early; old-format Shorts avg ~3. Best: LONG Rainbow Hunt 77; best Short Pip star 11 (2 likes).
+
 ## 2026-12-27 — stats check (UK-slot run, 23:45 LK)
 - Zapier upload returned 429 twice again (3rd day: 12-24, 12-26, 12-27); "Which Bed Fits Ellie?" stays ready for the 12-28 run, Goodnight Pip moved to 12-29. Last 14 days traffic: RELATED_VIDEO 147, YT_CHANNEL 19, other 8, subscriber 6, other page 4, search 2, playlist 2, SHORTS 1 (first SHORTS view seen). New-format Shorts so far: 1 (Boat, 1 view at ~1 day) — too early to compare with old format (avg ~3 views).
 - Views: LONGs 77 / 64 / 40 (Birthday, ~1.5 days), collections 67 / 31; Pip star Short 11 (2 likes) still best Short; Mahadenamutta 5; Coco 4; Tilly, Hare 3; animal sounds 0.
