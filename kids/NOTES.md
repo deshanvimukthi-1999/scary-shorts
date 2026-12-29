@@ -1,5 +1,9 @@
 # Kids growth notes (newest first)
 
+## 2026-12-29 — stats check (South Asia-slot run, 17:10 LK)
+- Zapier upload worked first try today (after 429s on 12-24/26/27/28): posted "Goodnight, Pip! 4 Steps to Bedtime" (new format #2, 20 s). Last 14 days traffic: RELATED_VIDEO 187, YT_CHANNEL 14, other 9, other page 8, search 4, subscriber 3, SHORTS 2. New-format Shorts: Boat 1 view at ~3 days vs old-format avg ~3 — still no Shorts-feed pickup (2 of 8 new-format Shorts posted).
+- Views: LONGs 77 / 64 / 40, collections 67 / 31; best Short still Pip star 11 (2 likes); Mahadenamutta 5, Coco 4.
+
 ## 2026-12-28 — stats check (US-slot run, 05:10 LK)
 - Zapier upload 429 twice again (4th day in a row with failures: 12-24, 12-26, 12-27, 12-28). "Which Bed Fits Ellie?" failed on two days → sent to user for manual upload; Goodnight Pip stays ready for 12-29. Zapier uploads look broken (quota/rate limit), not a one-off.
 - Last 14 days traffic: RELATED_VIDEO 147, YT_CHANNEL 15, other 8, other page 4, subscriber 3, search 2, playlist 2, SHORTS 1. New-format Shorts: 1 posted (Boat, 1 view at ~1.5 days) — still too early; old-format Shorts avg ~3. Best: LONG Rainbow Hunt 77; best Short Pip star 11 (2 likes).
