@@ -1,5 +1,9 @@
 # Kids growth notes (newest first)
 
+## 2026-12-30 — stats check (UK-slot run, 23:4x LK)
+- Zapier upload worked first try again: posted "Who Is Hiding? Hide and Seek with Pip" (new format #3, learning, 19 s, question title). Last 14 days traffic: RELATED_VIDEO 186, YT_CHANNEL 14, other 9, other page 8, search 5, subscriber 3, SHORTS 2 — still no Shorts-feed pickup (3 of 8 new-format Shorts posted).
+- New format vs old: Goodnight Pip 7 views at ~1.3 days (better than old-format avg ~3), Boat 1 at ~4 days. Collection #3 already 59 views on day 1 (best collection start); best Short still Pip star 11 (2 likes); best overall LONG Rainbow Hunt 77.
+
 - 2026-12-30 (Wed collection run): posted collection #3 (8 stories, 5.4 min; 3 of them were the manual-upload Shorts plus Pip star to reach 5 min). Last collection (#2, 12-23) 31 views at ~7 days; last Saturday LONG (Birthday Surprise, 12-26) 40 views at ~4 days.
 
 ## 2026-12-29 — stats check (South Asia-slot run, 17:10 LK)
