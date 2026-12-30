@@ -1,0 +1,14 @@
+{
+ "title": "Who Is Hiding? Hide and Seek with Pip",
+ "kind": "learning",
+ "voice": "lessac",
+ "lines": [
+  {"text": "Oh no! Where did everyone go?", "scene": "meadow", "cast": ["bunny"], "action": [{"who": "bunny", "do": "spin"}]},
+  {"text": "Pip counts. One, two, three!", "count": {"thing": "star", "n": 3}, "action": [{"who": "bunny", "do": "jump"}]},
+  {"text": "Peek-a-boo! It's Coco the cat!", "scene": "forest", "cast": ["bunny", "cat"], "speaker": "cat", "action": [{"who": "cat", "do": "jump"}]},
+  {"text": "Peek-a-boo! It's Benny the bear!", "cast": ["bunny", "cat", "bear"], "speaker": "bear", "action": [{"who": "bear", "do": "grow"}]},
+  {"text": "Who is still hiding? Look up!", "cast": ["bunny"], "big": {"text": "?", "color": "purple"}, "action": [{"who": "bunny", "do": "shake"}]},
+  {"text": "Hoo hoo! It's Ollie the owl!", "cast": ["bunny", "owl"], "speaker": "owl", "action": [{"who": "owl", "do": "spin"}]},
+  {"text": "Found you all! Let's play again!", "scene": "meadow", "cast": ["bunny", "cat", "bear"], "count": {"thing": "heart", "n": 3}, "action": [{"who": "bunny", "do": "jump"}, {"who": "cat", "do": "jump"}, {"who": "bear", "do": "jump"}]}
+ ]
+}
