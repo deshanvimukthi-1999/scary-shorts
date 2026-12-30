@@ -1,5 +1,7 @@
 # Kids growth notes (newest first)
 
+- 2026-12-30 (Wed collection run): posted collection #3 (8 stories, 5.4 min; 3 of them were the manual-upload Shorts plus Pip star to reach 5 min). Last collection (#2, 12-23) 31 views at ~7 days; last Saturday LONG (Birthday Surprise, 12-26) 40 views at ~4 days.
+
 ## 2026-12-29 — stats check (South Asia-slot run, 17:10 LK)
 - Zapier upload worked first try today (after 429s on 12-24/26/27/28): posted "Goodnight, Pip! 4 Steps to Bedtime" (new format #2, 20 s). Last 14 days traffic: RELATED_VIDEO 187, YT_CHANNEL 14, other 9, other page 8, search 4, subscriber 3, SHORTS 2. New-format Shorts: Boat 1 view at ~3 days vs old-format avg ~3 — still no Shorts-feed pickup (2 of 8 new-format Shorts posted).
 - Views: LONGs 77 / 64 / 40, collections 67 / 31; best Short still Pip star 11 (2 likes); Mahadenamutta 5, Coco 4.
