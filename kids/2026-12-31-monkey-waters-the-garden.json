@@ -1,0 +1,15 @@
+{
+ "title": "Why Did Monkey Pull Up the Flowers?",
+ "kind": "folktale",
+ "voice": "lessac",
+ "lines": [
+  {"text": "Oh no! The king's flowers are thirsty!", "scene": "meadow", "cast": ["king", "monkey"], "speaker": "king", "action": [{"who": "king", "do": "shake"}]},
+  {"text": "Monkey helps! Splash, splash, splash!", "cast": ["monkey"], "speaker": "monkey", "icon": "bubbles", "action": [{"who": "monkey", "do": "jump"}]},
+  {"text": "How much water? Pull one up!", "count": {"thing": "flower", "n": 1}, "action": [{"who": "monkey", "do": "spin"}]},
+  {"text": "One, two, three flowers pulled up!", "count": {"thing": "flower", "n": 3}, "action": [{"who": "monkey", "do": "fall"}]},
+  {"text": "Will they grow like that?", "cast": ["monkey", "farmer"], "big": {"text": "?", "color": "purple"}, "action": [{"who": "monkey", "do": "shake"}]},
+  {"text": "No, Monkey! Roots stay in the ground.", "speaker": "farmer", "action": [{"who": "farmer", "do": "jump"}]},
+  {"text": "Plant them back. Just pour water!", "scene": "village", "icon": "bubbles", "action": [{"who": "monkey", "do": "spin"}]},
+  {"text": "Pop, pop! Five happy flowers!", "scene": "meadow", "cast": ["king", "monkey", "farmer"], "count": {"thing": "flower", "n": 5}, "action": [{"who": "king", "do": "jump"}, {"who": "monkey", "do": "jump"}, {"who": "farmer", "do": "jump"}]}
+ ]
+}
