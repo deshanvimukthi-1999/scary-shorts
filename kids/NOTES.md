@@ -1,5 +1,9 @@
 # Kids growth notes (newest first)
 
+## 2026-12-31 — stats check (US-slot run, 05:1x LK)
+- Zapier upload worked first try (3rd day running): posted "Why Did Monkey Pull Up the Flowers?" (new format #4, folktale/Jataka garden tale, 22.5 s, question title), added to folktale playlist. Last 14 days traffic: RELATED_VIDEO 131, YT_CHANNEL 12, other 8, other page 6, search 5, subscriber 3, SHORTS 2 — still no Shorts-feed pickup (4 of 8 new-format Shorts posted).
+- New format vs old: Goodnight Pip 7 at ~2 days, Boat 1 at ~4.5 days, Who Is Hiding 0 at ~5 h (old-format avg ~3). Collection #3 now 73 views at ~1.5 days (best collection ever); best overall LONG Rainbow Hunt 77; best Short Pip star 11 (2 likes).
+
 ## 2026-12-30 — stats check (UK-slot run, 23:4x LK)
 - Zapier upload worked first try again: posted "Who Is Hiding? Hide and Seek with Pip" (new format #3, learning, 19 s, question title). Last 14 days traffic: RELATED_VIDEO 186, YT_CHANNEL 14, other 9, other page 8, search 5, subscriber 3, SHORTS 2 — still no Shorts-feed pickup (3 of 8 new-format Shorts posted).
 - New format vs old: Goodnight Pip 7 views at ~1.3 days (better than old-format avg ~3), Boat 1 at ~4 days. Collection #3 already 59 views on day 1 (best collection start); best Short still Pip star 11 (2 likes); best overall LONG Rainbow Hunt 77.
