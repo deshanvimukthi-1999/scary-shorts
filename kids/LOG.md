@@ -34,4 +34,4 @@ Title styles alternate: "search" (keywords first, e.g. "Bedtime Story for Kids |
 | 2026-12-31 | folktale | US evening (05:20 LK) | question | Why Did Monkey Pull Up the Flowers? 🌸 | posted https://www.youtube.com/watch?v=By2qrlsl-Ak (via Zapier) |
 | 2027-01-01 | bedtime | South Asia evening (17:20 LK) | question | Who Will Yawn Next? 🥱 Sleepy Friends | posted https://www.youtube.com/watch?v=mbwynSSC_ww (via Zapier) |
 | 2027-01-01 | mixed | MONTHLY 18:45 LK | search | Bedtime Stories for Kids \| 30 Minutes of Calm Animated Stories with Pip — 2026-12-19, 2026-12-16, 2026-12-30, 2026-12-23, 2026-12-26, 2026-12-12 | posted https://www.youtube.com/watch?v=Q_o8ABu80C8 (via Zapier) |
-| 2027-01-02 | learning | US evening (05:20 LK) | question | What Colour Comes Next? 🎈 Balloon Pattern | ready for 2027-01-02 |
+| 2027-01-02 | learning | US evening (05:20 LK) | question | What Colour Comes Next? 🎈 Balloon Pattern | posted https://www.youtube.com/watch?v=u6-3xCNwgWA (via Zapier) |

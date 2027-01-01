@@ -1,5 +1,9 @@
 # Kids growth notes (newest first)
 
+## 2027-01-02 — stats check (US-slot run, 05:1x LK)
+- Zapier upload worked first try (5th day running): posted "What Colour Comes Next? Balloon Pattern" (new format #6, learning red/blue pattern, 21.2 s, question title), added to learning playlist. Last 14 days traffic: RELATED_VIDEO 197, search 15, YT_CHANNEL 12, other 9, other page 8, SHORTS 2 — still no Shorts-feed pickup (6 of 8 new-format Shorts posted).
+- New format vs old: Goodnight Pip 8 at ~4 days (only new-format Short above old avg ~3), Boat 1, Monkey flowers 1, Who Is Hiding 0, Yawn 0 at ~12 h. MONTHLY 30-min compilation 136 views in ~1 day = new best video ever; collection #3 74, LONG Rainbow Hunt 77; best Short Pip star 11 (2 likes). Long calm compilations are clearly the channel's reach.
+
 ## 2027-01-01 — stats check (South Asia-slot run, 17:1x LK)
 - Zapier upload worked first try (4th day running): posted "Who Will Yawn Next? Sleepy Friends" (new format #5, bedtime contagious-yawn count 1-2-3, 24.7 s, question title), added to bedtime playlist. Last 14 days traffic: RELATED_VIDEO 131, YT_CHANNEL 12, search 11, other 7, other page 6, SHORTS 2, subscriber 2 — still no Shorts-feed pickup (5 of 8 new-format Shorts posted).
 - New format vs old: Goodnight Pip 8 at ~3 days (beats old-format avg ~3), Boat 1, Monkey flowers 1 at ~12 h, Who Is Hiding 0 at ~1.7 days. Collection #3 74, best overall LONG Rainbow Hunt 77; best Short Pip star 11 (2 likes).
