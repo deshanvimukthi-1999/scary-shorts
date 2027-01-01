@@ -1,0 +1,15 @@
+{
+ "title": "Who Will Yawn Next? Sleepy Friends",
+ "kind": "bedtime",
+ "voice": "lessac",
+ "lines": [
+  {"text": "Yaaawn! Uh oh, Pip fell over!", "say": "Yaaawn! Uh oh! Pip fell over!", "scene": "night", "cast": ["bunny"], "action": [{"who": "bunny", "do": "fall"}]},
+  {"text": "Coco the cat yawns too. One!", "cast": ["bunny", "cat"], "speaker": "cat", "count": {"thing": "star", "n": 1}, "action": [{"who": "cat", "do": "spin"}]},
+  {"text": "Benny the bear yawns. Two!", "cast": ["bunny", "cat", "bear"], "speaker": "bear", "count": {"thing": "star", "n": 2}, "action": [{"who": "bear", "do": "grow"}]},
+  {"text": "Ellie the elephant yawns. Three!", "cast": ["cat", "bear", "elephant"], "speaker": "elephant", "count": {"thing": "star", "n": 3}, "action": [{"who": "elephant", "do": "shake"}]},
+  {"text": "But Ollie the owl is wide awake!", "cast": ["owl"], "speaker": "owl", "big": {"text": "?", "color": "purple"}, "action": [{"who": "owl", "do": "jump"}]},
+  {"text": "Will Ollie yawn too? Look, look!", "cast": ["bunny", "owl"], "speaker": "owl", "action": [{"who": "owl", "do": "shake"}]},
+  {"text": "Yaaawn! Everybody hop into bed!", "scene": "night", "cast": ["bunny", "cat", "bear", "elephant", "owl"], "set": {"name": "bed", "scale": 1.0}, "action": [{"who": "bunny", "do": "jump"}, {"who": "owl", "do": "jump"}]},
+  {"text": "Goodnight, friends! Goodnight, you!", "big": {"text": "ZZZ", "color": "blue"}}
+ ]
+}
