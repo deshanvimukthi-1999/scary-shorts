@@ -1,0 +1,14 @@
+{
+ "title": "What Colour Comes Next? Pip's Balloon Pattern",
+ "kind": "learning",
+ "voice": "lessac",
+ "lines": [
+  {"text": "Pop! Oh no, the balloons fly away!", "say": "Pop! Oh no! The balloons fly away!", "scene": "meadow", "cast": ["bunny"], "speaker": "bunny", "action": [{"who": "bunny", "do": "fall"}]},
+  {"text": "Red balloon! Catch it, Coco!", "cast": ["bunny", "cat"], "speaker": "cat", "count": {"thing": "balloon", "n": 1, "color": "red"}, "action": [{"who": "cat", "do": "jump"}]},
+  {"text": "Blue balloon! Catch it, Benny!", "cast": ["cat", "bear"], "speaker": "bear", "count": {"thing": "balloon", "n": 1, "color": "blue"}, "action": [{"who": "bear", "do": "spin"}]},
+  {"text": "Red again! Catch it, Ellie!", "cast": ["bear", "elephant"], "speaker": "elephant", "count": {"thing": "balloon", "n": 1, "color": "red"}, "action": [{"who": "elephant", "do": "grow"}]},
+  {"text": "Red, blue, red... what comes next?", "cast": ["owl"], "speaker": "owl", "big": {"text": "?", "color": "purple"}, "action": [{"who": "owl", "do": "shake"}]},
+  {"text": "Blue! Ollie the owl catches it!", "cast": ["bunny", "owl"], "speaker": "owl", "big": {"text": "BLUE", "color": "blue"}, "action": [{"who": "owl", "do": "jump"}]},
+  {"text": "Red, blue, red, blue! Hooray!", "cast": ["bunny", "cat", "bear", "elephant", "owl"], "count": {"thing": "balloon", "n": 4}, "action": [{"who": "bunny", "do": "jump"}, {"who": "cat", "do": "jump"}, {"who": "owl", "do": "spin"}]}
+ ]
+}
