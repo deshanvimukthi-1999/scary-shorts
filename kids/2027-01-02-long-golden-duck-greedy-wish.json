@@ -1,0 +1,957 @@
+{
+ "title": "The Golden Duck and the Greedy Wish",
+ "format": "long",
+ "kind": "folktale",
+ "voice": "lessac",
+ "lines": [
+  {
+   "text": "Drip! Drop! Plop! Why is it raining inside the little house?",
+   "scene": "village",
+   "cast": [
+    "farmer"
+   ],
+   "action": {
+    "who": "farmer",
+    "do": "shake"
+   }
+  },
+  {
+   "text": "The roof had a big hole, right over the bed!",
+   "action": {
+    "who": "farmer",
+    "do": "jump"
+   }
+  },
+  {
+   "text": "Oh no! My little house is so wet!",
+   "speaker": "farmer"
+  },
+  {
+   "text": "This is Amma, a kind farmer in a tiny Sri Lankan village."
+  },
+  {
+   "text": "Then her girl, Mala, came running in.",
+   "cast": [
+    "farmer",
+    "girl"
+   ],
+   "action": {
+    "who": "girl",
+    "do": "jump"
+   }
+  },
+  {
+   "text": "Amma! My bowl is empty again!",
+   "speaker": "girl"
+  },
+  {
+   "text": "And her little boy, Sunil, ran in too.",
+   "cast": [
+    "farmer",
+    "girl",
+    "boy"
+   ],
+   "action": {
+    "who": "boy",
+    "do": "jump"
+   }
+  },
+  {
+   "text": "My tummy says rumble, rumble!",
+   "speaker": "boy",
+   "action": {
+    "who": "boy",
+    "do": "shake"
+   }
+  },
+  {
+   "text": "Amma hugged them both.",
+   "action": [
+    {
+     "who": "farmer",
+     "do": "grow"
+    },
+    {
+     "who": "girl",
+     "do": "grow"
+    }
+   ]
+  },
+  {
+   "text": "We have very little, but we have each other.",
+   "speaker": "farmer"
+  },
+  {
+   "text": "The next morning, Amma went to the river to wash clothes.",
+   "scene": "river",
+   "cast": [
+    "farmer"
+   ],
+   "action": {
+    "who": "farmer",
+    "do": "jump"
+   }
+  },
+  {
+   "text": "Splash, splash! Then something sparkled on the water.",
+   "action": {
+    "who": "farmer",
+    "do": "spin"
+   }
+  },
+  {
+   "text": "It was a duck. But not an ordinary duck!",
+   "cast": [
+    "farmer",
+    "duck"
+   ],
+   "action": {
+    "who": "duck",
+    "do": "grow"
+   }
+  },
+  {
+   "text": "Her feathers shone like the morning sun.",
+   "big": {
+    "text": "GOLDEN!",
+    "color": "yellow"
+   }
+  },
+  {
+   "text": "Hello! My name is Goldie.",
+   "speaker": "duck",
+   "action": {
+    "who": "duck",
+    "do": "jump"
+   }
+  },
+  {
+   "text": "I see your little house has a hole in the roof.",
+   "speaker": "duck"
+  },
+  {
+   "text": "I would like to help you.",
+   "speaker": "duck"
+  },
+  {
+   "text": "Goldie shook her wings. Shake, shake, shake!",
+   "action": {
+    "who": "duck",
+    "do": "shake"
+   }
+  },
+  {
+   "text": "And one golden feather floated down.",
+   "action": {
+    "who": "farmer",
+    "do": "jump"
+   }
+  },
+  {
+   "text": "Take this feather to the market.",
+   "speaker": "duck"
+  },
+  {
+   "text": "I will give you one feather every week.",
+   "speaker": "duck"
+  },
+  {
+   "text": "And Goldie said her happy words."
+  },
+  {
+   "text": "One feather, one smile, one happy day!",
+   "speaker": "duck",
+   "action": {
+    "who": "duck",
+    "do": "spin"
+   }
+  },
+  {
+   "text": "Can you say it with Goldie? One feather, one smile, one happy day!",
+   "say": "Can you say it with Goldie? One feather, one smile, one happy day!"
+  },
+  {
+   "text": "Thank you, Goldie! Thank you!",
+   "speaker": "farmer",
+   "action": {
+    "who": "farmer",
+    "do": "grow"
+   }
+  },
+  {
+   "text": "Amma hurried to the busy village market.",
+   "scene": "village",
+   "cast": [
+    "farmer"
+   ],
+   "action": {
+    "who": "farmer",
+    "do": "jump"
+   }
+  },
+  {
+   "text": "Benny the bear sold fruit at his stall.",
+   "cast": [
+    "farmer",
+    "bear"
+   ],
+   "action": {
+    "who": "bear",
+    "do": "jump"
+   }
+  },
+  {
+   "text": "What can I get for one golden feather?",
+   "speaker": "farmer"
+  },
+  {
+   "text": "Oh my! A feather like that buys lots of coconuts!",
+   "speaker": "bear",
+   "action": {
+    "who": "bear",
+    "do": "spin"
+   }
+  },
+  {
+   "text": "Let's count the coconuts with Amma!"
+  },
+  {
+   "text": "One, two, three, four, five!",
+   "count": {
+    "thing": "coconut",
+    "n": 5
+   },
+   "say": "One. Two. Three. Four. Five!"
+  },
+  {
+   "text": "Five big coconuts for the family!"
+  },
+  {
+   "text": "Then Ellie the elephant came by with a cart of roof leaves.",
+   "cast": [
+    "farmer",
+    "bear",
+    "elephant"
+   ],
+   "action": {
+    "who": "elephant",
+    "do": "grow"
+   }
+  },
+  {
+   "text": "I can help you fix your roof!",
+   "speaker": "elephant",
+   "action": {
+    "who": "elephant",
+    "do": "jump"
+   }
+  },
+  {
+   "text": "Amma gave Benny and Ellie a coconut each.",
+   "action": [
+    {
+     "who": "bear",
+     "do": "jump"
+    },
+    {
+     "who": "elephant",
+     "do": "jump"
+    }
+   ]
+  },
+  {
+   "text": "Sharing makes my heart feel big and warm.",
+   "speaker": "farmer"
+  },
+  {
+   "text": "Back home, Ellie lifted the leaves with her long trunk.",
+   "cast": [
+    "farmer",
+    "elephant",
+    "girl"
+   ],
+   "action": {
+    "who": "elephant",
+    "do": "grow"
+   }
+  },
+  {
+   "text": "Up, up, up went the leaves!",
+   "action": {
+    "who": "elephant",
+    "do": "jump"
+   }
+  },
+  {
+   "text": "Mala helped tie them tight.",
+   "speaker": "girl",
+   "action": {
+    "who": "girl",
+    "do": "spin"
+   }
+  },
+  {
+   "text": "No more drip drop plop!",
+   "cast": [
+    "farmer",
+    "girl",
+    "boy"
+   ],
+   "action": [
+    {
+     "who": "girl",
+     "do": "jump"
+    },
+    {
+     "who": "boy",
+     "do": "jump"
+    }
+   ]
+  },
+  {
+   "text": "Sunil drank fresh coconut water.",
+   "speaker": "boy",
+   "action": {
+    "who": "boy",
+    "do": "spin"
+   }
+  },
+  {
+   "text": "Slurp! Yummy!",
+   "speaker": "boy",
+   "say": "Sluuurp! Yummy!"
+  },
+  {
+   "text": "That night, everyone sang Goldie's song.",
+   "scene": "night",
+   "cast": [
+    "farmer",
+    "girl",
+    "boy"
+   ]
+  },
+  {
+   "text": "One feather, one smile, one happy day!",
+   "say": "One feather, one smile, one happy day!",
+   "action": [
+    {
+     "who": "girl",
+     "do": "jump"
+    },
+    {
+     "who": "boy",
+     "do": "jump"
+    }
+   ]
+  },
+  {
+   "text": "And they fell asleep in a dry, cosy bed."
+  },
+  {
+   "text": "Every week, Goldie came back to the river.",
+   "scene": "river",
+   "cast": [
+    "farmer",
+    "duck"
+   ],
+   "action": {
+    "who": "duck",
+    "do": "jump"
+   }
+  },
+  {
+   "text": "And every week, one golden feather floated down.",
+   "action": {
+    "who": "duck",
+    "do": "shake"
+   }
+  },
+  {
+   "text": "One feather, one smile, one happy day!",
+   "speaker": "duck",
+   "action": {
+    "who": "duck",
+    "do": "spin"
+   }
+  },
+  {
+   "text": "Amma bought rice, and cloth, and a little red ball for Sunil.",
+   "scene": "village",
+   "cast": [
+    "farmer",
+    "boy"
+   ],
+   "action": {
+    "who": "boy",
+    "do": "jump"
+   }
+  },
+  {
+   "text": "Can you spot the colour of the ball?",
+   "count": {
+    "thing": "ball",
+    "n": 1,
+    "color": "red"
+   }
+  },
+  {
+   "text": "Red! It is a red ball!",
+   "big": {
+    "text": "RED",
+    "color": "red"
+   }
+  },
+  {
+   "text": "Bounce, bounce! Thank you, Amma!",
+   "speaker": "boy",
+   "action": {
+    "who": "boy",
+    "do": "jump"
+   }
+  },
+  {
+   "text": "And Mala got a new blue ribbon.",
+   "cast": [
+    "farmer",
+    "boy",
+    "girl"
+   ],
+   "action": {
+    "who": "girl",
+    "do": "spin"
+   }
+  },
+  {
+   "text": "What colour is my ribbon?",
+   "speaker": "girl"
+  },
+  {
+   "text": "Blue! A lovely blue ribbon!",
+   "big": {
+    "text": "BLUE",
+    "color": "blue"
+   }
+  },
+  {
+   "text": "The family was happy. Their house was happy. Their tummies were happy.",
+   "action": [
+    {
+     "who": "farmer",
+     "do": "grow"
+    },
+    {
+     "who": "girl",
+     "do": "jump"
+    },
+    {
+     "who": "boy",
+     "do": "jump"
+    }
+   ]
+  },
+  {
+   "text": "But one day, Amma had a new thought.",
+   "scene": "village",
+   "cast": [
+    "farmer"
+   ],
+   "action": {
+    "who": "farmer",
+    "do": "shake"
+   }
+  },
+  {
+   "text": "Hmm. One feather a week is nice.",
+   "speaker": "farmer"
+  },
+  {
+   "text": "But what if I had ALL of Goldie's feathers today?",
+   "speaker": "farmer",
+   "action": {
+    "who": "farmer",
+    "do": "grow"
+   }
+  },
+  {
+   "text": "I could buy a big house and a hundred coconuts!",
+   "speaker": "farmer",
+   "action": {
+    "who": "farmer",
+    "do": "spin"
+   }
+  },
+  {
+   "text": "Mala frowned.",
+   "cast": [
+    "farmer",
+    "girl"
+   ],
+   "action": {
+    "who": "girl",
+    "do": "shake"
+   }
+  },
+  {
+   "text": "But Amma, Goldie already gives us so much.",
+   "speaker": "girl"
+  },
+  {
+   "text": "Sunil shook his head too.",
+   "cast": [
+    "farmer",
+    "girl",
+    "boy"
+   ],
+   "action": {
+    "who": "boy",
+    "do": "shake"
+   }
+  },
+  {
+   "text": "That is not the Goldie way, Amma.",
+   "speaker": "boy"
+  },
+  {
+   "text": "But Amma did not listen. She hurried to the river.",
+   "action": {
+    "who": "farmer",
+    "do": "jump"
+   }
+  },
+  {
+   "text": "Goldie swam up, smiling as always.",
+   "scene": "river",
+   "cast": [
+    "farmer",
+    "duck"
+   ],
+   "action": {
+    "who": "duck",
+    "do": "jump"
+   }
+  },
+  {
+   "text": "Good morning, Amma! Here is your feather.",
+   "speaker": "duck"
+  },
+  {
+   "text": "Amma reached out. Grab, grab, grab!",
+   "action": {
+    "who": "farmer",
+    "do": "jump"
+   }
+  },
+  {
+   "text": "Give me all your feathers, right now!",
+   "speaker": "farmer"
+  },
+  {
+   "text": "Goldie flapped up high, surprised. Flap, flap, flap!",
+   "action": {
+    "who": "duck",
+    "do": "spin"
+   }
+  },
+  {
+   "text": "Three feathers fluttered into Amma's hands.",
+   "action": {
+    "who": "farmer",
+    "do": "spin"
+   }
+  },
+  {
+   "text": "But look! What colour are they now?"
+  },
+  {
+   "text": "White! Plain, ordinary white!",
+   "big": {
+    "text": "WHITE",
+    "color": "white"
+   }
+  },
+  {
+   "text": "Oh no! Where did the gold go?",
+   "speaker": "farmer",
+   "action": {
+    "who": "farmer",
+    "do": "fall"
+   }
+  },
+  {
+   "text": "Goldie landed softly on the water.",
+   "action": {
+    "who": "duck",
+    "do": "shake"
+   }
+  },
+  {
+   "text": "My golden feathers are a gift, Amma.",
+   "speaker": "duck"
+  },
+  {
+   "text": "A gift only shines when it is given, not grabbed.",
+   "speaker": "duck"
+  },
+  {
+   "text": "Then Goldie flew away over the trees.",
+   "cast": [
+    "farmer"
+   ],
+   "action": {
+    "who": "farmer",
+    "do": "fall"
+   }
+  },
+  {
+   "text": "Amma walked home very slowly.",
+   "scene": "village",
+   "cast": [
+    "farmer",
+    "girl",
+    "boy"
+   ],
+   "action": {
+    "who": "farmer",
+    "do": "shake"
+   }
+  },
+  {
+   "text": "I was greedy. I wanted too much, too fast.",
+   "speaker": "farmer"
+  },
+  {
+   "text": "Mala gave Amma a big hug.",
+   "action": [
+    {
+     "who": "girl",
+     "do": "grow"
+    },
+    {
+     "who": "farmer",
+     "do": "grow"
+    }
+   ]
+  },
+  {
+   "text": "It's okay, Amma. We all make mistakes.",
+   "speaker": "girl"
+  },
+  {
+   "text": "Sunil had an idea.",
+   "action": {
+    "who": "boy",
+    "do": "jump"
+   }
+  },
+  {
+   "text": "Let's plant a garden! Then we can grow our own food!",
+   "speaker": "boy",
+   "action": {
+    "who": "boy",
+    "do": "spin"
+   }
+  },
+  {
+   "text": "What a wonderful idea!",
+   "speaker": "farmer",
+   "action": {
+    "who": "farmer",
+    "do": "jump"
+   }
+  },
+  {
+   "text": "So the family went out to the green meadow.",
+   "scene": "meadow",
+   "cast": [
+    "farmer",
+    "girl",
+    "boy"
+   ],
+   "action": [
+    {
+     "who": "girl",
+     "do": "jump"
+    },
+    {
+     "who": "boy",
+     "do": "jump"
+    }
+   ]
+  },
+  {
+   "text": "Dig, dig, dig went Amma.",
+   "speaker": "farmer",
+   "action": {
+    "who": "farmer",
+    "do": "shake"
+   }
+  },
+  {
+   "text": "Pat, pat, pat went Mala.",
+   "speaker": "girl",
+   "action": {
+    "who": "girl",
+    "do": "shake"
+   }
+  },
+  {
+   "text": "Splash, splash, splash went Sunil with the water.",
+   "speaker": "boy",
+   "action": {
+    "who": "boy",
+    "do": "jump"
+   }
+  },
+  {
+   "text": "Benny and Ellie came to help too!",
+   "cast": [
+    "farmer",
+    "bear",
+    "elephant"
+   ],
+   "action": [
+    {
+     "who": "bear",
+     "do": "jump"
+    },
+    {
+     "who": "elephant",
+     "do": "jump"
+    }
+   ]
+  },
+  {
+   "text": "Many hands make light work!",
+   "speaker": "bear"
+  },
+  {
+   "text": "Ellie sprayed water with her trunk. Whoosh!",
+   "speaker": "elephant",
+   "action": {
+    "who": "elephant",
+    "do": "spin"
+   }
+  },
+  {
+   "text": "Every day they worked, and every day the garden grew.",
+   "cast": [
+    "farmer",
+    "girl",
+    "boy"
+   ],
+   "action": [
+    {
+     "who": "girl",
+     "do": "grow"
+    },
+    {
+     "who": "boy",
+     "do": "grow"
+    }
+   ]
+  },
+  {
+   "text": "Flowers opened up. Let's count them!",
+   "count": {
+    "thing": "flower",
+    "n": 4,
+    "color": "pink"
+   },
+   "say": "Flowers opened up. Let's count them! One. Two. Three. Four!"
+  },
+  {
+   "text": "Four pink flowers!",
+   "big": {
+    "text": "FOUR",
+    "color": "pink"
+   }
+  },
+  {
+   "text": "And on the little tree, mangoes grew, big and yellow."
+  },
+  {
+   "text": "Count the mangoes with me!",
+   "count": {
+    "thing": "mango",
+    "n": 6
+   },
+   "say": "Count the mangoes with me! One. Two. Three. Four. Five. Six!"
+  },
+  {
+   "text": "Six juicy mangoes!",
+   "action": {
+    "who": "boy",
+    "do": "jump"
+   }
+  },
+  {
+   "text": "We grew them ourselves!",
+   "speaker": "girl",
+   "action": {
+    "who": "girl",
+    "do": "spin"
+   }
+  },
+  {
+   "text": "One morning, something golden sparkled by the river.",
+   "scene": "river",
+   "cast": [
+    "farmer",
+    "girl",
+    "boy"
+   ],
+   "action": {
+    "who": "farmer",
+    "do": "jump"
+   }
+  },
+  {
+   "text": "Is that... Goldie?",
+   "speaker": "girl"
+  },
+  {
+   "text": "Yes! Goldie came swimming back.",
+   "cast": [
+    "farmer",
+    "girl",
+    "duck"
+   ],
+   "action": {
+    "who": "duck",
+    "do": "jump"
+   }
+  },
+  {
+   "text": "I heard about your garden, Amma.",
+   "speaker": "duck"
+  },
+  {
+   "text": "Goldie, I am so sorry I grabbed.",
+   "speaker": "farmer"
+  },
+  {
+   "text": "Thank you for every feather you gave us.",
+   "speaker": "farmer",
+   "action": {
+    "who": "farmer",
+    "do": "grow"
+   }
+  },
+  {
+   "text": "Will you take a mango? We grew it ourselves.",
+   "speaker": "farmer"
+  },
+  {
+   "text": "Goldie smiled a big, bright smile.",
+   "action": {
+    "who": "duck",
+    "do": "spin"
+   }
+  },
+  {
+   "text": "Saying sorry and saying thank you, that is worth more than gold!",
+   "speaker": "duck"
+  },
+  {
+   "text": "Goldie did not need to give feathers any more.",
+   "cast": [
+    "girl",
+    "boy",
+    "duck"
+   ]
+  },
+  {
+   "text": "But she came to visit every week, as a friend.",
+   "action": [
+    {
+     "who": "girl",
+     "do": "jump"
+    },
+    {
+     "who": "boy",
+     "do": "jump"
+    },
+    {
+     "who": "duck",
+     "do": "jump"
+    }
+   ]
+  },
+  {
+   "text": "And they all sang the happy song together.",
+   "action": {
+    "who": "duck",
+    "do": "spin"
+   }
+  },
+  {
+   "text": "One feather, one smile, one happy day!",
+   "say": "One feather, one smile, one happy day!",
+   "action": [
+    {
+     "who": "girl",
+     "do": "jump"
+    },
+    {
+     "who": "boy",
+     "do": "jump"
+    },
+    {
+     "who": "duck",
+     "do": "jump"
+    }
+   ]
+  },
+  {
+   "text": "That night, the stars came out over the little house.",
+   "scene": "night",
+   "cast": [
+    "farmer",
+    "girl",
+    "boy"
+   ]
+  },
+  {
+   "text": "Let's count the stars before bed.",
+   "count": {
+    "thing": "star",
+    "n": 5
+   },
+   "say": "Let's count the stars before bed. One. Two. Three. Four. Five."
+  },
+  {
+   "text": "Five twinkly stars."
+  },
+  {
+   "text": "Amma tucked Mala and Sunil into their dry, cosy bed.",
+   "action": {
+    "who": "farmer",
+    "do": "grow"
+   }
+  },
+  {
+   "text": "What did we learn today, Amma?",
+   "speaker": "boy"
+  },
+  {
+   "text": "When someone gives you a gift, say thank you.",
+   "speaker": "farmer"
+  },
+  {
+   "text": "Be happy with what you have, and share it with friends.",
+   "speaker": "farmer"
+  },
+  {
+   "text": "And never grab for more than you need.",
+   "speaker": "farmer"
+  },
+  {
+   "text": "One feather, one smile, one happy day.",
+   "say": "One feather, one smile, one happy day."
+  },
+  {
+   "text": "Goodnight, my little friends. Sleep tight, and see you next time!",
+   "say": "Goodnight, my little friends. Sleep tight, and see you next time!"
+  }
+ ]
+}
