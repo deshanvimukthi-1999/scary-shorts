@@ -1,5 +1,9 @@
 # Kids growth notes (newest first)
 
+MONETIZATION PROGRESS 2027-01-02: 36/1000 subs, 15.0/4000 watch hours (902 min, last 365 days)
+
+- 2027-01-02 (Sat LONG run): posted LONG #4, first folktale LONG (The Golden Duck and the Greedy Wish, Golden Swan retelling as a golden duck, 6.1 min, 122 lines, count coconuts/flowers/mangoes/stars + red/blue colours, refrain "One feather, one smile, one happy day!", lessac, search title, category 1); Zapier upload worked first try; added to long + folktale playlists. Channel 662 total views, 25 videos.
+
 ## 2027-01-02 — stats check (US-slot run, 05:1x LK)
 - Zapier upload worked first try (5th day running): posted "What Colour Comes Next? Balloon Pattern" (new format #6, learning red/blue pattern, 21.2 s, question title), added to learning playlist. Last 14 days traffic: RELATED_VIDEO 197, search 15, YT_CHANNEL 12, other 9, other page 8, SHORTS 2 — still no Shorts-feed pickup (6 of 8 new-format Shorts posted).
 - New format vs old: Goodnight Pip 8 at ~4 days (only new-format Short above old avg ~3), Boat 1, Monkey flowers 1, Who Is Hiding 0, Yawn 0 at ~12 h. MONTHLY 30-min compilation 136 views in ~1 day = new best video ever; collection #3 74, LONG Rainbow Hunt 77; best Short Pip star 11 (2 likes). Long calm compilations are clearly the channel's reach.
